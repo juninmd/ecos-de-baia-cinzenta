@@ -153,12 +153,27 @@ jobs:
           POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
           # Com cadastro grátis no tier Seed o intervalo cai de 15 s para 5 s.
           POLLINATIONS_INTERVALO: ${{ secrets.POLLINATIONS_TOKEN && '5' || '15' }}
+          # Inputs are untrusted: pass them through env, never interpolate into run.
+          INPUT_TAMANHO: ${{ inputs.tamanho || '60' }}
+          INPUT_PROVEDOR: ${{ inputs.provedor || 'auto' }}
+          INPUT_CAPITULO: ${{ inputs.capitulo }}
         run: |
           # Sem --sem-ancora de proposito: a rodada automatica so commita cena que
           # respeita a Regra Zero. Cena com personagem espera provedor com Kontext.
-          ARGS="--tamanho ${{ inputs.tamanho || '60' }} --provedor ${{ inputs.provedor || 'auto' }}"
-          if [ -n "${{ inputs.capitulo }}" ]; then ARGS="$ARGS --capitulo ${{ inputs.capitulo }}"; fi
-          python -u scripts/gerar_cenas_manifesto.py $ARGS
+          case "$INPUT_TAMANHO" in
+            ''|*[!0-9]*) echo "::error::tamanho inválido"; exit 1 ;;
+          esac
+          case "$INPUT_PROVEDOR" in
+            auto|pollinations|gemini) ;;
+            *) echo "::error::provedor inválido"; exit 1 ;;
+          esac
+          case "$INPUT_CAPITULO" in
+            '') ;;
+            *[!0-9]*) echo "::error::capitulo inválido"; exit 1 ;;
+          esac
+          args=(--tamanho "$INPUT_TAMANHO" --provedor "$INPUT_PROVEDOR")
+          if [ -n "$INPUT_CAPITULO" ]; then args+=(--capitulo "$INPUT_CAPITULO"); fi
+          python -u scripts/gerar_cenas_manifesto.py "${args[@]}"
 
       - name: Homologar o acervo
         run: python scripts/homologar_cenas.py --realimentar
