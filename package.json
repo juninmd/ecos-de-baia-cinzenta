@@ -1,8 +1,8 @@
 {
-  "name": "app",
+  "name": "ecos-de-baia-cinzenta",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "description": "Ecos de Baía Cinzenta — livro interativo em VitePress (site/PWA) e tooling de geração de arte/vídeo",
   "scripts": {
     "test": "node --test scripts/check_dependency_metadata.test.mjs && node scripts/check_dependency_metadata.mjs && node scripts/npm_test.mjs",
     "test:sw": "npm run build:sw && node tests/sw_cache.mjs",
@@ -11,12 +11,12 @@
     "docs:build": "npm run build:sw && vitepress build docs",
     "docs:preview": "vitepress preview docs",
     "icons:generate": "python scripts/generate_icons.py",
-    "android:init": "pnpm install @capacitor/core @capacitor/cli @capacitor/android && npx cap init",
-    "android:add": "npx cap add android",
-    "android:sync": "pnpm docs:build && npx cap sync android",
-    "android:open": "npx cap open android",
+    "android:init": "pnpm install @capacitor/core @capacitor/cli @capacitor/android && pnpm exec cap init",
+    "android:add": "pnpm exec cap add android",
+    "android:sync": "pnpm docs:build && pnpm exec cap sync android",
+    "android:open": "pnpm exec cap open android",
     "android:build": "pnpm android:sync && cd android && ./gradlew assembleDebug",
-    "android:run": "pnpm android:sync && npx cap run android",
+    "android:run": "pnpm android:sync && pnpm exec cap run android",
     "deps:verify": "node --test scripts/check_dependency_metadata.test.mjs && node scripts/check_dependency_metadata.mjs",
     "test:docs": "node --test tests/command_history.test.mjs tests/preload_hints.test.mjs tests/sodio_theme.test.mjs tests/terminal_lore.test.mjs"
   },
@@ -24,8 +24,13 @@
     "type": "git",
     "url": "git+https://github.com/juninmd/ecos-de-baia-cinzenta.git"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "vitepress",
+    "livro",
+    "pwa",
+    "ficcao"
+  ],
+  "author": "Antonio Carlos",
   "license": "ISC",
   "type": "module",
   "bugs": {
@@ -33,11 +38,8 @@
   },
   "homepage": "https://github.com/juninmd/ecos-de-baia-cinzenta#readme",
   "devDependencies": {
-    "@semantic-release/changelog": "6.0.3",
-    "@semantic-release/git": "10.0.1",
     "@types/node": "20.19.43",
     "mermaid": "11.16.1",
-    "semantic-release": "23.1.1",
     "typescript": "5.9.3",
     "vitepress": "1.6.4",
     "vitepress-plugin-mermaid": "2.0.17"
@@ -51,44 +53,6 @@
     "@capacitor/core": "6.2.2"
   },
   "packageManager": "pnpm@10.30.3",
-  "release": {
-    "branches": [
-      "main"
-    ],
-    "plugins": [
-      "@semantic-release/commit-analyzer",
-      "@semantic-release/release-notes-generator",
-      "@semantic-release/changelog",
-      [
-        "@semantic-release/npm",
-        {
-          "npmPublish": false
-        }
-      ],
-      [
-        "@semantic-release/git",
-        {
-          "assets": [
-            "package.json",
-            "package-lock.json",
-            "CHANGELOG.md"
-          ],
-          "message": "chore(release): ${nextRelease.version} [skip ci]\n\n${nextRelease.notes}"
-        }
-      ],
-      [
-        "@semantic-release/github",
-        {
-          "assets": [
-            {
-              "path": "docs-build.zip",
-              "label": "Documentation Build"
-            }
-          ]
-        }
-      ]
-    ]
-  },
   "pnpm": {
     "overrides": {
       "@xmldom/xmldom": "0.8.15",
