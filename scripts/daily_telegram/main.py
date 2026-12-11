@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 
 from scripts.daily_telegram import art, chapter, state, video
-from scripts.daily_telegram.telegram import TelegramClient
+from scripts.daily_telegram.telegram import TelegramClient, TelegramError
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 OUTPUT_DIR = REPO_ROOT / ".daily_telegram_out"
@@ -60,40 +60,45 @@ def main(argv=None) -> int:
     client = TelegramClient(token, chat_id, dry_run=args.dry_run)
     legenda = f"📖 Capítulo {numero} — {dados['titulo']}"
 
-    imagem = resolve_art(dados, numero)
-    if imagem:
-        client.send_photo(imagem, legenda)
-    else:
-        client.send_message(legenda)
+    try:
+        imagem = resolve_art(dados, numero)
+        if imagem:
+            client.send_photo(imagem, legenda)
+        else:
+            client.send_message(legenda)
 
-    client.send_chapter_text(dados["texto"])
+        client.send_chapter_text(dados["texto"])
 
-    if not args.no_video and imagem:
-        destino = OUTPUT_DIR / f"capitulo_{numero}.mp4"
-        if args.animated:
-            arquivo = video.build_animated_video(
-                texto=dados["texto"],
-                titulo=dados["titulo"],
-                local=dados["meta"].get("Localização", ""),
-                numero=str(numero),
-                output_path=destino,
-                temp_dir=OUTPUT_DIR / "tmp",
-                n_cenas=args.scenes,
-                use_ai=not args.no_ai_motion,
-            )
-            if not arquivo:
-                print("↩ Fallback: vídeo simples de uma imagem.")
-        if not args.animated or not arquivo:
-            arquivo = video.build_video(
-                image_path=imagem,
-                texto=dados["texto"],
-                titulo=dados["titulo"],
-                numero=str(numero),
-                output_path=destino,
-                temp_dir=OUTPUT_DIR / "tmp",
-            )
-        if arquivo:
-            client.send_video(arquivo, f"🎬 {legenda}")
+        if not args.no_video and imagem:
+            destino = OUTPUT_DIR / f"capitulo_{numero}.mp4"
+            if args.animated:
+                arquivo = video.build_animated_video(
+                    texto=dados["texto"],
+                    titulo=dados["titulo"],
+                    local=dados["meta"].get("Localização", ""),
+                    numero=str(numero),
+                    output_path=destino,
+                    temp_dir=OUTPUT_DIR / "tmp",
+                    n_cenas=args.scenes,
+                    use_ai=not args.no_ai_motion,
+                )
+                if not arquivo:
+                    print("↩ Fallback: vídeo simples de uma imagem.")
+            if not args.animated or not arquivo:
+                arquivo = video.build_video(
+                    image_path=imagem,
+                    texto=dados["texto"],
+                    titulo=dados["titulo"],
+                    numero=str(numero),
+                    output_path=destino,
+                    temp_dir=OUTPUT_DIR / "tmp",
+                )
+            if arquivo:
+                client.send_video(arquivo, f"🎬 {legenda}")
+
+    except TelegramError as exc:
+        print(f"❌ {exc}", file=sys.stderr)
+        return 1
 
     if not args.dry_run:
         state.save_state(numero, args.state_file)
