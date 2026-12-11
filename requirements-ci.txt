@@ -1,0 +1,11 @@
+# Dependencias diretas dos workflows (daily-telegram, send-full-story, arte-cenas).
+# Versões exatas (#558): um job com segredos nunca deve resolver "latest" na
+# hora da execução. Para atualizar: `pip index versions <pacote>`, edite aqui
+# e rode o dispatch em dry_run antes de confiar no próximo envio.
+requests==2.34.2
+gtts==2.5.4
+pillow==13.0.0
+numpy==2.5.5
+gradio-client==2.7.2
+google-genai==3.9.0
+edge-tts==7.4.2

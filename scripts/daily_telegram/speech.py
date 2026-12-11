@@ -36,7 +36,14 @@ def say(texto: str, personagem: Optional[dict], destino: Path) -> Optional[float
     destino.parent.mkdir(parents=True, exist_ok=True)
     try:
         asyncio.run(_sintetizar(texto, voz, rate, pitch, destino))
+    except ModuleNotFoundError as exc:
+        # Dependência declarada (pyproject/requirements-ci): se faltar, o
+        # ambiente está errado e o episódio sairia mudo em silêncio — falhar alto.
+        raise RuntimeError(
+            "Instale edge-tts: pip install -r requirements-ci.txt"
+        ) from exc
     except Exception as exc:
+        # Exception (não BaseException): KeyboardInterrupt/CancelledError propagam.
         print(f"⚠ edge-tts falhou ({type(exc).__name__}): {str(exc)[:120]}")
         return None
     if not destino.exists() or destino.stat().st_size <= MIN_BYTES:

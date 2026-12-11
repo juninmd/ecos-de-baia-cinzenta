@@ -42,24 +42,32 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install requests gtts pillow gradio_client
+        run: pip install -r requirements-ci.txt
 
-      - name: Build CLI args
-        id: args
-        run: |
-          ARGS=""
-          if [ -n "${{ inputs.chapter }}" ]; then ARGS="$ARGS --chapter ${{ inputs.chapter }}"; fi
-          if [ "${{ inputs.skip_video }}" = "true" ]; then ARGS="$ARGS --no-video"; fi
-          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
-          if [ "${{ inputs.simple_video }}" != "true" ]; then ARGS="$ARGS --animated --scenes 4"; fi
-          echo "value=$ARGS" >> "$GITHUB_OUTPUT"
-
+      # Inputs do workflow_dispatch são texto não confiável: entram por env,
+      # nunca interpolados no shell (#558). capítulo é validado como número e
+      # os argumentos são um array Bash executado no mesmo passo.
       - name: Send chapter
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
-        run: python -m scripts.daily_telegram.main ${{ steps.args.outputs.value }}
+          IN_CHAPTER: ${{ inputs.chapter }}
+          IN_SKIP_VIDEO: ${{ inputs.skip_video }}
+          IN_DRY_RUN: ${{ inputs.dry_run }}
+          IN_SIMPLE_VIDEO: ${{ inputs.simple_video }}
+        run: |
+          args=()
+          if [ -n "$IN_CHAPTER" ]; then
+            case "$IN_CHAPTER" in
+              *[!0-9]*) echo "::error::capítulo inválido"; exit 1 ;;
+            esac
+            args+=(--chapter "$IN_CHAPTER")
+          fi
+          if [ "$IN_SKIP_VIDEO" = "true" ]; then args+=(--no-video); fi
+          if [ "$IN_DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          if [ "$IN_SIMPLE_VIDEO" != "true" ]; then args+=(--animated --scenes 4); fi
+          python -m scripts.daily_telegram.main "${args[@]}"
 
       # Não existe passo de persistência: o capítulo do dia é derivado da data
       # em scripts/daily_telegram/state.py. A versão anterior commitava o

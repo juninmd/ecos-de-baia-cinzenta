@@ -31,13 +31,15 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install requests
+        run: pip install -r requirements-ci.txt
 
+      # Input não confiável entra por env, nunca interpolado no shell (#558).
       - name: Send full story
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          IN_DRY_RUN: ${{ inputs.dry_run }}
         run: |
-          ARGS=""
-          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="--dry-run"; fi
-          python -m scripts.send_full_story $ARGS
+          args=()
+          if [ "$IN_DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          python -m scripts.send_full_story "${args[@]}"
