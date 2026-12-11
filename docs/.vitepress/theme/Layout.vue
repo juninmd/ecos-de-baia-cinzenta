@@ -48,7 +48,7 @@ useShortcuts({ palette: togglePalette, prev: () => go(around.value.prev), next: 
 
 const refresh = () => nextTick(() => {
   track(number.value)
-  measure()
+  measure(number.value)
   if (isHome.value) stopNarration()
   else onPageChange()
 })

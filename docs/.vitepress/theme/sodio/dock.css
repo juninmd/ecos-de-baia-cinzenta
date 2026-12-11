@@ -46,7 +46,7 @@
 .dp-split { display: flex; justify-content: space-between; }
 .dp-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .dp-stepper { display: flex; gap: 6px; }
-.dp-stepper button, .dp-seg button, .dp-stop {
+.dp-stepper button, .dp-seg button, .dp-stop, .dp-forget {
   border: 1px solid var(--sd-line); background: var(--sd-wet); border-radius: 10px; padding: 8px 12px; color: var(--sd-paper);
   font: 13px var(--sd-mono); transition: border-color .2s, color .2s;
 }
