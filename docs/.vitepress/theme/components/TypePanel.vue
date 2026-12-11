@@ -1,7 +1,15 @@
 <script setup>
 // Painel Aa: tamanho (70–150%), entrelinha, papel e letra.
 import { useReaderPrefs, setPref, changeSize } from '../composables/useReaderPrefs.js'
+import { forgetReadingData } from '../composables/useReading.js'
 import { LINE, SIZE } from '../lib/reader-prefs.mjs'
+
+const forget = () => {
+  if (confirm('Apagar posição de leitura, preferência de fonte e de narração deste aparelho?')) {
+    forgetReadingData()
+    location.reload()
+  }
+}
 
 const emit = defineEmits(['close'])
 const { prefs } = useReaderPrefs()
@@ -29,6 +37,10 @@ const faces = [['serifa', 'Serifa'], ['condensada', 'Condensada']]
     <span class="dp-label">Letra</span>
     <div class="dp-seg" role="group" aria-label="Letra">
       <button v-for="[v, l] in faces" :key="v" type="button" :class="`face-${v}`" :aria-pressed="prefs.face === v" @click="setPref('face', v)">{{ l }}</button>
+    </div>
+    <div class="dp-row">
+      <span class="dp-label">Dados deste aparelho</span>
+      <button type="button" class="dp-forget" @click="forget">Esquecer meus dados de leitura</button>
     </div>
   </div>
 </template>

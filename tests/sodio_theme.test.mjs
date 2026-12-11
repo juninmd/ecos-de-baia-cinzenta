@@ -4,6 +4,7 @@ import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { splitSentences, speakable } from '../docs/.vitepress/theme/lib/sentences.mjs'
 import { normalizePrefs, stepSize, DEFAULTS } from '../docs/.vitepress/theme/lib/reader-prefs.mjs'
+import { normalizePosition, positionToRestore } from '../docs/.vitepress/theme/lib/reading-position.mjs'
 import { aliasPattern, castAt } from '../docs/.vitepress/theme/lib/cast.mjs'
 import { archivePages, chapterTitle, searchPalette } from '../docs/.vitepress/theme/lib/palette-search.mjs'
 import { chapterStats } from '../docs/.vitepress/theme/lib/chapter-stats.mjs'
@@ -37,6 +38,23 @@ test('preferências do leitor ficam dentro dos limites do tema anterior (70–15
   assert.equal(normalizePrefs({ lineHeight: 'x' }).lineHeight, DEFAULTS.lineHeight)
   assert.equal(stepSize(150, 1), 150)
   assert.equal(stepSize(120, 0), 100)
+})
+
+test('posição de leitura: inválida vira null e valores são limitados a 0–1 (#568)', () => {
+  assert.equal(normalizePosition(null), null)
+  assert.equal(normalizePosition({ chapter: 'x', ratio: 0.5 }), null)
+  assert.equal(normalizePosition({ chapter: 0, ratio: 0.5 }), null)
+  assert.deepEqual(normalizePosition({ chapter: 7.9, ratio: 1.7 }), { chapter: 7, ratio: 1, updatedAt: 0 })
+})
+
+test('posição de leitura só restaura no mesmo capítulo, sem hash, no meio do texto (#568)', () => {
+  const saved = { chapter: 7, ratio: 0.5 }
+  assert.equal(positionToRestore(saved, 7, false), 0.5)
+  assert.equal(positionToRestore(saved, 8, false), null)
+  assert.equal(positionToRestore(saved, 7, true), null)
+  assert.equal(positionToRestore({ chapter: 7, ratio: 0.01 }, 7, false), null)
+  assert.equal(positionToRestore({ chapter: 7, ratio: 0.99 }, 7, false), null)
+  assert.equal(positionToRestore(null, 7, false), null)
 })
 
 test('elenco não revela quem ainda não apareceu e segue a fase visual', () => {

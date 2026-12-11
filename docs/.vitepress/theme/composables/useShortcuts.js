@@ -8,7 +8,9 @@ const typing = (el) => el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA
 export function useShortcuts({ palette, prev, next }) {
   const onKey = (e) => {
     const mod = e.ctrlKey || e.metaKey
-    if ((mod && e.key.toLowerCase() === 'k') || (e.key === '`' && !typing(document.activeElement))) {
+    // Crase e Ctrl/Cmd+K só fora de campo editável (#567): digitar numa busca
+    // não pode abrir a paleta nem engolir o atalho do navegador.
+    if (!typing(document.activeElement) && ((mod && e.key.toLowerCase() === 'k') || e.key === '`')) {
       e.preventDefault()
       palette()
       return
