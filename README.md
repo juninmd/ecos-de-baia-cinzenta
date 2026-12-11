@@ -1,13 +1,12 @@
 # Ecos de Baía Cinzenta
 
-<img width="1365" height="768" alt="image" src="https://github.com/user-attachments/assets/9a99341a-9473-49bc-a1d8-75641ec84085" />
+<img width="1365" height="768" alt="Baía Cinzenta sob a chuva ácida — arte conceitual do projeto" src="https://github.com/user-attachments/assets/9a99341a-9473-49bc-a1d8-75641ec84085" />
 
 > *Um thriller noir cyberpunk sobre memórias roubadas, chuva ácida e a busca pela verdade em uma cidade que nunca dorme.*
 
 🔴 **[ACESSE O LIVRO ONLINE AQUI](https://juninmd.github.io/ecos-de-baia-cinzenta/)** 🔴
 
-![Banner do Projeto](/public/banner_placeholder.jpg)
-*(Nota: Adicionar banner conceitual aqui)*
+![Baía Cinzenta](docs/public/cidade.jpg)
 
 ## 📖 Sobre o Projeto
 
@@ -115,8 +114,8 @@ Este projeto inclui um pipeline automatizado de geração de vídeos cinematogr�
 - **Wan2.2 (HF Inference)**: Geração text-to-video
 - **Modo image2video local**: Vídeo curto com zoom cinematográfico a partir da capa do capítulo
 
-### Geração Automática
-Vídeos são gerados automaticamente via GitHub Actions quando novos capítulos são adicionados ao repositório. Os vídeos finalizados são salvos em `docs/public/videos/`.
+### Geração de vídeos
+Não há workflow automático a cada novo capítulo. Os vídeos são gerados sob demanda: manualmente pelo workflow `daily-telegram.yml` (dispatch, junto do envio ao Telegram), pela arte dos workflows `arte-cenas.yml`, ou localmente pelo pipeline abaixo (`scripts/video_gen/`). Os vídeos finalizados ficam em `docs/public/videos/`.
 
 ### Teste Local
 
@@ -156,11 +155,11 @@ python -m scripts.video_gen.main --all --mode auto
 
 #### Testes
 ```bash
-# Executar testes unitários
-pytest tests/test_video_gen.py -v
+# Executar a suíte Python completa
+pytest -q
 ```
 
-### Alternativas para manter aparência dos personagens
+### Consistência visual dos personagens
 Quando a consistência visual cair entre capítulos, priorize estes fluxos:
 - **SDXL img2img com referência do personagem** (`scripts/local_art_gen.py`): usa foto base + prompt para preservar traços.
 - **LoRA/DreamBooth por personagem principal**: melhora identidade em cenas novas.
@@ -172,6 +171,20 @@ Quando a consistência visual cair entre capítulos, priorize estes fluxos:
 *   `docs/`: Contém todos os arquivos Markdown (capítulos e lore).
 *   `docs/.vitepress/`: Configurações do tema e do site.
 *   `docs/public/`: Imagens e ativos estáticos.
+*   `scripts/`: Tooling de geração de arte/vídeo, Telegram diário e manifesto de cenas.
+*   `tests/`: Testes Python e Node do site/tooling (`pytest -q`, `pnpm test`).
+*   `editorial/`: Dossiês editoriais e auditorias (fora do site publicado).
+*   `.agents/`: Instruções/contexto para agentes de código.
+
+## 🤝 Contribuindo
+
+1. Crie uma branch a partir de `master`, rode `pnpm install`, `pnpm test` e `pytest -q`.
+2. Abra o PR com resumo, testes executados e confirmação de que nenhum segredo vai no diff.
+3. Fluxo de agente (PR diário de capítulo) e revisão humana: ver `AGENTS.md`; política de segurança em `SECURITY.md`.
+
+## 📄 Licença
+
+Distribuído sob a licença ISC — consulte o arquivo `LICENSE`.
 
 ## ✍️ Autores
 
