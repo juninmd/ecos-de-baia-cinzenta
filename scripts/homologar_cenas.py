@@ -26,7 +26,8 @@ from scripts.build_scene_manifest import CENAS_POR_CAPITULO  # noqa: E402
 
 CENAS_DIR = REPO_ROOT / "docs" / "public" / "cenas"
 RELATORIO = REPO_ROOT / "docs" / "qualidade_imagens.md"
-REGERAR = CENAS_DIR / "regerar.txt"
+# Fila interna de regeneração: fora do site publicado (#565).
+REGERAR = REPO_ROOT / "scripts" / "data" / "regerar.txt"
 CABECALHO_REGERAR = (
     "# Cenas reprovadas na homologação. O build_scene_manifest.py recoloca cada uma na\n"
     "# fila. A imagem antiga fica no lugar até a nova existir (regra 6 do AGENTS.md).\n"
@@ -84,7 +85,7 @@ def realimentar_fila(defeitos: List[Dict]) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--realimentar", action="store_true",
-                        help="Manda as reprovadas para docs/public/cenas/regerar.txt")
+                        help="Manda as reprovadas para scripts/data/regerar.txt")
     parser.add_argument("--estrito", action="store_true",
                         help="Sai com código 1 se houver reprovação")
     parser.add_argument("--alvo", type=int, default=CENAS_POR_CAPITULO)

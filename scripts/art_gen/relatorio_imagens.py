@@ -9,7 +9,7 @@ CABECALHO = """# Homologação das imagens de cena
 
 > Gerado por `python scripts/homologar_cenas.py`. Não editar à mão.
 > Alvo da obra: **{alvo} cenas por capítulo**, todas com fisionomia canônica.
-> Reprovar é o comportamento correto: a cena volta para `docs/public/cenas/regerar.txt`
+> Reprovar é o comportamento correto: a cena volta para `scripts/data/regerar.txt`
 > e o próximo `build_scene_manifest.py` a recoloca na fila.
 
 | Indicador | Valor |
