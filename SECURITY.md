@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-Currently, only the main branch (`main`) is supported with security updates. We do not maintain older versions.
+Currently, only the default branch (`master`) is supported with security updates. We do not maintain older versions.
 
 ## Reporting a Vulnerability
 
@@ -21,7 +21,7 @@ This project strives to mitigate common vulnerabilities based on the OWASP Top 1
 5. **Security Misconfiguration:** Our `dependabot.yml` ensures timely patches. Unused features/frameworks should not be installed in production (`pnpm install --prod` on deployment). Security headers like CSP and HSTS are recommended for the static site hosting layer.
 6. **Vulnerable and Outdated Components:** Automated scans with `Dependabot` verify components. We strive to keep `npm` and `pip` dependencies updated to secure versions.
 7. **Identification and Authentication Failures:** N/A for static site generator content, but any backend integration must validate all inputs and securely manage tokens via CI secrets.
-8. **Software and Data Integrity Failures:** CI pipelines prevent unsafe code integrations. GitHub Actions use pinned or verified actions to ensure integrity.
+8. **Software and Data Integrity Failures:** CI pipelines prevent unsafe code integrations. Third-party GitHub Actions are pinned by full commit SHA (with the version in a comment, kept current by Dependabot); the only exceptions are this owner's own reusable workflows from `juninmd/base-actions`.
 9. **Security Logging and Monitoring Failures:** All build steps log to standard outputs securely within GitHub Actions to prevent accidental secret leakages.
 10. **Server-Side Request Forgery (SSRF):** Any automated fetch commands (e.g. `art_generation`) validate URLs and do not fetch untested or user-supplied endpoints.
 
