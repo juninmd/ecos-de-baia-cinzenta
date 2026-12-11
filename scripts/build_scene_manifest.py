@@ -21,7 +21,10 @@ from scripts.art_gen.chapters import get_chapter_files, ler_capitulo  # noqa: E4
 from scripts.art_gen.prompt_cena import montar_elenco, montar_entrada  # noqa: E402
 from scripts.daily_telegram import scenes  # noqa: E402
 
-DESTINO = REPO_ROOT / "docs" / "public" / "cenas" / "manifesto_pendentes.json"
+# Fila interna de geração: fica FORA de docs/public para não ir ao site (#565).
+DADOS_DIR = REPO_ROOT / "scripts" / "data"
+DESTINO = DADOS_DIR / "manifesto_pendentes.json"
+REGERAR = DADOS_DIR / "regerar.txt"
 CENAS_POR_CAPITULO = 10
 
 
@@ -31,7 +34,7 @@ def carregar_regerar() -> set:
     Nunca se apaga a imagem antiga: ela fica no lugar até a nova existir. O portão de
     homologação (`scripts/homologar_cenas.py`) realimenta esta lista sozinho.
     """
-    lista = DESTINO.parent / "regerar.txt"
+    lista = REGERAR
     if not lista.exists():
         return set()
     return {
@@ -82,6 +85,7 @@ def main() -> None:
     args = parser.parse_args()
 
     pendentes = build(args.cenas)
+    DESTINO.parent.mkdir(parents=True, exist_ok=True)
     DESTINO.write_text(
         json.dumps(pendentes, ensure_ascii=False, indent=1), encoding="utf-8"
     )

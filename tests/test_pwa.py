@@ -120,6 +120,16 @@ def test_fontes_locais_sem_dominios_do_google():
     assert (PUBLIC / "fonts" / "LICENSES.md").is_file(), "docs/public/fonts/LICENSES.md ausente (#574)"
 
 
+def test_manifesto_interno_fora_do_publico():
+    # #565: a fila interna de geração não é publicada no site.
+    assert not (PUBLIC / "cenas" / "manifesto_pendentes.json").exists()
+    assert not (PUBLIC / "cenas" / "regerar.txt").exists()
+    dados = REPO_ROOT / "scripts" / "data"
+    assert (dados / "manifesto_pendentes.json").is_file()
+    build = (REPO_ROOT / "scripts" / "build_scene_manifest.py").read_text(encoding="utf-8")
+    assert '"scripts" / "data"' in build
+
+
 def test_android_aponta_para_site_publicado_em_https():
     config = json.loads((REPO_ROOT / "capacitor.config.json").read_text(encoding="utf-8"))
     assert config["server"]["url"] == "https://juninmd.github.io/ecos-de-baia-cinzenta/"

@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
-MANIFESTO = DOCS / "public" / "cenas" / "manifesto_pendentes.json"
+MANIFESTO = ROOT / "scripts" / "data" / "manifesto_pendentes.json"
 SAIDA_MD = DOCS / "public" / "cenas" / "manifesto_capas.md"
 SAIDA_JSON = DOCS / "public" / "cenas" / "manifesto_capas.json"
 REGERAR = DOCS / "public" / "cenas" / "capas_regerar.txt"

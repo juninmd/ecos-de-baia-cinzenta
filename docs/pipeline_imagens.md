@@ -29,7 +29,7 @@ build_scene_manifest.py  →  lote_cenas.py  →  geração  →  homologar_cena
      hora e **apaga o refugo** — cena reprovada volta para a fila sozinha na rodada
      seguinte.
 4. **`python scripts/homologar_cenas.py --realimentar`** — mede o acervo inteiro, escreve
-   `docs/qualidade_imagens.md` e devolve as reprovadas para `docs/public/cenas/regerar.txt`,
+   `docs/qualidade_imagens.md` e devolve as reprovadas para `scripts/data/regerar.txt`,
    que o passo 1 lê. O ciclo se fecha sem ninguém anotar nada à mão.
 
 ## Provedores de imagem
