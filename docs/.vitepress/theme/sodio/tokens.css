@@ -21,9 +21,10 @@
   --sd-book-3: #7a4cc0;
   --sd-book-4: #c8243c;
 
-  --sd-display: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
-  --sd-read: "Newsreader", "Literata", Georgia, serif;
-  --sd-mono: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+  /* Fontes locais via Fontsource (#574): nomes "Variable" das fontes empacotadas. */
+  --sd-display: "Big Shoulders Display Variable", "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
+  --sd-read: "Newsreader Variable", "Newsreader", "Literata", Georgia, serif;
+  --sd-mono: "JetBrains Mono Variable", "JetBrains Mono", "Fira Code", ui-monospace, monospace;
   --sd-ease: cubic-bezier(.2, .8, .2, 1);
 
   /* Preferências do leitor (useReaderPrefs) */

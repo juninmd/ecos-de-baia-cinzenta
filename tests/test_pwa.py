@@ -109,6 +109,17 @@ def test_register_sw_usa_base_e_manifest_relativo():
         assert not icon["src"].startswith("/"), "ícones do manifest devem ser relativos"
 
 
+def test_fontes_locais_sem_dominios_do_google():
+    # #574: nada de Google Fonts no config/tema; fontes vêm do Fontsource local.
+    config = (REPO_ROOT / "docs" / ".vitepress" / "config.ts").read_text(encoding="utf-8")
+    theme_index = (REPO_ROOT / "docs" / ".vitepress" / "theme" / "index.ts").read_text(encoding="utf-8")
+    for source in (config, theme_index):
+        assert "fonts.googleapis.com" not in source
+        assert "fonts.gstatic.com" not in source
+    assert "@fontsource-variable/" in theme_index
+    assert (PUBLIC / "fonts" / "LICENSES.md").is_file(), "docs/public/fonts/LICENSES.md ausente (#574)"
+
+
 def test_android_aponta_para_site_publicado_em_https():
     config = json.loads((REPO_ROOT / "capacitor.config.json").read_text(encoding="utf-8"))
     assert config["server"]["url"] == "https://juninmd.github.io/ecos-de-baia-cinzenta/"
