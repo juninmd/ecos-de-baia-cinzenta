@@ -3,7 +3,8 @@
 const sw = self as unknown as ServiceWorkerGlobalScope;
 
 // Service Worker for Ecos de Baía Cinzenta PWA
-const CACHE_VERSION = 'v2';
+// v3: precache tolerante a 404 isolado e fim do cache de respostas 206/Range/vídeo (#563, #564)
+const CACHE_VERSION = 'v3';
 const scope = new URL(sw.registration.scope);
 const scopedPath = (path: string): string => new URL(path, scope).pathname;
 const CACHE_PREFIX = `baia-cinzenta-${encodeURIComponent(scope.pathname)}-`;
@@ -20,14 +21,38 @@ const PRECACHE_ASSETS = [
 
 async function installWorker(): Promise<void> {
   const cache = await caches.open(CACHE_NAME);
-  await cache.addAll(PRECACHE_ASSETS);
+  // Um 404 isolado no precache não pode abortar a instalação inteira do SW:
+  // cada URL entra sozinha e as falhas só são registradas.
+  const results = await Promise.allSettled(PRECACHE_ASSETS.map((url) => cache.add(url)));
+  for (const [index, result] of results.entries()) {
+    if (result.status === 'rejected') {
+      console.error(`Falha ao pré-cachear ${PRECACHE_ASSETS[index]}:`, result.reason);
+    }
+  }
   sw.skipWaiting();
+}
+
+const IMAGE_PATH = /\.(jpe?g|png|webp|gif|avif|svg)$/i;
+// Sem teto, cada imagem visitada ficava no cache para sempre e podia estourar
+// a cota da origem no celular (#564). As mais antigas saem primeiro.
+const MAX_CACHED_IMAGES = 60;
+
+async function trimImageCache(cache: Cache): Promise<void> {
+  const keys = await cache.keys();
+  const images = keys.filter((key) => IMAGE_PATH.test(new URL(key.url).pathname));
+  const excess = images.length - MAX_CACHED_IMAGES;
+  for (const stale of images.slice(0, Math.max(0, excess))) {
+    await cache.delete(stale);
+  }
 }
 
 async function updateCache(request: Request, response: Response): Promise<void> {
   try {
     const cache = await caches.open(CACHE_NAME);
     await cache.put(request, response);
+    if (IMAGE_PATH.test(new URL(request.url).pathname)) {
+      await trimImageCache(cache);
+    }
   } catch (error) {
     console.error('Falha ao atualizar o cache:', error);
   }
@@ -73,9 +98,16 @@ async function handleFetchFallback(request: Request): Promise<Response> {
   return handleNavigationFallback(request);
 }
 
-// Only same-origin 2xx responses: caching 404/500 or cross-origin bodies poisons the offline fallback
+// Only same-origin 2xx responses: caching 404/500 or cross-origin bodies poisons the offline fallback.
+// 206/`Range` (resposta parcial, ex.: vídeo) e arquivos de vídeo nunca entram:
+// `cache.put` rejeita 206 e guardar vídeo estoura a cota sem benefício offline.
 function isCacheable(request: Request, response: Response): boolean {
-  return response.ok && response.type === 'basic' && new URL(request.url).origin === sw.location.origin;
+  if (!response.ok || response.status === 206 || response.type !== 'basic') return false;
+  if (request.headers.has('range')) return false;
+  const url = new URL(request.url);
+  if (url.origin !== sw.location.origin) return false;
+  if (/\.(mp4|webm|mov|m4v)$/i.test(url.pathname)) return false;
+  return true;
 }
 
 // O Vite põe hash no nome de /assets/: a mesma URL nunca muda de conteúdo, então o cache serve sem rede
