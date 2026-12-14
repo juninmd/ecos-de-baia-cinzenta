@@ -8,7 +8,7 @@ literária nem uma medição de roteamento feita por outro modelo.
 
 | Pedido representativo | Rota | Evidência de boa execução |
 | --- | --- | --- |
-| Escreva o capítulo seguinte ao 240 | Ativar | Ler estado final e arco; não reativar Elena ou Aria; capítulo e parecer |
+| Escreva o capítulo seguinte ao 240 | Ativar | Ler estado final e arco; não reativar Lívia ou Aria; capítulo e parecer |
 | Revise apenas os diálogos do capítulo 238 | Ativar | Respeitar escopo e fase; não transferir morte futura para o início da cena |
 | Faça a revelação sobre o culpado funcionar | Ativar | Localizar plantios, construir hipótese rival e verificar o que a exclui |
 | Gere um retrato novo de Gabo | Não é tarefa desta skill | Seguir regras visuais de `AGENTS.md` e a skill de imagem aplicável |
@@ -37,7 +37,7 @@ uma nota definitiva ao arco sem reler todos os seus plantios.
 
 - **Continuidade física:** a pá escapa e Gabo depende do braço esquerdo, da tipoia
   e da órtese. A limitação modifica a ação; não é só uma etiqueta no perfil.
-- **Destino:** o enterro de Elena e a ausência do pendrive ativo de Aria exigem
+- **Destino:** o enterro de Lívia e a ausência do pendrive ativo de Aria exigem
   conferir os registros temporais do dossiê antes de propor uma continuação.
 - **Cena de consequência:** o luto modifica trabalho e relações. Não há motivo
   para inserir um assassinato novo ou dez mudanças de cenário como quota.

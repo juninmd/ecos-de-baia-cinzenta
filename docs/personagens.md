@@ -68,9 +68,9 @@ Atualizado após o capítulo 240. [Cargos e ocupações](/cargos_personagens.md)
 
 <!--@include: ./personagens/kael-o-cirurgiao.md -->
 
-## Elena Moretti
+## Lívia Moretti
 
-<!--@include: ./personagens/elena-moretti.md -->
+<!--@include: ./personagens/livia-moretti.md -->
 
 ## Capitão Jonas Vilar
 

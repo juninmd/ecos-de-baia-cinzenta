@@ -18,7 +18,7 @@ ao cânone, gerar retratos ou ampliar automaticamente seus capítulos.
 - **Publicado e revisto integralmente:** conservação dos níveis 100–130, vinte e dois anos no prédio, aviso ignorado e morte em [28](../../docs/capitulo-28.md). O cruzamento fica no 98 e a rota indicada segue ao 90.
 - **Personalidade proposta:** prática, familiarizada com um prédio que a polícia conhece mal.
 - **Objetivo e trajetória:** sair e orientar pelo conhecimento real do trabalho; a ordem equivocada de Gabo precisa preservar a responsabilidade dele.
-- **Voz e ajuste aplicado:** pontos de referência de manutenção e oposição à ordem de Gabo. A cena foi conferida integralmente; a geografia foi corrigida sem ressuscitar Neide ou tirar dele a responsabilidade. Elena guarda o aviso, a ordem e o crachá.
+- **Voz e ajuste aplicado:** pontos de referência de manutenção e oposição à ordem de Gabo. A cena foi conferida integralmente; a geografia foi corrigida sem ressuscitar Neide ou tirar dele a responsabilidade. Lívia guarda o aviso, a ordem e o crachá.
 
 ## Duarte Falcão
 
@@ -42,7 +42,7 @@ ao cânone, gerar retratos ou ampliar automaticamente seus capítulos.
 - **Publicado em trecho:** tinha quatro anos quando o pai foi preso e dezoito ao morrer no abrigo, segundo o relato de Braga em [231](../../docs/capitulo-231.md).
 - **Personalidade:** informação insuficiente; medo, desejos e escolhas dela não podem ser deduzidos apenas da fala do pai.
 - **Objetivo editorial:** distinguir a pessoa da imagem que Braga usa para justificar vingança.
-- **Ajuste:** conferir data, origem da notícia e cronologia da libertação. Não confundir com a Marta mencionada como esposa de outro homem em [131](../../docs/capitulo-131.md).
+- **Ajuste:** conferir data, origem da notícia e cronologia da libertação. A esposa de Rangel, que antes também se chamava Marta, passou a se chamar Irene (cap. 133).
 
 ## Dona Zélia
 
@@ -103,4 +103,4 @@ ao cânone, gerar retratos ou ampliar automaticamente seus capítulos.
 - **Importância e posição:** local essencial à consequência moral; atacante que se rende e é morto por Gabo.
 - **Publicado:** [35](../../docs/capitulo-35.md), moletom, crachá de estágio, arma largada e mãos erguidas; nome visível após o tiro. Idade e passado não confirmados.
 - **Desejo observado:** interromper a ameaça e render-se; não inventar ficha criminal, parentesco ou motivação para apagar a rendição.
-- **Ajuste:** Elena fotografa a posição da arma; Val afirma ouvir o pedido de calma. As limitações físicas de Gabo não tiram sua autoria. A referência futura em 86 foi consultada por passagem.
+- **Ajuste:** Lívia fotografa a posição da arma; Val afirma ouvir o pedido de calma. As limitações físicas de Gabo não tiram sua autoria. A referência futura em 86 foi consultada por passagem.

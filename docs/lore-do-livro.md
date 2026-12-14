@@ -136,6 +136,6 @@ Para manter o tom solicitado:
 
 1.  **A Luz é Inimiga:** Nunca descreva o sol como algo bom. Ele é "impiedoso", "cru", "revelador de cicatrizes". A luz de neon deve ser descrita como "sintética", "doente", "vibrando com falha".
 2.  **Cinismo na Voz:** A narração de Gabo deve sempre assumir o pior. Um barulho não é um gato, é um assassino. Um sorriso não é amizade, é manipulação. O otimismo é um luxo que ele não pode pagar.
-3.  **Moralidade Cinzenta:** Ninguém é puramente bom. Até Valéria hackeia por diversão. Até Elena mata sem hesitar. Os "heróis" são apenas as pessoas que escolheram o mal menor.
+3.  **Moralidade Cinzenta:** Ninguém é puramente bom. Até Valéria hackeia por diversão. Até Lívia mata sem hesitar. Os "heróis" são apenas as pessoas que escolheram o mal menor.
 4.  **A Cidade como Personagem:** Descreva a arquitetura como se ela odiasse os habitantes. Prédios que "esmagam o horizonte", ruas que "engolem esperanças", chuva que "tenta afogar a história".
 5.  **Tecnologia Falha:** Nada funciona perfeitamente. Telas piscam, baterias morrem, implantes rejeitam. O futuro é quebrado e consertado com fita adesiva.

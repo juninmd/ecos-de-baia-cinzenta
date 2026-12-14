@@ -1,27 +1,27 @@
 ---
 image: /capitulo_37.jpg
-Personagens Presentes: Gabriel "Gabo" Moretti, Capitão Jonas Vilar, Elena Moretti, Valéria "Val" Cruz
+Personagens Presentes: Gabriel "Gabo" Moretti, Capitão Jonas Vilar, Lívia Moretti, Valéria "Val" Cruz
 Localização: "Delegacia do Setor 4"
 ---
 # Capítulo 37: O Ninho da Serpente
 
 A Delegacia Central do Setor 4, o último bastião de "lei" na borda da Zona Industrial, parecia menos um posto policial e mais uma fortaleza sitiada medieval. Empilhadas na frente da entrada principal, barreiras de concreto Jersey estavam entrelaçadas com arame farpado e carcaças de drones abatidos. Policiais exaustos, cujos uniformes azuis estavam cinzentos de fuligem, patrulhavam o perímetro com o nervosismo de quem sabe que está em desvantagem numérica e tecnológica. Como a rede elétrica havia caído dias atrás, apenas fogueiras acesas dentro de latões de óleo iluminavam a fachada, projetando sombras longas e distorcidas que pareciam dançar nas paredes marcadas por balas.
 
-Elena parou o Cobalt fora da linha de tiro. Gabo continuava no banco do passageiro, com a perna imobilizada e o braço na tipoia. A cadeira estava no porta-malas. Val abriu a Caronte e colocou os dois cartuchos restantes; a Glock de Elena tinha um tiro.
+Lívia parou o Cobalt fora da linha de tiro. Gabo continuava no banco do passageiro, com a perna imobilizada e o braço na tipoia. A cadeira estava no porta-malas. Val abriu a Caronte e colocou os dois cartuchos restantes; a Glock de Lívia tinha um tiro.
 
 — Entrada de custódia — disse Gabo. — Tem interfone a bateria e uma janela para conferir quem chega. Primeiro chama. Não quero outra porta arrombada sobre gente que não vimos.
 
-Elena contornou a barricada sozinha, com as mãos abertas. O policial que veio ao visor reconheceu Gabo, mas exigiu que guardassem as armas. Ela mostrou a ficha da escola antes do antigo distintivo. Precisavam de atendimento, rádio e transporte; também traziam um relato sobre reféns na avenida.
+Lívia contornou a barricada sozinha, com as mãos abertas. O policial que veio ao visor reconheceu Gabo, mas exigiu que guardassem as armas. Ela mostrou a ficha da escola antes do antigo distintivo. Precisavam de atendimento, rádio e transporte; também traziam um relato sobre reféns na avenida.
 
 Dois agentes ajudaram a passar Gabo para a cadeira e empurraram pela rampa da doca. No corredor de custódia, pessoas sem conexão murmuravam diante de telas desligadas. Val começou a falar em abstinência e parou diante de um homem com um corte infectado.
 
 — Tem alguém da saúde aqui? — perguntou.
 
-A plantonista tinha saído para buscar suprimentos. Um agente anotou os ferimentos e prometeu chamar a equipe pelo rádio quando encontrasse uma frequência livre. Elena entregou cópia do endereço da van, pediu número de registro e acrescentou que precisava prestar depoimento sobre os tiros na Avenida da Indústria. Não esperaria Gabo escolher uma versão conveniente.
+A plantonista tinha saído para buscar suprimentos. Um agente anotou os ferimentos e prometeu chamar a equipe pelo rádio quando encontrasse uma frequência livre. Lívia entregou cópia do endereço da van, pediu número de registro e acrescentou que precisava prestar depoimento sobre os tiros na Avenida da Indústria. Não esperaria Gabo escolher uma versão conveniente.
 
-A sala de Vilar no segundo andar ficava inacessível pela cadeira. Foram dois policiais que a levaram pelos lances; Elena sustentou a perna, e todos pararam no patamar. Val ficou com as bolsas e o módulo de Aria no deck. Ela não ofereceu hackear uma tranca mecânica enquanto esperavam socorro.
+A sala de Vilar no segundo andar ficava inacessível pela cadeira. Foram dois policiais que a levaram pelos lances; Lívia sustentou a perna, e todos pararam no patamar. Val ficou com as bolsas e o módulo de Aria no deck. Ela não ofereceu hackear uma tranca mecânica enquanto esperavam socorro.
 
-No corredor superior, a porta do capitão estava entreaberta. O agente da frente ia chamar quando a voz de Vilar pediu uma vaga para a família. Gabo lhe fez sinal para esperar. Elena ligou o gravador do telefone.
+No corredor superior, a porta do capitão estava entreaberta. O agente da frente ia chamar quando a voz de Vilar pediu uma vaga para a família. Gabo lhe fez sinal para esperar. Lívia ligou o gravador do telefone.
 
 Pela fresta da porta entreaberta, ele viu a cena.
 
@@ -35,7 +35,7 @@ Vilar, um homem que Gabo respeitara como um pai substituto por anos, estava enfi
 
 Gabo sentiu um gosto de bile e traição na boca. O mundo acabava lá fora, a cidade se afogava em sangue, e os ratos continuavam negociando queijo. Ele não sentiu raiva; sentiu uma tristeza profunda, exaustiva.
 
-Elena empurrou a porta. O policial que ajudara na escada permaneceu no corredor, ouvindo a gravação junto com eles.
+Lívia empurrou a porta. O policial que ajudara na escada permaneceu no corredor, ouvindo a gravação junto com eles.
 
 O estrondo fez Vilar pular e derrubar uma barra de ouro. Ele levou a mão ao coldre da cintura, instinto puro, mas parou ao ver o colega de plantão testemunhando a cena. A Caronte permanecia fechada na bolsa.
 
@@ -43,7 +43,7 @@ O estrondo fez Vilar pular e derrubar uma barra de ouro. Ele levou a mão ao col
 
 — Moretti... — Vilar empalideceu, parecendo encolher dentro da farda. — Você... disseram que você estava morto na Zona Morta.
 
-— Infelizmente para você, eu sou difícil de matar. — O agente empurrou a cadeira para dentro. Elena e Val entraram logo atrás. — Vendendo a delegacia para o Sindicato, Jonas? Depois de trinta anos de serviço? Depois de tudo que passamos?
+— Infelizmente para você, eu sou difícil de matar. — O agente empurrou a cadeira para dentro. Lívia e Val entraram logo atrás. — Vendendo a delegacia para o Sindicato, Jonas? Depois de trinta anos de serviço? Depois de tudo que passamos?
 
 — Não tem mais delegacia, Gabo! — gritou Vilar, o suor escorrendo pela careca brilhante. — Acabou! A Aeterna caiu, mas o Sindicato vai herdar as cinzas! Eles estão vindo com blindados, com ciborgues de guerra! Eles vão nos massacrar! Eu só estou tentando salvar minha esposa, meus filhos!
 
@@ -67,7 +67,7 @@ Do outro lado, houve um silêncio, seguido por uma risada seca.
 
 — Venham — disse Gabo. — As portas estão abertas. Mas tragam sacos para corpos. Muitos deles.
 
-Gabo soltou o transmissor. Elena guardou a frequência e o áudio: aquele rádio ainda podia chamar ajuda. A voz de Kael estava mais áspera do que na Torre; sobrevivera, mas não tinham confirmado como saíra de lá.
+Gabo soltou o transmissor. Lívia guardou a frequência e o áudio: aquele rádio ainda podia chamar ajuda. A voz de Kael estava mais áspera do que na Torre; sobrevivera, mas não tinham confirmado como saíra de lá.
 
 Vilar olhava para ele, aterrorizado.
 
@@ -83,7 +83,7 @@ Vilar olhou para as próprias mãos vazias. Ele olhou para o ouro no chão, depo
 
 Sirenes começaram a tocar lá fora, seguidas pelo som inconfundível de um veículo blindado arrebentando a barricada de concreto. Tiros começaram a estalar.
 
-— Eles chegaram — disse Elena, engatilhando sua pistola.
+— Eles chegaram — disse Lívia, engatilhando sua pistola.
 
 Gabo olhou para Vilar.
 

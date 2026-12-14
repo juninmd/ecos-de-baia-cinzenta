@@ -2,7 +2,7 @@
 Título: Catraca
 Data In-Game: Quarto dia na Velha Baía
 Localização: Pátio Externo e Canal de Drenagem, Velha Baía
-Personagens Presentes: Gabo, Valéria, Elias, Elena, Anselmo Braga
+Personagens Presentes: Gabo, Valéria, Elias, Lívia, Anselmo Braga
 ---
 
 # Capítulo 234: Catraca
@@ -67,7 +67,7 @@ Ficamos até o sol começar a descer.
 
 Dois trabalhadores aceitaram turnos de guarda. Pelo rádio, o abrigo do Setor 4 respondeu que poderia receber Braga em dois dias, se a estrada continuasse aberta. Não era uma garantia. Era uma alternativa, e eu ouvi a mensagem inteira.
 
-A Elena foi cuidar da tiragem porque o mundo não para. O Elias ficou de guarda até as três e depois eu mandei ele comer. Valéria organizou com os dois trabalhadores um revezamento de observação, água e verificação das algemas. Depois ficou comigo no primeiro turno.
+A Lívia foi cuidar da tiragem porque o mundo não para. O Elias ficou de guarda até as três e depois eu mandei ele comer. Valéria organizou com os dois trabalhadores um revezamento de observação, água e verificação das algemas. Depois ficou comigo no primeiro turno.
 
 E eu fiquei ali, sentado num caixote a três metros de um homem preso numa rede, porque eu não conseguia sair de perto. Foi ele que puxou assunto, no fim da tarde.
 

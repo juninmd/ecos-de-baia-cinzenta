@@ -124,7 +124,7 @@ Aria cruzava a própria assinatura com os identificadores que conseguia ler. A c
 
 E a frase morreu no ar assim que saiu, porque ele fez a lista mentalmente e a lista estava vazia.
 
-Vilar estava queimado. A imprensa era do Consórcio. Elena estava a seiscentos quilômetros com um cartucho de fita. A Val estava viva e sozinha numa van. A Dra. Nise estava enterrando duas pessoas por dia e não podia parar.
+Vilar estava queimado. A imprensa era do Consórcio. Lívia estava a seiscentos quilômetros com um cartucho de fita. A Val estava viva e sozinha numa van. A Dra. Nise estava enterrando duas pessoas por dia e não podia parar.
 
 Contar para quem?
 

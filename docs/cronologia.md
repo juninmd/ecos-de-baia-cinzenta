@@ -25,7 +25,7 @@ O presente dos 256 capítulos é **2056**. O intervalo entre 7 e 8 é de três s
 | Noivado Gabo/Bia                                   | 2043           | Ele 22, ela 21; Dante ausente, não brindando em pessoa 77.          |
 | Bia descobre a fraude Braga                        | 2050/2051      | Nove anos depois do caso; ruptura seis meses antes de morrer.         |
 | Miranda mata Bia                                   | 2051           | Cinco anos antes da abertura; sem ressurreição.                       |
-| Separação de Elena                                 | Antes da série | 33 no presente; ex-esposa, não irmã. Aria entra depois da separação.  |
+| Separação de Lívia                                 | Antes da série | 33 no presente; ex-esposa, não irmã. Aria entra depois da separação.  |
 
 ## Relógio dos arcos em 2056
 
@@ -49,14 +49,14 @@ O presente dos 256 capítulos é **2056**. O intervalo entre 7 e 8 é de três s
 | 156-177 | Braço direito fraturado 156; tala 157, sem cura por plasma. Cinco dias de atendimento antes da armação externa 177. Nise/equipe fazem o clínico, Vasco o mecânico.                                                                                                                         |
 | 177-222 | Deslocamentos com feridas e falhas persistentes. Mão esquerda de Val tem dano nervoso; luva dá preensão grosseira, sem cura. Encontra Elias 195, técnico 38 anos.                                                                                                                          |
 | 223-227 | Estabilização médica limitada, escolha de Val, opção de partida de Elias. Arquivo carregado em 19 h; armação externa deixada na comporta. Braço humano preservado.                                                                                                                         |
-| 228-240 | Sete dias na Velha Baía. Índice 229 e amostra de 300 originais não equivalem a 47.311 assinaturas autenticadas. Gabo recusa custódia 234 e executa Braga 235. Transmissões de Arthur lidas 236. Elena ferida 238, encontrada morta 239 na sétima madrugada, enterrada 240 na sétima tarde. |
+| 228-240 | Sete dias na Velha Baía. Índice 229 e amostra de 300 originais não equivalem a 47.311 assinaturas autenticadas. Gabo recusa custódia 234 e executa Braga 235. Transmissões de Arthur lidas 236. Lívia ferida 238, encontrada morta 239 na sétima madrugada, enterrada 240 na sétima tarde. |
 | 231    | Segunda tarde na Velha Baía, dentro dos sete dias de 228-240 (o texto não numera o dia). Pasta E-002 e ficha de consentimento 002 no prédio do Arquivo; pulso 902.4 ouvido no rádio. |
-| 241-256 | Dias 1 a 16 depois do enterro de Elena; o mês de dezembro de 2056 aparece explicitamente a partir de 251. Carta de Fé Pública (241), Mesa e salvo-conduto (243-245), julgamento de Gabo e de Marco (249-255), Vilar morto na noite de 252, Bio-Dante desligado em 254, sentença em 255, primeira porta em 256. |
+| 241-256 | Dias 1 a 16 depois do enterro de Lívia; o mês de dezembro de 2056 aparece explicitamente a partir de 251. Carta de Fé Pública (241), Mesa e salvo-conduto (243-245), julgamento de Gabo e de Marco (249-255), Vilar morto na noite de 252, Bio-Dante desligado em 254, sentença em 255, primeira porta em 256. |
 
 ## Estados que não podem regredir
 
 - Gabo nunca fuma. Alucinação de tabaco é sofrimento, não acesso ao pai real. Autolesão cobra função e não constitui tratamento; a visão cessa 227 sem apagar a infância abusiva.
-- Colar de Sol dado por Helena antes 1; o pingente de Elena é outro objeto, recebido 239 e usado 240.
+- Colar de Sol dado por Helena antes 1; o pingente de Lívia é outro objeto, recebido 239 e usado 240.
 - Leviatã, o lançador, fica para trás 25. As máquinas anfíbias homônimas de 47 são outra coisa. Caronte tem dois canos e exige recarga.
 - Aria: avatar de mulher adulta, cabelo platinado, olhos azul/âmbar e jaqueta grafite de gola alta. Projeção sem massa, dependente de emissor e energia; voz própria. Bia é fonte explorada, não identidade de Aria.
 - Aria: saída danificada 98, texto 99, dock 111, curto 120, reparo 127, reinício 136, morte 169. Gravações posteriores não são instância ativa.

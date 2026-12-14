@@ -2,7 +2,7 @@
 Título: O Justo
 Data In-Game: Quinta madrugada na Velha Baía
 Localização: Pátio Externo, Velha Baía
-Personagens Presentes: Gabo, Valéria, Elena, Anselmo Braga
+Personagens Presentes: Gabo, Valéria, Lívia, Anselmo Braga
 ---
 
 # Capítulo 235: O Justo
@@ -11,7 +11,7 @@ Não dormi. Passei a noite no galpão, entre as pilhas do arquivo, com a lampari
 
 ---
 
-A Elena me achou às quatro. Sentou no chão de novo, do mesmo jeito, e não trouxe copo dessa vez.
+A Lívia me achou às quatro. Sentou no chão de novo, do mesmo jeito, e não trouxe copo dessa vez.
 
 — Eu vou fazer, — falei.
 
@@ -35,7 +35,7 @@ Eu fiquei quieto.
 
 — Se você chamar de outra coisa, — ela continuou, — daqui a dez anos você vai fazer de novo com menos cuidado. É assim que começa. Você mesmo me contou como começa.
 
-— Elena.
+— Lívia.
 
 — Fala.
 
@@ -53,7 +53,7 @@ Fui ao portão às cinco e vinte, com o céu ainda cinza. Ele estava acordado. A
 
 — Bom dia, Braga. Ele reparou na minha mão. Eu estava com a *Caronte* apoiada no ombro pela alça, porque com o braço direito quebrado na tipoia não dá para carregar de outro jeito.
 
-— Ah, — ele disse. E foi só isso. Um "ah" pequeno, de quem confere uma encomenda que chegou. A Valéria estava na passarela. Antes de eu sair, ela tinha me pedido para entregar a arma e esperar a custódia. Eu recusei. Ela avisou Elena pelo rádio e ficou lá em cima, olhando para mim; se atirasse ou avançasse, arriscaria um disparo contra os trabalhadores que vinham pelo corredor. Agachei ao lado dele.
+— Ah, — ele disse. E foi só isso. Um "ah" pequeno, de quem confere uma encomenda que chegou. A Valéria estava na passarela. Antes de eu sair, ela tinha me pedido para entregar a arma e esperar a custódia. Eu recusei. Ela avisou Lívia pelo rádio e ficou lá em cima, olhando para mim; se atirasse ou avançasse, arriscaria um disparo contra os trabalhadores que vinham pelo corredor. Agachei ao lado dele.
 
 — Antes eu quero dizer duas coisas.
 
@@ -129,13 +129,13 @@ Tirei o caderninho do bolso dele. Peguei a cinta laranja que ele usou no Duarte,
 
 — Que saída?
 
-— A custódia no Setor 4. A resposta do rádio, os dois voluntários e a sua recusa em esperar. Você não pode pedir à Elena um relato inteiro e omitir isso.
+— A custódia no Setor 4. A resposta do rádio, os dois voluntários e a sua recusa em esperar. Você não pode pedir à Lívia um relato inteiro e omitir isso.
 
 Olhei para ela. O rosto continuava quase imóvel. Eu tinha confundido falta de inflexão com falta de julgamento.
 
 — Registra.
 
-— Eu pedi que você esperasse e avisei Elena. Não vou fingir que era tarde demais para escolher outra coisa. Eu levantei a cabeça devagar.
+— Eu pedi que você esperasse e avisei Lívia. Não vou fingir que era tarde demais para escolher outra coisa. Eu levantei a cabeça devagar.
 
 — Val.
 
@@ -143,8 +143,8 @@ Olhei para ela. O rosto continuava quase imóvel. Eu tinha confundido falta de i
 
 — Val, isso foi—
 
-— **Não**, — ela repetiu. — Ainda não. — E virou o rosto para o galpão, onde a Elena já estava acordando as prensas. — Mas eu registrei.
+— **Não**, — ela repetiu. — Ainda não. — E virou o rosto para o galpão, onde a Lívia já estava acordando as prensas. — Mas eu registrei.
 
-Ela foi buscar uma pá. E eu fiquei mais um pouco de joelhos no cascalho, ao lado de um homem que eu escolhera matar mesmo depois de receber uma alternativa, e sabendo que Elena podia investigar e publicar a morte dele sem depender da minha permissão. O sol subiu de vez.
+Ela foi buscar uma pá. E eu fiquei mais um pouco de joelhos no cascalho, ao lado de um homem que eu escolhera matar mesmo depois de receber uma alternativa, e sabendo que Lívia podia investigar e publicar a morte dele sem depender da minha permissão. O sol subiu de vez.
 
 Cor de latão velho, indiferente como sempre.

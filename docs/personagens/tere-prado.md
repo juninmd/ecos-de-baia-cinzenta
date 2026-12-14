@@ -19,7 +19,7 @@
 
 ### ⏳ Linha do Tempo e Evolução Visual
 
-* **Capítulos 228-240:** Opera a prensa da Elena sem aparecer.
+* **Capítulos 228-240:** Opera a prensa da Lívia sem aparecer.
 * **Capítulo 243:** Eleita presidente da Mesa pelos onze assentamentos, por oito tipos T contra três espaços.
 * **Capítulos 244-255:** Recebe o selo de Marco (244); lê a Carta inteira em pé, sem pular uma vírgula (245); lê a proposta de Krell duas vezes (251); preside e lê a sentença (255). O caderninho de Braga não fica com ela: em 246 está com Valéria, que o decifra com Elias.
 * **Atualidade:** Viva; a sentença sai na primeira página da tiragem (255).

@@ -1,6 +1,6 @@
 ---
 image: /capitulo_103.jpg
-Personagens Presentes: Gabriel "Gabo" Moretti, Elena Moretti, Roberto Miranda e protótipos
+Personagens Presentes: Gabriel "Gabo" Moretti, Lívia Moretti, Roberto Miranda e protótipos
 Participação em referência: Silas Vance, Dante Moretti
 Localização: 'Zona de Exclusão Sul - Subsolo do "Berçário"'
 ---
@@ -11,27 +11,27 @@ O som do disparo do revólver de Gabo não ecoou como deveria. O ar úmido e pes
 
 A criatura que saltara sobre eles foi atingida no meio do salto. O projétil calibre .38, uma relíquia de um mundo anterior aos escudos energéticos, perfurou a massa de carne exposta. Não houve sangue, apenas um spray de fluido amarelado e viscoso. A coisa caiu se debatendo, emitindo um guincho que lembrava o som de metal sendo rasgado.
 
-— Não pare! — gritou Elena, disparando sua espingarda contra outra sombra que se desprendia do teto.
+— Não pare! — gritou Lívia, disparando sua espingarda contra outra sombra que se desprendia do teto.
 
 Gabo tentou recuar, mas suas pernas não responderam com a agilidade necessária. As órteses chiavam sob a tensão. *Clique-clique-clique*. O som mecânico parecia atraí-los.
 
-Mais três daquelas coisas — os "Protótipos", como Elena os chamara — surgiram por trás dos tanques de cultivo. Eram pesadelos anatômicos: torsos humanos fundidos a membros alongados e articulados de forma errada, reforçados por pistões hidráulicos enferrujados que pareciam ter crescido de dentro dos ossos.
+Mais três daquelas coisas — os "Protótipos", como Lívia os chamara — surgiram por trás dos tanques de cultivo. Eram pesadelos anatômicos: torsos humanos fundidos a membros alongados e articulados de forma errada, reforçados por pistões hidráulicos enferrujados que pareciam ter crescido de dentro dos ossos.
 
 — Parecem seguir os estalos das minhas travas! — gritou Gabo, vendo as criaturas virarem as cabeças sem rosto a cada passo. — Não sei se conseguem enxergar!
 
-— Então pare de se mexer e atire! — retrucou Elena.
+— Então pare de se mexer e atire! — retrucou Lívia.
 
 O cubo preto no bolso de Gabo vibrava com tanta intensidade que seus dentes doíam. A cada pulsação do coração gigante pendurado no teto, o cubo respondia. *BUM-BUM* no teto. *VIBR-VIBR* no bolso.
 
 Uma das criaturas avançou, rápida como uma aranha. Gabo firmou a base, sentindo as travas das órteses morderem suas coxas, e disparou duas vezes. A criatura cambaleou, mas não caiu. Ela não sentia dor. Não havia choque sistêmico. Era apenas carne cumprindo uma programação biológica.
 
-— A porta! — Elena apontou para uma escotilha de manutenção lateral, meio coberta por vinhas pulsantes. — Temos que sair do átrio principal!
+— A porta! — Lívia apontou para uma escotilha de manutenção lateral, meio coberta por vinhas pulsantes. — Temos que sair do átrio principal!
 
 — Vá! — gritou Gabo. — Eu seguro eles!
 
 — Não seja idiota, herói! Suas pernas vão travar se você ficar parado muito tempo!
 
-Elena correu, disparando para criar uma barreira de chumbo. Gabo girou o corpo, o peso do metal em suas pernas quase o desequilibrando. Ele viu uma das criaturas saltar na direção de Elena.
+Lívia correu, disparando para criar uma barreira de chumbo. Gabo girou o corpo, o peso do metal em suas pernas quase o desequilibrando. Ele viu uma das criaturas saltar na direção de Lívia.
 
 Sem pensar, Gabo arrancou o cubo do bolso e o ergueu.
 
@@ -47,13 +47,13 @@ As criaturas pararam instantaneamente, como marionetes que tiveram as cordas cor
 
 O cubo em sua mão ficou quente, quase insuportável. A luz acompanhava as pulsações do coração. Gabo não sabia que informação o objeto estava transmitindo.
 
-— Gabo, agora! — Elena já estava na escotilha, girando a manivela enferrujada.
+— Gabo, agora! — Lívia já estava na escotilha, girando a manivela enferrujada.
 
 As criaturas gritaram em uníssono — um coro de vozes humanas distorcidas — e avançaram todas de uma vez.
 
 Gabo se virou e correu. Ou tentou. O movimento foi uma marcha forçada, desajeitada. *Estalo-arrasto-estalo*. Ele sentia o hálito quente das coisas em seu pescoço.
 
-Ele se jogou pela escotilha aberta no momento em que uma garra de osso e metal raspou a blindagem de suas costas. Elena bateu a porta e girou a trava.
+Ele se jogou pela escotilha aberta no momento em que uma garra de osso e metal raspou a blindagem de suas costas. Lívia bateu a porta e girou a trava.
 
 Algo se chocou contra o metal do outro lado com a força de um vagão de trem. *BONG*.
 
@@ -61,11 +61,11 @@ A porta aguentou.
 
 Gabo escorregou pela parede até o chão, ofegante. Suas pernas tremiam incontrolavelmente, os músculos gritando em protesto contra o metal rígido das órteses.
 
-— Você está bem? — Elena se ajoelhou ao lado dele, verificando a munição da espingarda.
+— Você está bem? — Lívia se ajoelhou ao lado dele, verificando a munição da espingarda.
 
-— Nunca estive melhor — mentiu ele, enxugando o suor frio da testa. Ele olhou para o cubo, que agora pulsava suavemente com uma luz azulada, sincronizada com sua respiração. — O que diabos é isso, Elena? Por que eles obedeceram?
+— Nunca estive melhor — mentiu ele, enxugando o suor frio da testa. Ele olhou para o cubo, que agora pulsava suavemente com uma luz azulada, sincronizada com sua respiração. — O que diabos é isso, Lívia? Por que eles obedeceram?
 
-Elena olhou para o objeto com uma mistura de fascínio e repulsa.
+Lívia olhou para o objeto com uma mistura de fascínio e repulsa.
 
 — Porque isso não é uma chave, Gabo. É uma coroa.
 
@@ -77,17 +77,17 @@ Eles estavam em um corredor estreito, iluminado por luzes de emergência vermelh
 
 — Silas Vance? — arriscou Gabo.
 
-— O perfil 001 leva o nome do seu pai. — Elena se levantou e ajudou-o a ficar de pé. — Silas pode ter usado o nome ou uma cópia. Não posso provar mais do que está no caderno.
+— O perfil 001 leva o nome do seu pai. — Lívia se levantou e ajudou-o a ficar de pé. — Silas pode ter usado o nome ou uma cópia. Não posso provar mais do que está no caderno.
 
 Gabo sentiu um calafrio que nada tinha a ver com a temperatura fria do corredor.
 
-— Dante está morto, Elena. Eu vi o corpo.
+— Dante está morto, Lívia. Eu vi o corpo.
 
 — O corpo morreu — concordou ela, começando a andar pelo corredor. — A Aeterna guardou registros dele. Alguém pode estar tentando colocá-los num corpo novo. Isso não diz o que essa cópia quer.
 
 Eles caminharam em silêncio por alguns minutos, o som distante dos golpes na porta ficando para trás. O corredor parecia se estender infinitamente, descendo ainda mais nas entranhas da terra.
 
-De repente, o terminal no pulso de Elena apitou. Mas não foi um alerta de sistema. Foi uma mensagem de texto, simples, em código ASCII verde.
+De repente, o terminal no pulso de Lívia apitou. Mas não foi um alerta de sistema. Foi uma mensagem de texto, simples, em código ASCII verde.
 
 `>> O SILÊNCIO NÃO PROTEGE NINGUÉM, DETETIVE.`
 
@@ -95,7 +95,7 @@ Gabo leu a mensagem por cima do ombro dela.
 
 — Quem mandou isso? Não tem sinal aqui embaixo.
 
-— Não veio de fora — disse Elena, pálida. — Veio de dentro da rede interna.
+— Não veio de fora — disse Lívia, pálida. — Veio de dentro da rede interna.
 
 — O Gênesis?
 
@@ -111,13 +111,13 @@ Gabo reconheceu a voz imediatamente. Era a voz de um fantasma. Ou de alguém que
 
 Roberto Miranda. O homem que Gabo vira afastar-se do beco onde Bia morreu, e que negara ter atirado. Ele o deixara vivo no Hub; a voz voltara pelo rádio, mas ninguém vira quem o recolheu.
 
-— *Gabo, meu velho amigo* — a voz continuou, destilando ironia. — *Vejo que você ainda não largou o hábito de se meter onde não é chamado. E vejo que trouxe visitas. Elena... sempre a pedra no sapato da família.*
+— *Gabo, meu velho amigo* — a voz continuou, destilando ironia. — *Vejo que você ainda não largou o hábito de se meter onde não é chamado. E vejo que trouxe visitas. Lívia... sempre a pedra no sapato da família.*
 
-— Ele está vivo? — perguntou Elena.
+— Ele está vivo? — perguntou Lívia.
 
 — *Vivo é uma palavra forte* — respondeu a voz, ecoando por todos os lados. — *Digamos que fui... reciclado. O Projeto Gênesis não desperdiça recursos. Principalmente recursos com talentos táticos.*
 
-O corredor à frente deles se iluminou. Uma porta se abriu no final, revelando uma sala de controle cheia de monitores. Elena apontou a folha da planta: o registro seguinte da fila de Elara ficava naquele terminal. No centro, sentado numa cadeira feita de carne e fios, estava uma figura.
+O corredor à frente deles se iluminou. Uma porta se abriu no final, revelando uma sala de controle cheia de monitores. Lívia apontou a folha da planta: o registro seguinte da fila de Elara ficava naquele terminal. No centro, sentado numa cadeira feita de carne e fios, estava uma figura.
 
 Não era mais Roberto Miranda. Pelo menos, não inteiramente. Metade de seu rosto era o de sempre, o sorriso cínico intacto. A outra metade era uma massa de sensores óticos e pele sintética translúcida. Seu corpo estava conectado à cadeira, fundido a ela.
 

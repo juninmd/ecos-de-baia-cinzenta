@@ -1,6 +1,6 @@
 ---
 image: /capitulo_106.jpg
-Personagens Presentes: Inspetor Rangel, Gabriel "Gabo" Moretti, Dante Moretti, Elena Moretti
+Personagens Presentes: Inspetor Rangel, Gabriel "Gabo" Moretti, Dante Moretti, Lívia Moretti
 Localização: "Superfície - Acesso de Manutenção Sul"
 ---
 # Capítulo 106: O Preço da Alvorada
@@ -10,15 +10,15 @@ O primeiro sinal do mundo exterior não foi a luz, mas o cheiro.
 
 Depois de horas respirando o ar reciclado, metálico e adocicado de sangue do Berçário, o fedor de ozônio, lixo molhado e maresia de Baía Cinzenta parecia perfume.
 
-Gabo emergiu do bueiro de manutenção, puxando-se com os braços. Elena o ajudara na escada depois que a porta presa pelo pé de cabra cedeu atrás deles. As órteses danificadas eram peso morto; a trava do joelho direito prendia a cinta a cada movimento.
+Gabo emergiu do bueiro de manutenção, puxando-se com os braços. Lívia o ajudara na escada depois que a porta presa pelo pé de cabra cedeu atrás deles. As órteses danificadas eram peso morto; a trava do joelho direito prendia a cinta a cada movimento.
 
 Ele rolou para o asfalto úmido, ofegante. O céu acima era de um cinza chumbo, clareando lentamente no leste. A alvorada estava chegando, uma mancha pálida tentando perfurar a camada eterna de poluição.
 
 Ficou de barriga para cima por três segundos, o tempo de o corpo decidir se ainda servia. O joelho direito estalou e a cinta plástica rasgou mais um pouco. Havia um corte no antebraço que ele não lembrava de ter feito, e a manga em volta estava rígida de sangue seco. Lá em cima, o céu tinha a cor de água de lavar louça.
 
-— Gabo? — A voz de Elena veio de baixo.
+— Gabo? — A voz de Lívia veio de baixo.
 
-Ele se virou e estendeu a mão. Elena subiu, o rosto manchado de graxa e poeira, os olhos verdes arregalados de choque. Ela segurava a escopeta com tanta força que seus dedos estavam brancos.
+Ele se virou e estendeu a mão. Lívia subiu, o rosto manchado de graxa e poeira, os olhos verdes arregalados de choque. Ela segurava a escopeta com tanta força que seus dedos estavam brancos.
 
 E então, o terceiro.
 
@@ -36,7 +36,7 @@ Dante abriu os olhos. Eles varreram a rua deserta, os prédios em ruínas, os ca
 
 — A cidade está... quieta — observou ele.
 
-Elena tinha tirado um gravador do bolso do casaco. Modelo antigo, de fita, com o botão vermelho gasto de tanto dedo.
+Lívia tinha tirado um gravador do bolso do casaco. Modelo antigo, de fita, com o botão vermelho gasto de tanto dedo.
 
 — Não — disse Gabo, sem virar a cabeça.
 
@@ -48,7 +48,7 @@ Dante não olhou para o gravador. Olhou para o bolso.
 
 — Fita magnética — disse ele, com a paciência de quem corrige um aluno. — Ainda funciona. Guarde. Você vai precisar.
 
-Elena não guardou. Também não apertou o botão. Ficou com o aparelho no meio da mão, como quem segura uma pedra e ainda não decidiu se atira.
+Lívia não guardou. Também não apertou o botão. Ficou com o aparelho no meio da mão, como quem segura uma pedra e ainda não decidiu se atira.
 
 — Nós cortamos a maior parte das conexões depois da Convergência — disse Gabo, apoiando-se num poste. — Chamamos isso de Vazio. Você sabe alguma coisa sobre isso?
 
@@ -80,9 +80,9 @@ Dois carros da polícia, modelos antigos recuperados, frearam bruscamente a vint
 
 Inspetor Rangel saiu do primeiro veículo, a barriga forçando os botões da camisa, o revólver na mão trêmula. Atrás dele, o Oficial Silva e outros dois recrutas apontavam lanternas e armas.
 
-— Parados! — gritou Rangel. — Gabo? Elena?
+— Parados! — gritou Rangel. — Gabo? Lívia?
 
-— Somos nós, Rangel! — gritou Elena, levantando as mãos vazias.
+— Somos nós, Rangel! — gritou Lívia, levantando as mãos vazias.
 
 Rangel baixou a arma, soltando um suspiro. O palito caiu do canto da boca e ele não tentou pegar.
 
@@ -120,7 +120,7 @@ Rangel engoliu em seco.
 
 — Louvável — disse Dante. Ele retirou a mão e olhou para o horizonte, onde o sol finalmente rompia a barreira de poluição, banhando a cidade em uma luz acobreada e doente. — Mas a sobrevivência não é suficiente. A cidade precisa de propósito. Ela precisa de... direção.
 
-— O que você vai fazer? — perguntou Elena, a voz trêmula.
+— O que você vai fazer? — perguntou Lívia, a voz trêmula.
 
 Dante se virou para ela. Seus olhos refletiam o nascer do sol, mas pareciam conter um abismo muito mais profundo.
 

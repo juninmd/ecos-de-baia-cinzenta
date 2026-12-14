@@ -2,12 +2,12 @@
 Título: O Estagiário
 Data In-Game: Primeira tarde na Velha Baía
 Localização: Galpão de Impressão, Velha Baía (Superfície)
-Personagens Presentes: Gabo, Valéria, Elias, Dra. Elara Vance, Elena, Duarte
+Personagens Presentes: Gabo, Valéria, Elias, Dra. Elara Vance, Lívia, Duarte
 ---
 
 # Capítulo 229: O Estagiário
 
-Passamos a tarde conferindo o índice e uma amostra de originais. Uma acusação dessas não se faz com uma pasta; quarenta e sete mil fichas também não se verificam entre o almoço e o pôr do sol. Elias montou uma linha na mesa de carga: abria a caixa, tirava a ficha, lia a linha do segundo aval em voz alta, e passava adiante. Elena anotava. A Dra. Vance conferia a numeração dos originais da amostra contra o registro-mestre aberto na mesa e marcou as divergências para uma segunda conferência. Valéria contava. Elena pediu a Duarte Falcão, operador da rotativa, que rodasse a capa enquanto ela compunha a nota; ele cobriu o interruptor com a mão engraxada. — Se a gente publicar só o total, vão entender que vocês conferiram cada ficha. Ponham os trezentos e a ressalva na página. A prensa espera; quem receber isso precisa saber o que foi verificado. Elena retomou a caneta e escreveu a ressalva antes de liberar o interruptor.
+Passamos a tarde conferindo o índice e uma amostra de originais. Uma acusação dessas não se faz com uma pasta; quarenta e sete mil fichas também não se verificam entre o almoço e o pôr do sol. Elias montou uma linha na mesa de carga: abria a caixa, tirava a ficha, lia a linha do segundo aval em voz alta, e passava adiante. Lívia anotava. A Dra. Vance conferia a numeração dos originais da amostra contra o registro-mestre aberto na mesa e marcou as divergências para uma segunda conferência. Valéria contava. Lívia pediu a Duarte Falcão, operador da rotativa, que rodasse a capa enquanto ela compunha a nota; ele cobriu o interruptor com a mão engraxada. — Se a gente publicar só o total, vão entender que vocês conferiram cada ficha. Ponham os trezentos e a ressalva na página. A prensa espera; quem receber isso precisa saber o que foi verificado. Lívia retomou a caneta e escreveu a ressalva antes de liberar o interruptor.
 
 — Ano vinte e nove: quatrocentas e doze admissões no índice, todas remetendo ao segundo aval de Krell.
 
@@ -51,7 +51,7 @@ Ela pediu água. Elias trouxe. Ela bebeu com as duas mãos e continuou.
 
 — Que ninguém estava comprando um túmulo. — Ela me olhou. — As famílias pagavam fortunas por cuidado perpétuo porque queriam que alguém continuasse existindo. O caixão era o meio. Os donos vendiam o meio. O Viktor foi o primeiro a ver que dava para vender o **fim**.
 
-Elena tinha parado de escrever.
+Lívia tinha parado de escrever.
 
 — Ele fez uma apresentação para a diretoria? — perguntei.
 
@@ -83,7 +83,7 @@ Olhei para a rubrica pequena e firme no canto do papel.
 
 — Procurei meu pai durante quinze anos. Neste ano enfrentei máquinas e homens financiados por esta estrutura. Nenhuma delas era ele. Eram ferramentas dele. Eu estava batendo nos braços de uma máquina achando que era a máquina.
 
-— E ele nunca apareceu, — disse Elena, baixo.
+— E ele nunca apareceu, — disse Lívia, baixo.
 
 — Ele conseguiu manter boa parte das ordens longe das próprias mãos. — Ri. — Não preciso saber se ele puxou um gatilho para cobrar o que autorizou sentado naquela cadeira.
 
@@ -99,7 +99,7 @@ Foi a Valéria quem fechou a conta, do jeito dela, sem cerimônia nenhuma.
 
 — Concordo, — disse a Vance.
 
-— Concordo, — disse Elena.
+— Concordo, — disse Lívia.
 
 Elias levantou a mão, meio sem jeito, e depois percebeu que ninguém tinha pedido votação e a abaixou.
 
@@ -107,7 +107,7 @@ Elias levantou a mão, meio sem jeito, e depois percebeu que ninguém tinha pedi
 
 Olhei para os quatro. A jornalista que passou meses mantendo a rede fora da cúpula montando prensa. A auditora que preservou décadas de registros e passara os últimos meses dentro de um vidro. O técnico de manutenção que não apertou o botão de subir. E Valéria, que continuava ali mesmo quando eu não sabia reconhecer suas respostas, com o módulo de restauração afetiva guardado numa caixa a três metros dali. Ela ainda decidiria se queria usá-lo. Era um exército ridículo. Era o melhor exército que essa cidade já teve.
 
-— Elena, — falei. — Quanto tempo até a primeira tiragem?
+— Lívia, — falei. — Quanto tempo até a primeira tiragem?
 
 Ela olhou o relógio de pulso — analógico, corda manual, claro.
 
@@ -119,11 +119,11 @@ Ela olhou o relógio de pulso — analógico, corda manual, claro.
 
 — E põe a rubrica na capa. — Peguei a ficha e entreguei para ela. — Grande, com o número.
 
-— E com a ressalva — disse Elena. — O índice aponta quarenta e sete mil, trezentas e onze admissões. Abrimos trezentos originais; as rubricas estão presentes, mas ainda não foram autenticadas. Quem vir a capa precisa saber a diferença.
+— E com a ressalva — disse Lívia. — O índice aponta quarenta e sete mil, trezentas e onze admissões. Abrimos trezentos originais; as rubricas estão presentes, mas ainda não foram autenticadas. Quem vir a capa precisa saber a diferença.
 
 — Põe tudo.
 
-Elena olhou para o papel na mão.
+Lívia olhou para o papel na mão.
 
 — Que número?
 

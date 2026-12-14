@@ -1,6 +1,6 @@
 ---
 image: /capitulo_109.jpg
-Personagens Presentes: Dante Moretti, Gabriel "Gabo" Moretti, Elena Moretti, Inspetor Rangel, Dra. Nise e vigia do cais
+Personagens Presentes: Dante Moretti, Gabriel "Gabo" Moretti, Lívia Moretti, Inspetor Rangel, Dra. Nise e vigia do cais
 Localização: "Subsolo da Delegacia da Biblioteca"
 ---
 # Capítulo 109: O Teorema da Chuva
@@ -24,7 +24,7 @@ Dante parou. Ele olhou para Gabo. Seus olhos, antes tão cheios da fúria justa 
 
 — Pronto. Levante-se.
 
-Nise voltou para conferir a pele antes de Elena prender a cinta. Gabo testou primeiro o travamento, depois o desligamento manual. Só então desceu da mesa, apoiado nos dois lados. Quando o pé tocou o chão, o som foi pesado. *Clank*.
+Nise voltou para conferir a pele antes de Lívia prender a cinta. Gabo testou primeiro o travamento, depois o desligamento manual. Só então desceu da mesa, apoiado nos dois lados. Quando o pé tocou o chão, o som foi pesado. *Clank*.
 
 Ele deu um passo. O servomotor recuperado gemeu alto, um som de protesto mecânico. O movimento foi brusco, forte, mas sem qualquer graça.
 
@@ -104,13 +104,13 @@ Eles avançaram para a escuridão do porto.
 Zona Portuária - O Ninho da Aranha
 A chuva caía diferente ali. Não batia no chão com força; parecia ser absorvida pelo ar antes de tocar o concreto.
 
-Elena estava sentada na borda de um contêiner empilhado, observando o horizonte. Abaixo dela, centenas de pessoas se amontoavam em um acampamento improvisado. Eram os "Desconectados", os párias, os hackers que fugiram da purga, as famílias que perderam tudo.
+Lívia estava sentada na borda de um contêiner empilhado, observando o horizonte. Abaixo dela, centenas de pessoas se amontoavam em um acampamento improvisado. Eram os "Desconectados", os párias, os hackers que fugiram da purga, as famílias que perderam tudo.
 
 Mas ali, eles estavam seguros.
 
-Depois de ajudar a prender a órtese, Elena saíra pela porta dos fundos enquanto Dante e Gabo se dirigiam ao blindado. Levou dois geradores de pulso num carrinho e manteve o rádio desligado. A célula do cais escolheu com ela onde instalar os aparelhos.
+Depois de ajudar a prender a órtese, Lívia saíra pela porta dos fundos enquanto Dante e Gabo se dirigiam ao blindado. Levou dois geradores de pulso num carrinho e manteve o rádio desligado. A célula do cais escolheu com ela onde instalar os aparelhos.
 
-Elena estendeu a mão. O ar ao redor dela vibrou.
+Lívia estendeu a mão. O ar ao redor dela vibrou.
 
 Ela havia tecido uma teia invisível. Usando os cabos de alta tensão abandonados e geradores de pulso eletromagnético roubados, a célula dos Desconectados criou uma cúpula de "silêncio digital". Os enlaces de vigilância falhavam nos testes de aproximação. Câmeras locais e registros anteriores continuavam um risco. O bloqueio escondia movimento de parte dos sensores; não apagava aquele quilômetro quadrado do mapa.
 
@@ -118,17 +118,17 @@ Ela havia tecido uma teia invisível. Usando os cabos de alta tensão abandonado
 
 Era um dos vigias do cais, encapuzado e encharcado.
 
-— Eu sei — respondeu Elena, sem se virar. — O Algoritmo não tolera o desconhecido.
+— Eu sei — respondeu Lívia, sem se virar. — O Algoritmo não tolera o desconhecido.
 
 — Podemos lutar? — perguntou o vigia.
 
-Elena olhou para ele, o olhar duro como a chuva que caía sobre o ferro.
+Lívia olhou para ele, o olhar duro como a chuva que caía sobre o ferro.
 
-— Dante traz a tempestade. Ele traz a lógica fria de uma máquina que acha que é um deus. — Elena se levantou. O vento puxou seu capuz. — Nós não vamos lutar com balas. Vamos lutar com a única coisa que ele não consegue calcular.
+— Dante traz a tempestade. Ele traz a lógica fria de uma máquina que acha que é um deus. — Lívia se levantou. O vento puxou seu capuz. — Nós não vamos lutar com balas. Vamos lutar com a única coisa que ele não consegue calcular.
 
 — O quê?
 
-Elena sorriu. Um sorriso triste, de quem sabe o preço do que está por vir.
+Lívia sorriu. Um sorriso triste, de quem sabe o preço do que está por vir.
 
 — O erro humano.
 

@@ -3,7 +3,7 @@ image: /cenas/capitulo_228/cena_4.jpg
 Título: A Mulher de Fora
 Data In-Game: Primeira manhã na Velha Baía
 Localização: Doca de Recebimento Pluvial, Velha Baía (Superfície)
-Personagens Presentes: Gabo, Valéria, Elias, Dra. Elara Vance, Elena
+Personagens Presentes: Gabo, Valéria, Elias, Dra. Elara Vance, Lívia
 ---
 
 # Capítulo 228: A Mulher de Fora
@@ -18,13 +18,13 @@ Elias se levantou de um salto. Valéria já estava de pé, posicionada entre a c
 
 — É civil.
 
-E aí a porta do galpão subiu, e a luz entrou toda de uma vez, e eu tive que fechar os olhos como um bicho. Quando abri, ela estava contra o sol. Cabelo castanho claro preso para trás, escapando em mechas. Jaqueta de campo verde-oliva encharcada de chuva de fora da cúpula. Coturnos. Uma câmera analógica pendurada no ombro e um caderno de papel no bolso do peito. Elena.
+E aí a porta do galpão subiu, e a luz entrou toda de uma vez, e eu tive que fechar os olhos como um bicho. Quando abri, ela estava contra o sol. Cabelo castanho claro preso para trás, escapando em mechas. Jaqueta de campo verde-oliva encharcada de chuva de fora da cúpula. Coturnos. Uma câmera analógica pendurada no ombro e um caderno de papel no bolso do peito. Lívia.
 
 Ela ficou parada na entrada por um tempo longo, olhando para dentro do galpão. Para as quatro toneladas de papel. Para a mulher de cabelo prateado na cadeira de aço. Para o rapaz imundo de macacão. Para a mulher de olhos prateados que apontava uma escopeta na direção dela. E depois para mim. Vi o momento em que ela percebeu o braço imobilizado e a ausência da armação.
 
 — Gabriel.
 
-— Elena.
+— Lívia.
 
 E ficamos assim, a uns quinze metros um do outro, sem que nenhum dos dois soubesse como atravessar aquilo.
 
@@ -38,7 +38,7 @@ Ela mandou os caminhões esperarem. Sentou na borda da cápsula, ao meu lado, co
 
 — O sinal. Quando a comporta abriu, o diferencial de pressão disparou um transponder analógico nessa doca. Um pulso de rádio na faixa de emergência de sessenta anos atrás. — Ela olhou para a Dra. Vance do outro lado do galpão. — Só uma pessoa saberia projetar uma coisa dessas.
 
-— Eu não recebi nada, Elena. Eu não sabia que existia sinal.
+— Eu não recebi nada, Lívia. Eu não sabia que existia sinal.
 
 — Eu sei. — Um sorriso muito pequeno. — Eu monitoro essa faixa desde o recado de antes do Apagão. Até quando estava na cidade, deixava alguém de plantão aqui. Foi a única coisa que a doutora me deixou por escrito antes de sumir.
 
@@ -46,7 +46,7 @@ Levei um segundo.
 
 — Você falou com ela? Antes?
 
-— Uma vez. — Elena olhou para as próprias botas. — Ela me procurou, três semanas antes do Apagão. Disse que existia um arquivo, que era físico, que nenhuma rede ia poder apagar, e que um dia ele ia sair de baixo da terra. E disse que, quando saísse, ia precisar de alguém que soubesse publicar. — Ela deu de ombros. — Foi um dos motivos para eu manter uma equipe do lado de fora, Gabo. A separação foi nossa; não vou transformar aquele fracasso numa operação secreta.
+— Uma vez. — Lívia olhou para as próprias botas. — Ela me procurou, três semanas antes do Apagão. Disse que existia um arquivo, que era físico, que nenhuma rede ia poder apagar, e que um dia ele ia sair de baixo da terra. E disse que, quando saísse, ia precisar de alguém que soubesse publicar. — Ela deu de ombros. — Foi um dos motivos para eu manter uma equipe do lado de fora, Gabo. A separação foi nossa; não vou transformar aquele fracasso numa operação secreta.
 
 E foi aí que eu entendi o que a carta dela realmente queria dizer, meses depois de eu ter lido, e sozinho, e mal.
 
@@ -72,7 +72,7 @@ também queria saber. Ela era minha amiga antes de ser sua mulher.
 Eu me lembrava da lista de testemunhas na nossa mesa, dos copos deixando
 círculos na margem. Lembrava menos do que tinha feito com a lista.
 
-— Você disse que tinha visto Miranda sair do beco — continuou Elena. — Isso
+— Você disse que tinha visto Miranda sair do beco — continuou Lívia. — Isso
 era o que você sabia. Eu marquei uma conversa com a pessoa que podia confirmar
 o horário. Você apareceu antes de mim e usou meu nome para chegar até ela.
 
@@ -99,7 +99,7 @@ por mim.
 — Eu fiquei com medo de acontecer de novo — falei. — Depois da Bia, achei que,
 se chegasse primeiro, podia impedir.
 
-— E quando não conseguiu, tentou me impedir de trabalhar. — Elena dobrou o
+— E quando não conseguiu, tentou me impedir de trabalhar. — Lívia dobrou o
 papel pela mesma marca. — Eu saí do casamento porque já não sabia quando você
 estava me contando a verdade e quando estava decidindo por mim. Não saí da
 cidade naquela noite. Nem desisti do caso por você.
@@ -111,7 +111,7 @@ Ela continuava tendo direito de decidir se falava comigo.
 
 O sol subiu mais um pouco. Elias começou a organizar as caixas com a Vance, e a Valéria carregava, e ninguém chegou perto de nós dois, o que eu suspeito que tenha sido decisão dela.
 
-— Gabo. — A voz de Elena mudou. — Eu preciso perguntar uma coisa e você não vai gostar.
+— Gabo. — A voz de Lívia mudou. — Eu preciso perguntar uma coisa e você não vai gostar.
 
 — Pergunta.
 
@@ -126,7 +126,7 @@ Olhei para o comunicador vazio no meu cinto. Era fácil chamar aquilo de perda d
 
 — Aria falava com a própria voz. Uma mulher adulta. Apareceu como holograma só três vezes. Na primeira, eu quase saquei a arma contra ela. O corpo era luz; a presença não era de mentira.
 
-Elena esperou.
+Lívia esperou.
 
 — Meu pai tinha deixado código no módulo. Durante muito tempo achei que isso
 me dava o direito de decidir o que fazer com ele. A Aria discordou. Mais de
@@ -146,7 +146,7 @@ tinha levado tempo demais para respeitar a diferença.
 — Ela queria recuperar o histórico dela — falei. — Eu queria uma solução que
 não me obrigasse a perder mais ninguém.
 
-Elena sentou mais perto, sem tocar em mim.
+Lívia sentou mais perto, sem tocar em mim.
 
 — Onde ficou o módulo?
 
@@ -158,7 +158,7 @@ A garganta fechou. Esperei passar antes de continuar.
 morreu naquele terminal foi a Aria. Não um equipamento, nem uma resposta que
 meu pai deixou para mim.
 
-Elena olhou para o encaixe vazio do comunicador.
+Lívia olhou para o encaixe vazio do comunicador.
 
 — Então escreve assim quando conseguir.
 
@@ -170,7 +170,7 @@ Foi a Dra. Elara Vance quem quebrou aquilo, porque ela é incapaz de deixar uma 
 
 — Senhora, — ela chamou da cadeira de aço, com a voz ainda rasgada. — A senhora tem prensas?
 
-Elena limpou o rosto com as costas da mão e se levantou. Virou jornalista em três segundos, e eu vi a coisa acontecer.
+Lívia limpou o rosto com as costas da mão e se levantou. Virou jornalista em três segundos, e eu vi a coisa acontecer.
 
 — Três. Duas offset e uma rotativa velha. Papel de baixa gramatura para tiragem alta.
 
@@ -186,7 +186,7 @@ A Vance ficou quieta um instante. Depois assentiu uma vez, com a satisfação se
 
 — Digitalize e preserve os originais. — A voz da doutora ficou dura. — Uma cópia digital isolada é apagável. Papel também queima. Distribua por meios diferentes, guarde a procedência e registre cada retirada de caixa. Não deixem uma única falha levar tudo outra vez.
 
-Elena escreveu no caderno. Papel, caneta.
+Lívia escreveu no caderno. Papel, caneta.
 
 — E por onde a senhora começaria?
 

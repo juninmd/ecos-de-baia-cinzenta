@@ -13,7 +13,7 @@ promoção, data ou morte canônica foi alterada. Aparência e retratos são pro
 
 Usar **T0 = abertura do capítulo 1** para a pré-história. Depois, registrar a
 passagem de dias e anos em cada arco. [227](../../docs/capitulo-227.md) e
-[234](../../docs/capitulo-234.md) atribuem quatro anos ao trabalho de Elena fora
+[234](../../docs/capitulo-234.md) atribuem quatro anos ao trabalho de Lívia fora
 da cúpula. Isso não mede sozinho o intervalo inteiro entre os capítulos 1 e 236.
 "Quinze anos" não pode permanecer igual em todas as épocas por automatismo.
 
@@ -25,7 +25,7 @@ da cúpula. Isso não mede sozinho o intervalo inteiro entre os capítulos 1 e 2
 | Tempo de polícia | 14 anos em 4, 18 em 230 | Pode haver intervalo de quatro anos; precisa ser medido, não presumido |
 | Descoberta de Bia | Seis anos depois da fraude, mais seis meses até morrer, em 230 | Não coincide com morte cinco anos antes de T0 sem ajustar alguma âncora |
 | União com Bia | Abertura de 75.5: oito anos antes, Gabo 22, Bia 21, Dante presente | Dante estaria cativo; idade de Bia diverge da ficha |
-| Separação de Elena | Dois anos antes de T0 na cronologia | Precisa ocorrer depois da história com Bia e do casamento |
+| Separação de Lívia | Dois anos antes de T0 na cronologia | Precisa ocorrer depois da história com Bia e do casamento |
 | Marta | Quatro anos na prisão do pai, dezoito no Dilúvio, em 231 | Sustenta 14 anos de pena, incompatíveis com a idade atual de Gabo no caso |
 
 ## Duas soluções estruturais possíveis
@@ -54,8 +54,8 @@ Os números abaixo são **propostos**, não correções já comprovadas por toda
 | T−8: união com Bia, se mantida nessa data | 22 | Bia teria 26 para morrer aos 29 três anos depois; Dante não pode comparecer vivo |
 | T−5,5: Bia descobre a fraude | 24,5 | Intervalo de dois anos e meio após o caso; separação seis meses antes do assassinato |
 | T−5: Miranda mata Bia | 25 | Preserva a âncora de cinco anos da cronologia e a idade de 29 da ficha de Bia |
-| Entre T−5 e T−2: relação e casamento com Elena | 25–28 | Datas ainda abertas; não inventar duração nem sobrepor vínculos sem confirmação |
-| T−2: separação e saída de Elena | 28 | Preserva a referência inicial; conferir os retornos posteriores |
+| Entre T−5 e T−2: relação e casamento com Lívia | 25–28 | Datas ainda abertas; não inventar duração nem sobrepor vínculos sem confirmação |
+| T−2: separação e saída de Lívia | 28 | Preserva a referência inicial; conferir os retornos posteriores |
 | T0: investigação Olhos de Vidro | 30 | Dez anos de serviço; memórias atualizadas por tempo transcorrido |
 | Apagão/Dilúvio | Conforme intervalo real desde T0 | Braga teria aproximadamente oito anos cumpridos; Marta teria aproximadamente doze |
 
@@ -73,7 +73,7 @@ de idade, 14 de carreira e 12 desde o caso. Esse cálculo é condicional.
 | --- | --- | --- |
 | Gabo | Cena, entrevista, hipótese e custódia | Formação, ingresso, designação de inspetor e responsabilidade pelo caso |
 | Valéria | Redes e análise técnica | Vínculo com DPBC, eventual clandestinidade e mudança para a Nova Ordem |
-| Elena | Apuração, fontes e publicação | Trabalho fora da cúpula e prática de operação/transmissão antes do sacrifício |
+| Lívia | Apuração, fontes e publicação | Trabalho fora da cúpula e prática de operação/transmissão antes do sacrifício |
 | Nise | Medicina legal e limites do exame | Condições do atendimento de emergência; nenhum remédio ou diagnóstico universal |
 | Clara | Apoio e logística humanitária | Treinamento necessário antes de atos clínicos especializados |
 | Weiss | Atendimento e avaliação psicológica | Separação dos papéis e consequência de falsificar laudos |

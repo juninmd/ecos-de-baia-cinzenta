@@ -2,7 +2,7 @@
 Título: Ponto Zero
 Data In-Game: Sexta manhã na Velha Baía
 Localização: Galpão de Impressão, Velha Baía
-Personagens Presentes: Gabo, Valéria, Elias, Elena, Dra. Elara Vance
+Personagens Presentes: Gabo, Valéria, Elias, Lívia, Dra. Elara Vance
 ---
 
 # Capítulo 236: Ponto Zero
@@ -17,7 +17,7 @@ Ele a colocou na mesa e chamou a doutora, porque a essa altura já tinha aprendi
 
 A caixa exalou quando abriu. Ar frio e velho, com cheiro de óleo mineral e sal cristalizado — o mesmo cheiro que subiu do berço dela na galeria. Cheiro de coisa lacrada por gente que esperava não estar viva quando alguém abrisse. Elias virou a cara. Dentro havia rolos de fita e um livro de capa dura, do tipo que operador de rádio usa para registro de turno. Não era o diário de Arthur Vance. Era a **transcrição** — tudo que a Arca N.O.A. transmitiu para a superfície, capturado pela estação da Aeterna e transcrito por um terminal eletromecânico. O livro trazia os carimbos automáticos de recepção; as fitas permitiam conferir erros da transcrição.
 
-A Dra. Elara Vance puxou o livro com as duas mãos. A capa era de couro duro e gelada, e continuou gelada mesmo depois de minutos no colo dela. Abriu ali mesmo, na cadeira de aço no meio do galpão, com as prensas batendo ao fundo. E ficou lendo. Levou quarenta minutos. A Elena mandou parar uma das prensas, depois as outras duas, e o galpão inteiro ficou em silêncio pela primeira vez em cinco dias. Quando terminou, fechou o livro e deixou as mãos em cima dele.
+A Dra. Elara Vance puxou o livro com as duas mãos. A capa era de couro duro e gelada, e continuou gelada mesmo depois de minutos no colo dela. Abriu ali mesmo, na cadeira de aço no meio do galpão, com as prensas batendo ao fundo. E ficou lendo. Levou quarenta minutos. A Lívia mandou parar uma das prensas, depois as outras duas, e o galpão inteiro ficou em silêncio pela primeira vez em cinco dias. Quando terminou, fechou o livro e deixou as mãos em cima dele.
 
 — A última transmissão recebida nesta caixa é do dia noventa e seis — ela disse. — Depois dela, não temos outra. Não sei o que restou do transmissor.
 
@@ -26,7 +26,7 @@ A Dra. Elara Vance puxou o livro com as duas mãos. A capa era de couro duro e g
 Ninguém sabia o que dizer, então eu disse a única coisa que sabia perguntar.
 
 — A senhora quer contar?\
-— Eu quero que fique registrado. — Ela levantou o queixo. — Traga a jornalista. Elena puxou o caderno e sentou no cascalho ao lado da cadeira. E a Dra. Elara Vance leu a última voz do próprio pai em voz alta para nós quatro.
+— Eu quero que fique registrado. — Ela levantou o queixo. — Traga a jornalista. Lívia puxou o caderno e sentou no cascalho ao lado da cadeira. E a Dra. Elara Vance leu a última voz do próprio pai em voz alta para nós quatro.
 
 ---
 
@@ -66,12 +66,12 @@ Eu sabia. Foi no ataque orbital. Eu estava num poço de ventilação no subsolo 
 
 ---
 
-Ninguém falou nada por um tempo muito longo. Foi a Elena que quebrou, e ela quebrou olhando para o caderno dela em vez de para nós dois.
+Ninguém falou nada por um tempo muito longo. Foi a Lívia que quebrou, e ela quebrou olhando para o caderno dela em vez de para nós dois.
 
 — Vocês querem que eu tire essa parte?\
 — Não — disse a doutora.\
 — Doutora—\
-— **Não.** — Ela virou a cadeira de aço com as mãos, encarando a Elena de frente. — Eu passei décadas preservando séries de um arquivo de sessenta e um anos justamente para que ele saísse inteiro. Não vou começar a editar agora que a linha ruim é minha. Depois virou para mim. E eu esperei. Eu não sei o que eu esperava — que ela gritasse, acho. Que me chamasse de assassino, que fosse justo, que fizesse sentido. Ela disse:\
+— **Não.** — Ela virou a cadeira de aço com as mãos, encarando a Lívia de frente. — Eu passei décadas preservando séries de um arquivo de sessenta e um anos justamente para que ele saísse inteiro. Não vou começar a editar agora que a linha ruim é minha. Depois virou para mim. E eu esperei. Eu não sei o que eu esperava — que ela gritasse, acho. Que me chamasse de assassino, que fosse justo, que fizesse sentido. Ela disse:\
 — O senhor tinha três hastes e o disparo estava apontado para o centro da cidade, inspetor. A alternativa escolhida foi a instalação no mar.\
 — Doutora, eu—\
 — **Quantas pessoas moravam naquele retângulo?** Eu abri a boca e não saiu nada.\
@@ -95,7 +95,7 @@ A doutora leu essa parte em voz alta com absoluta firmeza. Depois ficou olhando 
 
 — **É falso, inspetor.** — Os olhos azul-gelo estavam secos, e era pior assim. — Ele não me deixou sozinha. Ele me deixou **com autoridade**. Com acesso, com o arquivo inteiro e com uma chave de estase. Eu tinha tudo que era necessário para encerrar aquele programa. Eu li o protocolo, entendi o protocolo, escrevi que era indefensável, e recomendei que fizessem em escala. Bateu duas vezes na capa, devagar.
 
-— Ele passa noventa e seis dias ordenando manobra para máquina afundada e, no último, encontra tempo para me isentar de uma coisa da qual eu não quero ser isentada. É uma absolvição que eu não aceito. Não vou atestar a honestidade de cento e quarenta páginas só porque reconheço a última mentira. Elena tinha parado de escrever.
+— Ele passa noventa e seis dias ordenando manobra para máquina afundada e, no último, encontra tempo para me isentar de uma coisa da qual eu não quero ser isentada. É uma absolvição que eu não aceito. Não vou atestar a honestidade de cento e quarenta páginas só porque reconheço a última mentira. Lívia tinha parado de escrever.
 
 — A senhora não quer que eu publique.
 
@@ -119,13 +119,13 @@ Fiquei no galpão depois que os outros voltaram ao trabalho. Sentei no cascalho 
 
 ---
 
-Antes de rodar o caderno, a Elena levou o gravador de bobina até a mesa e sentou a doutora na cadeira de aço.
+Antes de rodar o caderno, a Lívia levou o gravador de bobina até a mesa e sentou a doutora na cadeira de aço.
 
 — Leia outra vez. Do começo. Para a fita.
 
 — Eu já li.
 
-— A senhora leu para quatro pessoas. A fita não cansa e não corrige. — Ela encaixou um carretel virgem da gráfica; os registros originais da caixa ficaram separados e identificados. — Esta será a matriz da nossa leitura. Se as doze mil cópias sumirem, essa bobina continua existindo. Levou três horas e quarenta minutos. A doutora leu o livro inteiro sem parar para café, e quando o carretel acabou ela esticou a mão sem pedir nada, e a Elena pôs outro no cabeçote. No fim, a Elena escreveu na etiqueta com caneta de bico: **LEITURA INTEGRAL — E. VANCE**. Embrulhou os carretéis em papel pardo, identificou a ordem e entregou o conjunto à equipe para guardar com as outras cópias.
+— A senhora leu para quatro pessoas. A fita não cansa e não corrige. — Ela encaixou um carretel virgem da gráfica; os registros originais da caixa ficaram separados e identificados. — Esta será a matriz da nossa leitura. Se as doze mil cópias sumirem, essa bobina continua existindo. Levou três horas e quarenta minutos. A doutora leu o livro inteiro sem parar para café, e quando o carretel acabou ela esticou a mão sem pedir nada, e a Lívia pôs outro no cabeçote. No fim, a Lívia escreveu na etiqueta com caneta de bico: **LEITURA INTEGRAL — E. VANCE**. Embrulhou os carretéis em papel pardo, identificou a ordem e entregou o conjunto à equipe para guardar com as outras cópias.
 
 — Devia ficar no cofre — falei.
 
@@ -137,7 +137,7 @@ Antes de rodar o caderno, a Elena levou o gravador de bobina até a mesa e sento
 
 ---
 
-À tarde, a Elena rodou o caderno especial. Dezesseis páginas, doze mil cópias, capa preta. No alto, uma linha só:
+À tarde, a Lívia rodou o caderno especial. Dezesseis páginas, doze mil cópias, capa preta. No alto, uma linha só:
 
 ARCA N.O.A. — AS ÚLTIMAS TRANSMISSÕES DE ARTHUR VANCE, FUNDADOR DA AETERNA S.A.
 E, no rodapé da última página, em corpo miúdo, exatamente como ela pediu:

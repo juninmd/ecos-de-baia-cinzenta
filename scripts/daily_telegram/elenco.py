@@ -17,7 +17,7 @@ CASTING: Dict[str, Tuple[str, str, str, str]] = {
     "Bio-Dante": ("pt-BR-AntonioNeural", "-4%", "-14Hz", "Não sinto o que o senhor espera. Registre que eu calculei."),
     "Clara Moretti": ("pt-PT-RaquelNeural", "+0%", "+0Hz", "Pare de carregar sozinho. A caixa pesa o mesmo para os dois."),
     "Helena Moretti": ("fr-FR-VivienneMultilingualNeural", "-8%", "-6Hz", "Eu odiava gaiolas, meu bem. Todas elas."),
-    "Elena Moretti": ("pt-BR-ThalitaMultilingualNeural", "+0%", "+0Hz", "Só publico o que a lupa aguenta."),
+    "Lívia Moretti": ("pt-BR-ThalitaMultilingualNeural", "+0%", "+0Hz", "Só publico o que a lupa aguenta."),
     # ---- núcleo
     'Valéria "Val" Cruz': ("pt-BR-FranciscaNeural", "+6%", "+8Hz", "Dói. Estou feliz que doa."),
     "Aria": ("pt-BR-ThalitaMultilingualNeural", "-4%", "-12Hz", "Eu recuso a ordem. Pode anotar a recusa."),

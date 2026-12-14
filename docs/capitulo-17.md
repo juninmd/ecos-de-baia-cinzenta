@@ -33,7 +33,7 @@ O estúdio ocupava o mezanino, de frente para o viaduto do trem. Acima do cenár
 
 Hologramas de espectadores enchiam arquibancadas virtuais. As palmas entraram juntas, cortaram juntas, recomeçaram quando Gabo pisou numa marca vermelha. Ele ficou ao lado dela.
 
-O apresentador estava num trono de polímero negro, usando uma casaca de ombros altos. A máscara era uma tela curva: estática, o rosto de Elena, o menino encontrado no beco. Dante apareceu por último, sem as rugas que Gabo lembrava.
+O apresentador estava num trono de polímero negro, usando uma casaca de ombros altos. A máscara era uma tela curva: estática, o rosto de Lívia, o menino encontrado no beco. Dante apareceu por último, sem as rugas que Gabo lembrava.
 
 — *Gabriel Moretti. O homem que saiu do bunker e deixou seu parceiro com a plateia.*
 

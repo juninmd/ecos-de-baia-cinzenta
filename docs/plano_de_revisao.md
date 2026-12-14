@@ -62,9 +62,9 @@ Perfil completo em `docs/personagens.md`.
 | ✔ | Cap. | Título | Função |
 |---|---|---|---|
 | [x] | 229 | O Homem no Portão | Braga se apresenta. Educado. Explica a conta. Mata alguém que não devia, e diz isso. |
-| [x] | 230 | A Conta Antiga | Gabo confessa a Elena; a Dra. Vance aponta que ela e ele fizeram a mesma coisa em escalas diferentes. |
+| [x] | 230 | A Conta Antiga | Gabo confessa a Lívia; a Dra. Vance aponta que ela e ele fizeram a mesma coisa em escalas diferentes. |
 | [x] | 231 | Catraca | A armadilha funciona e vira o problema. Braga revela que sabe da morte de Helena no Dilúvio — pelo pátio do presídio, não por arquivo. |
-| [x] | 232 | O Justo | Gabo o mata rendido, depois de tirar dele a única mentira que o consolava. E manda Elena publicar. |
+| [x] | 232 | O Justo | Gabo o mata rendido, depois de tirar dele a única mentira que o consolava. E manda Lívia publicar. |
 
 ---
 
@@ -79,7 +79,7 @@ Ordem de ataque **por importância narrativa**, não por número. Capítulo de t
 | [x] | Cap. 48 — O Mecanismo da Queda | 570 → **1.633** | ✅ Set piece da Torre do Relógio: mecanismo plantado antes de disparar, Taxidermista com método visível, a dor chegando como silêncio antes de chegar como dor. Nota 9. |
 | [x] | Cap. 42 — Maré Alta | 279 → **1.317** | ✅ O Dilúvio ganhou escala e crime: os diques sem manutenção desde o ano 41, o resgate do ônibus escolar com uma criança perdida e recuperada, e a revelação do funcionário da Companhia de Águas — *"as comportas abriram, sequenciadas; aquilo foi operado"*. Planta o Dilúvio como atentado, não acidente. |
 | [x] | Cap. 46 — Protocolo N.O.A. | 275 → **1.240** | ✅ Reescrito. Arthur Vance vira **pai da Elara e do Silas**, o que amarra três personagens soltos e explica por que uma "consultora externa" mandava no arquivo. E os Leviatãs deixam de ser fio solto: das 38 unidades, 18 apodreceram alagadas, 9 emperraram, 3 pararam na subida — **oito partiram**. O Imperador acordou para conquistar uma cidade já devorada por um predador melhor. |
-| [x] | Cap. 44 — Água Negra | 279 → **1.744** | ✅ O Dilúvio deixa de ser enchente e vira **rota de entrega**: a sequência das comportas leva a coluna d'água por dentro dos tanques da Aeterna. E a menina do casaco amarelo que a Elena tirou do rio no cap. 42 morre envenenada três dias depois — o resgate era o custo, não a vitória. Nota 9. |
+| [x] | Cap. 44 — Água Negra | 279 → **1.744** | ✅ O Dilúvio deixa de ser enchente e vira **rota de entrega**: a sequência das comportas leva a coluna d'água por dentro dos tanques da Aeterna. E a menina do casaco amarelo que a Lívia tirou do rio no cap. 42 morre envenenada três dias depois — o resgate era o custo, não a vitória. Nota 9. |
 | [x] | Cap. 94 — A Praga de Ferro | 317 → **1.605** | ✅ A ferrugem deixa de ser arma e vira **recibo**: é a resposta dos Jardineiros ao preço que Vilar recusou nove dias antes. Ele perde a prótese, o tenente e 214 pessoas — e o texto sustenta que ele decidiu sozinho, sem consultar ninguém. Nota 9. |
 | [x] | Cap. 18 — A Queda | 467 → **1.908** | ✅ Gabo ganha e perde no mesmo capítulo: ombro deslocado permanente, implante da Val frito, e a plateia virtual **aplaudindo** — ele entrega ao Gamemaster o melhor episódio da temporada e sai com um núcleo que o inimigo deixou levar. Nota 9. |
 | [x] | Cap. 28 — O Último Suspiro da Torre | 575 → **1.761** | ✅ Escala (3.847 crachás ativos às 3h10, creche no 40º) e um nome: **Neide R. Santos, conservação**, que sabia o caminho dos dutos e morre porque Gabo gritou "direita" para quem sabia mais que ele. O Gênesis tem carimbo de aprovação humana. Nota **10**. |
@@ -101,7 +101,7 @@ Reescritos: 32, 33, 35, 37, 38, 39, 42, 44, 46, 49, 50, 56, 58, 59, 61, 62, 63, 
 O que o bloco ganhou:
 
 - **A conta do método do Gabo começa aqui.** No cap. 36 ele executa um rapaz que já tinha
-  largado a arma, e a Elena vê. É o plantio direto do arco do Braga (229–232).
+  largado a arma, e a Lívia vê. É o plantio direto do arco do Braga (229–232).
 - **O Dilúvio deixa de ser desastre e vira negócio.** No cap. 57 o rodapé da placa da Nova Baía
   traz a data de emissão do levantamento planialtimétrico: 12 de fevereiro. As comportas
   abriram em 19 de março. A água não destruiu patrimônio — limpou título.

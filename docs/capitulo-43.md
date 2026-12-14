@@ -3,7 +3,7 @@ layout: doc
 title: "Capítulo 43: O Campo de Refugiados"
 description: "A Delegacia Central vira barco salva-vidas, e Gabo descobre que o pior trabalho do mundo é decidir quem entra."
 image: /capitulo_43.jpg
-Personagens Presentes: Gabriel "Gabo" Moretti, Elena Moretti, Valéria "Val" Cruz, Capitão Jonas Vilar, Clara Moretti
+Personagens Presentes: Gabriel "Gabo" Moretti, Lívia Moretti, Valéria "Val" Cruz, Capitão Jonas Vilar, Clara Moretti
 Localização: "Delegacia Central do Setor 4, segundo dia de chuva"
 ---
 
@@ -28,7 +28,7 @@ Empurraram a cadeira de Gabo pela rampa dos fundos, com uma caixa de suprimentos
 
 ---
 
-Elena estava no centro do saguão, em cima de uma escrivaninha virada, sem distintivo.
+Lívia estava no centro do saguão, em cima de uma escrivaninha virada, sem distintivo.
 
 Ela usava uma braçadeira vermelha feita de um pedaço de bandeira do time do bairro, e Gabo notou — com uma pontada de alguma coisa que não era orgulho, era mais velha e mais triste que orgulho — que as pessoas obedeciam à braçadeira. Não ao distintivo dele. À braçadeira dela.
 
@@ -46,7 +46,7 @@ Trinta e três anos e duas noites mal dormidas. Os olhos dela estavam com aquele
 
 — Não dá para saber. — Ajustou a perna sobre o apoio da cadeira. — E não vai dar nunca. É esse o número que ninguém vai escrever em lugar nenhum.
 
-Elena esfregou a cara com as duas mãos.
+Lívia esfregou a cara com as duas mãos.
 
 — Aqui dentro tem trezentas e sete pessoas, Gabo. A comida dura dois dias se ninguém repetir. Água potável... talvez um. E não para de chegar gente.
 
@@ -58,7 +58,7 @@ Gabo riu. Não teve graça nenhuma no som.
 
 — As Cidades Altas devem estar ocupadas construindo muro para a gente não subir.
 
-— Eu sei. — Elena falou baixo. — Deixa ele. É a única coisa que está impedindo aquele homem de encostar a arma no queixo.
+— Eu sei. — Lívia falou baixo. — Deixa ele. É a única coisa que está impedindo aquele homem de encostar a arma no queixo.
 
 ---
 
@@ -114,7 +114,7 @@ Essa é a parte que ninguém conta sobre catástrofe: não é a água. É que a 
 
 Valéria apareceu às sete e vinte com um tablet de tela rachada e uma expressão que fez Gabo se endireitar na cadeira antes de ela falar.
 
-— Gabo. Elena. Tem um problema maior que a comida.
+— Gabo. Lívia. Tem um problema maior que a comida.
 
 — O que é maior que morrer de fome?
 
@@ -126,7 +126,7 @@ Não vermelho de alerta. Vermelho saturado, o vermelho que um sensor mostra quan
 
 — Mercúrio. Chumbo. Solvente clorado. — Val foi lendo, e a voz dela ficava mais fina a cada item. — E uns picos que o sensor não sabe classificar, então ele só registra "orgânico não catalogado", que só quer dizer que o aparelho não identificou o composto. Pode haver rejeito industrial; precisamos de análise para saber o que é.
 
-— A água da enchente — disse Elena.
+— A água da enchente — disse Lívia.
 
 — A água da enchente passou por cima dos depósitos do subsolo industrial. Lavou tudo. — Val engoliu. — Gabo, essa água não é água suja. É rejeito diluído. Não dá para estimar a dose por esse mapa. Mas não podemos tratar essa água como potável, nem prometer segurança com sensores sem calibração.
 
@@ -142,4 +142,4 @@ Entre elas, uma menina pequena com um casaco amarelo grande demais, segurando a 
 
 — Merda — disse Gabo.
 
-Gritou para suspenderem a distribuição. Elena correu até os baldes enquanto um voluntário empurrava sua cadeira. A primeira caneca já voltava vazia.
+Gritou para suspenderem a distribuição. Lívia correu até os baldes enquanto um voluntário empurrava sua cadeira. A primeira caneca já voltava vazia.

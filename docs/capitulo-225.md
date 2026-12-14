@@ -99,7 +99,7 @@ Quinze anos procurando meu pai. Meses olhando a coisa com seu rosto e chamando a
 
 — Por que a senhora entrou no berço? — perguntei, quando consegui.
 
-— Retiraram-me da custódia para a fila do Berçário. Eu usei o transporte de serviço da auditoria antes da entrega final. A baixa nunca foi lançada; deixei a ordem de transferência junto dos cadernos que mandei à Elena. — Ela procurou apoio para a cabeça. — Não consegui avisar de novo depois que entrei neste berço, meses atrás.
+— Retiraram-me da custódia para a fila do Berçário. Eu usei o transporte de serviço da auditoria antes da entrega final. A baixa nunca foi lançada; deixei a ordem de transferência junto dos cadernos que mandei à Lívia. — Ela procurou apoio para a cabeça. — Não consegui avisar de novo depois que entrei neste berço, meses atrás.
 
 — Então a fila não era uma localização — falei.
 

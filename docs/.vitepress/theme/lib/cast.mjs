@@ -12,7 +12,7 @@ export const PORTRAITS = {
   'MORETTI, MARCO': { nome: 'Marco Moretti', anchor: 'marco-moretti', alias: ['Marco'], fases: [[1, '/personagens/marco.png']] },
   'MORETTI, DANTE (original)': { nome: 'Dante Moretti', anchor: 'dante-moretti', alias: ['Dante Moretti'], ate: 104, fases: [[1, '/personagens/dante.jpg']] },
   'BIO-DANTE': { nome: 'Bio-Dante', anchor: 'bio-dante', alias: ['Bio-Dante'], fases: [[1, '/personagens/bio_dante.png']] },
-  'MORETTI, ELENA': { nome: 'Elena Moretti', anchor: 'elena-moretti', alias: ['Elena'], fases: [[1, '/personagens/elena.png'], [104, '/personagens/elena_2.png']] },
+  'MORETTI, LÍVIA': { nome: 'Lívia Moretti', anchor: 'livia-moretti', alias: ['Lívia'], fases: [[1, '/personagens/livia.png'], [104, '/personagens/livia_2.png']] },
   'PRADO, TERESA "TÊ"': { nome: 'Teresa "Tê" Prado', anchor: 'teresa-te-prado', alias: ['Teresa'], fases: [[1, '/personagens/te.png']] },
 }
 

@@ -66,7 +66,7 @@ Gabo abriu a boca e não teve o que dizer. Da escada de emergência já vinha o 
 
 — *Eu seguro a porta* — disse Kael.
 
-Gabo assentiu uma vez. Queria perguntar por que Kael estava fazendo aquilo; queria perguntar também por Elena, pela perna e por todos os outros. A porta tremeu sob o primeiro impacto. Kael apoiou nela o ombro, e Gabo foi até Val.
+Gabo assentiu uma vez. Queria perguntar por que Kael estava fazendo aquilo; queria perguntar também por Lívia, pela perna e por todos os outros. A porta tremeu sob o primeiro impacto. Kael apoiou nela o ombro, e Gabo foi até Val.
 
 ---
 

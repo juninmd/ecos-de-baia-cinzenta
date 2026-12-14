@@ -134,7 +134,7 @@ Gabo ficou olhando para ela um tempo. O Garoto continuava rosnando ao lado dele,
 
 — Uma lista. — Ela apontou para a porta. As raízes subiram pelo batente. — Você vai contar ao Pai.
 
-— De nomes. — Ele guardou a faca. — Gente que morreu por causa de decisão de alguém. Damião Reis, morto no cerco da delegacia. Dilma Farias. Duda. E Éder, que eu matei quando já estava rendido. Elena publicou o que aconteceu com ele. Não basta eu lembrar só dos outros.
+— De nomes. — Ele guardou a faca. — Gente que morreu por causa de decisão de alguém. Damião Reis, morto no cerco da delegacia. Dilma Farias. Duda. E Éder, que eu matei quando já estava rendido. Lívia publicou o que aconteceu com ele. Não basta eu lembrar só dos outros.
 
 — Nós temos todos eles aqui dentro.
 

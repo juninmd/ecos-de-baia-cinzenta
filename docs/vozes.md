@@ -17,7 +17,7 @@ Gerado por `scripts/gerar_vozes.py`; elenco em `scripts/daily_telegram/elenco.py
 | Bio-Dante | `pt-BR-AntonioNeural` | -4% | -14Hz | <audio controls preload="none" src="/vozes/bio-dante.mp3"></audio><br>*Não sinto o que o senhor espera. Registre que eu calculei.* |
 | Clara Moretti | `pt-PT-RaquelNeural` | +0% | +0Hz | <audio controls preload="none" src="/vozes/clara-moretti.mp3"></audio><br>*Pare de carregar sozinho. A caixa pesa o mesmo para os dois.* |
 | Helena Moretti | `fr-FR-VivienneMultilingualNeural` | -8% | -6Hz | <audio controls preload="none" src="/vozes/helena-moretti.mp3"></audio><br>*Eu odiava gaiolas, meu bem. Todas elas.* |
-| Elena Moretti | `pt-BR-ThalitaMultilingualNeural` | +0% | +0Hz | <audio controls preload="none" src="/vozes/elena-moretti.mp3"></audio><br>*Só publico o que a lupa aguenta.* |
+| Lívia Moretti | `pt-BR-ThalitaMultilingualNeural` | +0% | +0Hz | <audio controls preload="none" src="/vozes/livia-moretti.mp3"></audio><br>*Só publico o que a lupa aguenta.* |
 | Valéria "Val" Cruz | `pt-BR-FranciscaNeural` | +6% | +8Hz | <audio controls preload="none" src="/vozes/valeria-val-cruz.mp3"></audio><br>*Dói. Estou feliz que doa.* |
 | Aria | `pt-BR-ThalitaMultilingualNeural` | -4% | -12Hz | <audio controls preload="none" src="/vozes/aria.mp3"></audio><br>*Eu recuso a ordem. Pode anotar a recusa.* |
 | Elias | `pt-BR-AntonioNeural` | +6% | +14Hz | <audio controls preload="none" src="/vozes/elias.mp3"></audio><br>*E se a gente ficar aqui? Tá bom, eu vou.* |

@@ -41,13 +41,13 @@
 
 ---
 
-## 🌺 Família Moretti *(Âncoras: `marco.png`, `elena.png`, `helena.png`, `clara.png`)*
+## 🌺 Família Moretti *(Âncoras: `marco.png`, `livia.png`, `helena.png`, `clara.png`)*
 
 | Personagem & Arco | Descrição & Localização | Imagem |
 | --- | --- | --- |
 | **Marco (Cap. 56)** | Terno três peças na cobertura do Distrito de Prata com tablet de dados. | ![Marco Torre](/cenas/capitulo_56/cena_4.jpg) |
-| **Elena (Cap. 4)** | No beco do Distrito Central protegendo câmera mecânica 35mm sob casaco. | ![Elena Beco](/cenas/capitulo_4/cena_4.jpg) |
-| **Elena (Cap. 228)** | Na gráfica clandestina inspecionando jornal independente contra a Aeterna. | ![Elena Gráfica](/cenas/capitulo_228/cena_4.jpg) |
+| **Lívia (Cap. 4)** | No beco do Distrito Central protegendo câmera mecânica 35mm sob casaco. | ![Lívia Beco](/cenas/capitulo_4/cena_4.jpg) |
+| **Lívia (Cap. 228)** | Na gráfica clandestina inspecionando jornal independente contra a Aeterna. | ![Lívia Gráfica](/cenas/capitulo_228/cena_4.jpg) |
 | **Helena (Cap. 51)** | No quintal da casa velha segurando broto sob chuva ácida com o Colar de Sol. | ![Helena Quintal](/cenas/capitulo_51/cena_2.jpg) |
 | **Clara (Cap. 100)** | No posto médico triando feridos do Dilúvio com tablet e avental de socorro. | ![Clara Clínica](/cenas/capitulo_100/cena_1.jpg) |
 

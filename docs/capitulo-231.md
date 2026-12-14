@@ -3,7 +3,7 @@ image: /capitulo_231.jpg
 Título: O Número que Falta
 Data In-Game: Segunda tarde na Velha Baía
 Localização: Galpão de Impressão e Prédio do Arquivo, Velha Baía (Superfície)
-Personagens Presentes: Gabo, Valéria, Elias, Elena, Dra. Elara Vance
+Personagens Presentes: Gabo, Valéria, Elias, Lívia, Dra. Elara Vance
 ---
 
 # Capítulo 231: O Número que Falta
@@ -20,7 +20,7 @@ Elias chegou do prédio do Arquivo com o livro-caixa da drenagem aberto sobre o 
 
 Linha de baixa, letra de manutenção, tinta quase gasta: *Pasta E-002 retirada para Residência Executiva. Sem devolução. V.K. 2049.*
 
-— Quem escreveu isso? — perguntou Elena, sem levantar os olhos da composição.
+— Quem escreveu isso? — perguntou Lívia, sem levantar os olhos da composição.
 
 — O homem da drenagem. Anotava tudo que descia pelo monta-cargas de serviço, porque a equipe dele tinha que dar baixa. — Elias esfregou o rosto com a manga. — Ele anotou porque era o trabalho dele. Não porque queria que alguém lesse.
 
@@ -46,7 +46,7 @@ A Dra. Elara Vance rodou a cadeira até a mesa sem que ninguém pedisse. Pegou o
 
 — No 002, os pais assinaram. Nome, data, o termo escrito à mão. Um consentimento completo.
 
-— Então o 002 existe porque alguém aceitou — disse Elena, e a caneta parou.
+— Então o 002 existe porque alguém aceitou — disse Lívia, e a caneta parou.
 
 — Existe porque alguém aceitou do jeito que um tribunal aceita — corrigiu a Vance. — É isso que vai servir a Krell. Um sujeito com consentimento é um escudo. Prova que o programa tinha papel em ordem. Essa pasta vale mais para ele do que para qualquer um de nós.
 
@@ -54,11 +54,11 @@ Olhei a prateleira. O retângulo na poeira não dizia nada, o que era pior que d
 
 — Quem tirou a pasta, então, guardou — falei.
 
-— Ou escondeu — disse Elena.
+— Ou escondeu — disse Lívia.
 
 — Ele não rasga o que pode usar.
 
-Elena não respondeu. Voltou a compor a linha com a unha, uma letra por vez, e o silêncio entre nós ficou com o barulho da rotativa parada.
+Lívia não respondeu. Voltou a compor a linha com a unha, uma letra por vez, e o silêncio entre nós ficou com o barulho da rotativa parada.
 
 ---
 
@@ -82,7 +82,7 @@ Ninguém disse nada sobre o tanque. O número ficou entre nós, batendo a cada q
 
 ---
 
-Elena pegou a folha de composição e a girou para mim. A manchete estava pronta. Dava para ler a letra grande mesmo com a tinta ainda úmida.
+Lívia pegou a folha de composição e a girou para mim. A manchete estava pronta. Dava para ler a letra grande mesmo com a tinta ainda úmida.
 
 — Dez linhas, Gabo. Nome da pasta, data, assinatura do pai. Sai na tiragem de amanhã de madrugada.
 
@@ -94,13 +94,13 @@ Elena pegou a folha de composição e a girou para mim. A manchete estava pronta
 
 Ela me olhou com os olhos verdes-acinzentados sem piscar, o tempo que ela usava nas entrevistas de propósito, como técnica. Eu sabia que era técnica. Mesmo assim, aguentei.
 
-— Só publico o que a lupa aguenta — disse Elena, por fim.
+— Só publico o que a lupa aguenta — disse Lívia, por fim.
 
 Tirou a linha da forma com a unha, devagar, e deixou as letras de chumbo voltarem para a caixa uma a uma. Eu vi o custo. A manchete estava escrita na cabeça dela antes de estar escrita na folha, e agora ela tinha que carregá-la sem usar.
 
 ---
 
-Quando a noite entrou pelas frestas do galpão, a Dra. Vance pediu que a levassem de volta à sala de fitas. Elias empurrou a cadeira pela rampa com o tornozelo mal apoiado, reclamando baixo de cada tábua. Val guardou o receptor na caixa e não desligou o pulso. Elena foi até a porta do galpão com o caderno de capa dura, e ficou ali, olhando o barro vermelho lá fora, sem escrever nada.
+Quando a noite entrou pelas frestas do galpão, a Dra. Vance pediu que a levassem de volta à sala de fitas. Elias empurrou a cadeira pela rampa com o tornozelo mal apoiado, reclamando baixo de cada tábua. Val guardou o receptor na caixa e não desligou o pulso. Lívia foi até a porta do galpão com o caderno de capa dura, e ficou ali, olhando o barro vermelho lá fora, sem escrever nada.
 
 Eu fiquei na frente da prateleira.
 

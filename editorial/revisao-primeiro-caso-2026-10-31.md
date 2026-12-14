@@ -14,7 +14,7 @@ de peças, sem informar identificação ou conclusão. Isso dá continuidade ao
 interesse pelas vítimas sem inventar um laudo ou um resultado de investigação.
 
 No 24, as armações e o homem que as controla sustentam suspeita, não prova
-de autoria dos dois homicídios. Elena registra a localização das pessoas vivas
+de autoria dos dois homicídios. Lívia registra a localização das pessoas vivas
 e pergunta o nome de uma delas; o mecanismo impede a resposta. A aparência
 das peças não resolve o primeiro caso.
 

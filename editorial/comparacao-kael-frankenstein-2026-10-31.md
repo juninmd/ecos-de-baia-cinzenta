@@ -34,7 +34,7 @@ revisão; não prova uma motivação completa nem redime seus atos.
 ## Consequências e pendências
 
 No 72, a decisão de Kael de segurar a porta permanece dele. Gabo ainda quer
-respostas sobre os ferimentos e Elena, mas é interrompido pelo ataque. Miranda
+respostas sobre os ferimentos e Lívia, mas é interrompido pelo ataque. Miranda
 entra pela outra porta: sua posição deixa de exigir que passe sobre Kael.
 Val distingue o registro de uma cópia no cofre da certeza de ser a última.
 No 73, o pedido de resgate de Miranda continua sem confirmação; retirou-se uma

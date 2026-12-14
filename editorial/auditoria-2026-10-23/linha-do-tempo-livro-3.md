@@ -15,19 +15,19 @@ Atualizada após as correções de 23/10/2026. Spoilers. A longa descida não of
 | [218–220](../../docs/capitulo-218.md) | Arquivo de admissões, Elara em estase e fita do pai. | Coerção em 2041 não inocenta escolhas anteriores de Dante. Papel preservado também pode conter fraude. |
 | [221–223](../../docs/capitulo-221.md) | Atendimento limitado; contenção de Val estabilizada; possibilidade de restauração; Elias reafirma permanência. | Gabo recusa decidir a mente de Val. Elara desperta e é retirada sem recuperar as pernas; assume participação no programa. |
 | [224–225](../../docs/capitulo-224.md) | Limite energético ameaça o arquivo; armação externa trava a comporta; fuga pelo tubo. | 19 horas de carga do arquivo. Gabo preserva o braço biológico fraturado; perde suporte. A alucinação do pai cessa sem absolvição. |
-| [226–227](../../docs/capitulo-226.md) | Reencontro com Elena e sua rede de impressão; conferência do índice e de 300 originais. | 47.311 admissões no índice não equivalem a 47.311 assinaturas autenticadas. Informação precisa circular além do grupo. |
+| [226–227](../../docs/capitulo-226.md) | Reencontro com Lívia e sua rede de impressão; conferência do índice e de 300 originais. | 47.311 admissões no índice não equivalem a 47.311 assinaturas autenticadas. Informação precisa circular além do grupo. |
 | [228](../../docs/capitulo-228.md) | Pasta familiar revela acompanhamento desde 2035 e Gabo como controle vivo. | Reinterpreta sobrevivências sem provar que todas foram encenadas. Sessões de Weiss aparecem no arquivo; autoria do acesso não está resolvida. |
 | [229–230](../../docs/capitulo-229.md) | Braga mata Duarte para chamar Gabo; Gabo confessa falsificação do caso antigo. | Cleuza foi morta por Braga; culpa real pelo homicídio não legitima a prova plantada. |
 | [231–232](../../docs/capitulo-231.md) | Braga contido; há alternativa de transferência comunitária. Gabo executa o prisioneiro. | Val registra a opção recusada. A narrativa preserva escolha e responsabilidade; a ficha de Braga preserva essa alternativa. |
 | [233](../../docs/capitulo-233.md) | Transmissões de Arthur revelam espera e perda de contato no ataque anterior. | Não há corpo recuperado; Elara rejeita absolvição de si e do pai por uma última mensagem. |
-| [234](../../docs/capitulo-234.md) | Purga ameaça gráfica; Elena vai à subestação, isola a linha e transmite os arquivos. | Competência analógica, arma e limites dos companheiros estão apresentados. Recebe ferimentos; a ação não derruba toda a Aeterna. |
-| [235](../../docs/capitulo-235.md) | Sétima madrugada: encontram Elena morta e recuperam a fita. | Transmissão já é repetida. Sentinelas locais sem alimentação não demonstram desativação mundial. Gabo usa ouvido direito preservado. |
-| [236](../../docs/capitulo-236.md) | Sétima tarde: enterro de Elena e retomada das prensas. | Dois colares distintos; braço na tipoia e joelho limitado. Divulgação continua como trabalho, não justiça garantida. A tiragem segue para distribuição antes do meio-dia de amanhã. |
+| [234](../../docs/capitulo-234.md) | Purga ameaça gráfica; Lívia vai à subestação, isola a linha e transmite os arquivos. | Competência analógica, arma e limites dos companheiros estão apresentados. Recebe ferimentos; a ação não derruba toda a Aeterna. |
+| [235](../../docs/capitulo-235.md) | Sétima madrugada: encontram Lívia morta e recuperam a fita. | Transmissão já é repetida. Sentinelas locais sem alimentação não demonstram desativação mundial. Gabo usa ouvido direito preservado. |
+| [236](../../docs/capitulo-236.md) | Sétima tarde: enterro de Lívia e retomada das prensas. | Dois colares distintos; braço na tipoia e joelho limitado. Divulgação continua como trabalho, não justiça garantida. A tiragem segue para distribuição antes do meio-dia de amanhã. |
 
 ## Estado final demonstrado
 
 - Gabo continua ferido e responsável pela fraude e pelas execuções; publicar também seus atos é compromisso, não cumprimento de pena.
 - Val reconhece luto e mantém autonomia; isso não prova restauração clínica integral.
 - Elias pode partir e escolhe colaborar; Elara preserva provas sem ganhar inocência.
-- Aria e Elena estão mortas; registros e lembranças não são pessoas ativas.
+- Aria e Lívia estão mortas; registros e lembranças não são pessoas ativas.
 - Krell é exposto; queda definitiva da corporação ou condenação universal não são desfechos demonstrados.

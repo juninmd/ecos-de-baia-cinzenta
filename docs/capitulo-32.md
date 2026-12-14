@@ -1,6 +1,6 @@
 ---
 image: /capitulo_32.jpg
-Personagens Presentes: Gabriel "Gabo" Moretti, Elena Moretti, Valéria "Val" Cruz, Aria (módulo na bolsa), funcionários da Torre Aeterna
+Personagens Presentes: Gabriel "Gabo" Moretti, Lívia Moretti, Valéria "Val" Cruz, Aria (módulo na bolsa), funcionários da Torre Aeterna
 Localização: "Torre Aeterna, nível 70 → escadas de serviço → desvio no 50 → escritório e escada do 28"
 ---
 # Capítulo 32: Ruptura Total
@@ -9,7 +9,7 @@ Na madrugada da queda, ainda no nível 70, a voz atrás da porta recusou o prime
 
 — Se tiver arma apontada, eu não abro.
 
-Elena pôs a Caronte no chão. Mostrou as mãos pela abertura e explicou que havia um homem com a perna quebrada. Não disse polícia. Esperou.
+Lívia pôs a Caronte no chão. Mostrou as mãos pela abertura e explicou que havia um homem com a perna quebrada. Não disse polícia. Esperou.
 
 Um funcionário de manutenção espiou o centro de dados. Tinha pó branco no cabelo e um molho de chaves preso à cintura. Atrás dele, outro homem segurava a ponta de uma prancha de transporte, dessas usadas para mover equipamentos compridos na escada.
 
@@ -23,9 +23,9 @@ Ele viu a perna de Gabo. Depois olhou para Valéria, que pressionava o ombro e m
 
 — Então não tenta levantar quando doer.
 
-Passaram duas tiras de carga sob o tronco e os quadris. Elena sustentou a perna apoiada enquanto os homens o deslocavam para a prancha. O ombro direito de Gabo recebeu um tranco; ele pediu que parassem e não conseguiu terminar a palavra. Tiveram de recomeçar.
+Passaram duas tiras de carga sob o tronco e os quadris. Lívia sustentou a perna apoiada enquanto os homens o deslocavam para a prancha. O ombro direito de Gabo recebeu um tranco; ele pediu que parassem e não conseguiu terminar a palavra. Tiveram de recomeçar.
 
-Antes de sair, Elena recuperou as armas vazias. Levou a bolsa das provas atravessada no peito. Valéria carregava o deck e Aria junto ao braço esquerdo, sem força para ajudar no peso de ninguém.
+Antes de sair, Lívia recuperou as armas vazias. Levou a bolsa das provas atravessada no peito. Valéria carregava o deck e Aria junto ao braço esquerdo, sem força para ajudar no peso de ninguém.
 
 A escada cheirava a tinta quente. O ruído dos ventiladores diminuíra; por baixo dele apareciam tosse, passos e gente chamando familiares. O homem das chaves conhecia os lances onde cabia girar a prancha. No primeiro patamar, avisou antes de inclinar.
 
@@ -33,7 +33,7 @@ Gabo mesmo assim gritou.
 
 No terceiro, já sabia qual borda do degrau ia transmitir o choque pela perna. Antecipar não ajudava. A mão esquerda apertava o cinto sem conseguir fechar todos os dedos; a direita continuava presa contra o corpo.
 
-Val descia atrás de Elena, apoiando a mão livre no corrimão. Quando uma faixa de luz atravessou o rosto dela, Gabo viu o olho esquerdo sem acompanhar o direito.
+Val descia atrás de Lívia, apoiando a mão livre no corrimão. Quando uma faixa de luz atravessou o rosto dela, Gabo viu o olho esquerdo sem acompanhar o direito.
 
 — Está vendo?
 
@@ -55,7 +55,7 @@ Gabo começou a indicar a janela no fim do corredor. Viu os cabos pendurados na 
 
 — Pela copa. Passarela interna para a escada sul. Se não fecharam também.
 
-Foram atrás dele. A passagem tinha louça quebrada, café derramado e um cheiro doce de comida esquecida num forno. Elena usou a lanterna da câmera para iluminar o chão. A bateria piscou o aviso de reserva; ela desligou o visor e continuou com a luz.
+Foram atrás dele. A passagem tinha louça quebrada, café derramado e um cheiro doce de comida esquecida num forno. Lívia usou a lanterna da câmera para iluminar o chão. A bateria piscou o aviso de reserva; ela desligou o visor e continuou com a luz.
 
 Na porta seguinte, um supervisor tentava bloquear a saída com o próprio corpo.
 
@@ -65,9 +65,9 @@ O funcionário levantou o molho de chaves.
 
 — Eu troco o filtro deles há onze anos. Você vai me impedir de passar?
 
-O supervisor olhou a câmera de Elena. Ela ainda estava gravando. Ele saiu da frente, mas reteve o funcionário pelo cotovelo para perguntar se o acesso ficaria registrado em seu nome.
+O supervisor olhou a câmera de Lívia. Ela ainda estava gravando. Ele saiu da frente, mas reteve o funcionário pelo cotovelo para perguntar se o acesso ficaria registrado em seu nome.
 
-— Fica no meu — disse Elena. — Fala o seu para a gravação.
+— Fica no meu — disse Lívia. — Fala o seu para a gravação.
 
 Ele soltou o braço.
 
@@ -75,15 +75,15 @@ A travessia terminou numa escada mais larga. Desceram devagar, incorporados a um
 
 No 28, os carregadores precisaram parar. O primeiro baixou a prancha no chão de um escritório e ficou agachado, segurando os próprios punhos. O outro pediu água com a voz que se usa para pedir dinheiro emprestado.
 
-Um executivo começou a dizer que aquela área não era de circulação. Parou quando Elena apontou o bebedouro atrás dele.
+Um executivo começou a dizer que aquela área não era de circulação. Parou quando Lívia apontou o bebedouro atrás dele.
 
 — Tem copo?
 
-O homem abriu um armário. Havia garrafas de vidro, lacradas, numa caixa marcada para uma reunião da diretoria. Elena tirou a caixa inteira e colocou junto da porta. Os funcionários beberam antes de voltar à prancha.
+O homem abriu um armário. Havia garrafas de vidro, lacradas, numa caixa marcada para uma reunião da diretoria. Lívia tirou a caixa inteira e colocou junto da porta. Os funcionários beberam antes de voltar à prancha.
 
-Valéria sentou ao lado de Gabo. O ombro voltara a molhar a compressão. Elena segurou o pano no lugar e entregou uma garrafa para que ela bebesse com a esquerda. Val tomou dois goles e vomitou entre os pés.
+Valéria sentou ao lado de Gabo. O ombro voltara a molhar a compressão. Lívia segurou o pano no lugar e entregou uma garrafa para que ela bebesse com a esquerda. Val tomou dois goles e vomitou entre os pés.
 
-— Bati a cabeça — disse Elena ao executivo. — Ela foi baleada. Ele não pode apoiar a perna. Precisamos de atendimento lá embaixo.
+— Bati a cabeça — disse Lívia ao executivo. — Ela foi baleada. Ele não pode apoiar a perna. Precisamos de atendimento lá embaixo.
 
 O homem mostrou o telefone sem sinal, como se já tivesse feito sua parte.
 
@@ -103,7 +103,7 @@ Val olhou o olho imóvel refletido na janela. Desconectou o cabo.
 
 — Eu não sei.
 
-O restante da iluminação pública caiu por setores. O apagão que começara em partes da Torre alcançava agora a distribuição da cidade. Não apagou o telefone na mão do homem, nem a lanterna de Elena. No aquário da parede, uma pequena bateria manteve a bomba funcionando.
+O restante da iluminação pública caiu por setores. O apagão que começara em partes da Torre alcançava agora a distribuição da cidade. Não apagou o telefone na mão do homem, nem a lanterna de Lívia. No aquário da parede, uma pequena bateria manteve a bomba funcionando.
 
 Gabo ouviu aquela água enquanto tentava imaginar quantos hospitais tinham conseguido fazer o mesmo. Não havia ninguém ali que pudesse lhe dar esse número.
 
@@ -113,9 +113,9 @@ O executivo tentou usar o painel de emergência para chamar um elevador exclusiv
 
 — Tem tomada separada — respondeu o funcionário. — A saída não tem.
 
-Elena apontou a câmera para as duas. A luz de gravação piscou mais rápido; ela salvou o arquivo e desligou o aparelho. A última imagem guardada foi a água circulando atrás de uma placa de segurança apagada.
+Lívia apontou a câmera para as duas. A luz de gravação piscou mais rápido; ela salvou o arquivo e desligou o aparelho. A última imagem guardada foi a água circulando atrás de uma placa de segurança apagada.
 
-Da escada vieram gritos pedindo espaço. Havia gente demais tentando passar pela porta ao mesmo tempo. Os dois funcionários se levantaram com dificuldade. Elena guardou a câmera junto do crachá de Neide e foi ajudar a separar a fila.
+Da escada vieram gritos pedindo espaço. Havia gente demais tentando passar pela porta ao mesmo tempo. Os dois funcionários se levantaram com dificuldade. Lívia guardou a câmera junto do crachá de Neide e foi ajudar a separar a fila.
 
 Gabo tentou se erguer na prancha. A dor o fez deitar antes que alguém mandasse. Não havia cidade libertada esperando por sua frase, nem rua capaz de lhe devolver a perna. Havia vinte e oito andares e pessoas que podiam decidir deixá-lo.
 

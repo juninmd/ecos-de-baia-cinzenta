@@ -28,7 +28,7 @@ Avaliação de ações dramatizadas, com spoilers. “Sem contradição demonstr
 
 **Melhoria:** corrigir a narração assertiva e tornar estados do hardware mais legíveis. Não converter silêncio, voz sintética ou cálculo em ausência de pessoa; não confundir Bia, dados de Bia e Aria.
 
-## Elena Moretti
+## Lívia Moretti
 
 **Funciona:** jornalista e ex-esposa com trabalho, rede e critérios próprios. Registra provas que também comprometem Gabo e prepara circulação material dos arquivos em [226–227](../../docs/capitulo-226.md). Seu protagonismo em [234](../../docs/capitulo-234.md) decorre de competência analógica e escolha explícita; [235](../../docs/capitulo-235.md) recorda uso anterior de Caronte.
 

@@ -76,7 +76,7 @@ Eles não gritaram. Ficaram no chão se contorcendo em silêncio, tentando levan
 
 — Val — disse Gabo. — Grava isso.
 
-— Eu não sou a Elena.
+— Eu não sou a Lívia.
 
 — Grava assim mesmo.
 

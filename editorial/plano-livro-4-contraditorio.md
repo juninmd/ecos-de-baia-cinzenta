@@ -11,7 +11,7 @@
 
 ## Espinha
 
-A Velha Baía tem prensas, um arquivo e um luto, mas não tem tribunal. Elena morreu deixando uma carta de fundação em que o primeiro réu é Gabo (execução de Braga, 235). O Tribunal de Fé Pública nasce de uma exigência dela: se existe para Krell, existe para quem a amava. Krell, o inimigo, invoca o mesmo rito e o transforma em armadilha.
+A Velha Baía tem prensas, um arquivo e um luto, mas não tem tribunal. Lívia morreu deixando uma carta de fundação em que o primeiro réu é Gabo (execução de Braga, 235). O Tribunal de Fé Pública nasce de uma exigência dela: se existe para Krell, existe para quem a amava. Krell, o inimigo, invoca o mesmo rito e o transforma em armadilha.
 
 ## Fatos já publicados que sustentam o livro
 
@@ -22,7 +22,7 @@ A Velha Baía tem prensas, um arquivo e um luto, mas não tem tribunal. Elena mo
 | Gabo executa Braga rendido; Setor 4 oferecia custódia em dois dias; Val registrou a alternativa | 234, 235 |
 | Gabo: "Se estamos construindo um tribunal, eu não posso escolher que ele só sirva para Krell" | 235 |
 | Marco recusa certificar o índice: "Eu sabia. Não tudo." | 237 |
-| Elena fala de uma caixa postal; chave no bolso interno da jaqueta | 239 |
+| Lívia fala de uma caixa postal; chave no bolso interno da jaqueta | 239 |
 | Dante, Marco e Clara são os três filhos citados na fita | 222 |
 | Repetidor possivelmente ligado a um iate executivo; Krell não confirmado a bordo | 239 |
 | Nina, 19 anos, irmã de Duarte, chega a pé ao enterro | 233 |
@@ -52,8 +52,8 @@ A Velha Baía tem prensas, um arquivo e um luto, mas não tem tribunal. Elena mo
 - **Bio-Dante** testemunha e é desligado (254). Sua cópia termina sem herdar afeto: o último gesto é factual.
 - **Val** decide sobre o módulo de restauração (253): recupera sensibilidade na mão esquerda com dor crônica. Sentir inclui o luto.
 - **Clara** passa a coordenar suprimentos e a guarda das listas lacradas.
-- **Elena** continua morta; sua carta rege o tribunal.
-- **Krell** é condenado à revelia e foge no iate; a rede de Elena transmite a sentença.
+- **Lívia** continua morta; sua carta rege o tribunal.
+- **Krell** é condenado à revelia e foge no iate; a rede de Lívia transmite a sentença.
 
 ## Capítulos
 
@@ -63,8 +63,8 @@ A Velha Baía tem prensas, um arquivo e um luto, mas não tem tribunal. Elena mo
 
 ### Parte XXV — A Carta (241–245)
 
-- **241 — A Chave do Bolso.** Caixa postal em Setor 9. Clara. Cartas de Elena. Carta de Fé Pública: o primeiro réu é Gabo.
-- **242 — A Perita.** Ísis chega a pedido de Elena e examina os 300 originais. 288 consistentes; 12 com outro punho.
+- **241 — A Chave do Bolso.** Caixa postal em Setor 9. Clara. Cartas de Lívia. Carta de Fé Pública: o primeiro réu é Gabo.
+- **242 — A Perita.** Ísis chega a pedido de Lívia e examina os 300 originais. 288 consistentes; 12 com outro punho.
 - **243 — Setor 4.** Vilar cede o antigo cinema como sala. Tê é eleita presidente da Mesa. Nina assume a acusação.
 - **244 — O Segundo Punho.** Marco volta a pé e confessa as 12 rubricas. Pede para ser réu junto.
 - **245 — A Mesa.** A Carta é lida. Chega por rádio o pedido de Krell: contraditório.
@@ -88,7 +88,7 @@ A Velha Baía tem prensas, um arquivo e um luto, mas não tem tribunal. Elena mo
 
 ## Linha do tempo interna
 
-Dezembro de 2056, do 8.º ao 29.º dia após o enterro de Elena. Sem salto para 2057.
+Dezembro de 2056, do 8.º ao 29.º dia após o enterro de Lívia. Sem salto para 2057.
 
 ## Regras para quem escreve
 

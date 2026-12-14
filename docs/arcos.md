@@ -27,7 +27,7 @@ timeline
     section Livro 3 · A Prova (caps 187-240)
         Partes XXI-XXII · caps 187-219 : Oitocentos metros : O Poço : A porta de chumbo
         Parte XXIII · caps 220-227 : Arca Zero : A fita do pai : A superfície
-        Parte XXIV · caps 228-240 : Elena volta : A pasta E-002 (231) : A rubrica : Ponto Zero
+        Parte XXIV · caps 228-240 : Lívia volta : A pasta E-002 (231) : A rubrica : Ponto Zero
     section Livro 4 · O Contraditório (caps 241-256)
         Partes XXV-XXVI · caps 241-251 : A Carta de Fé Pública : Ísis examina 300 rubricas : Mesa com Nina, Tê e Saulo : Krell ouvido na Mesa
         Parte XXVII · caps 252-256 : Vilar morto 252 : Bio-Dante desligado 254 : Marco réu : Gabo e as oito portas
@@ -83,13 +83,13 @@ timeline
 | XXI | 187–201 | O Verdor Metálico | O Arquivo, a biomassa e o encontro com Elias |
 | XXII | 202–219 | O Poço do Abismo | Oitocentos metros até a porta de chumbo |
 | XXIII | 220–227 | **Arca Zero** | A fita de admissão do pai; Gabo deixa a armação externa, preserva o braço fraturado e enfrenta o luto |
-| XXIV | 228–240 | **A Rubrica** | Elena volta com as prensas; Krell é exposto; **Marco recusa a certificação do índice (237)**; Elena destrói a subestação da Aeterna e morre heroicamente; a fita cassete e o enterro; o 231 traz a pasta E-002 e a ficha de consentimento 002 |
+| XXIV | 228–240 | **A Rubrica** | Lívia volta com as prensas; Krell é exposto; **Marco recusa a certificação do índice (237)**; Lívia destrói a subestação da Aeterna e morre heroicamente; a fita cassete e o enterro; o 231 traz a pasta E-002 e a ficha de consentimento 002 |
 
 ### Livro 4 — O Contraditório (caps 241–256)
 
 | Parte | Caps | Título | O que muda de forma irreversível |
 | --- | --- | --- | --- |
-| XXV | 241–245 | A Carta | A Carta de Fé Pública de Elena nomeia Gabo como primeiro réu e veta Marco e Clara da Mesa; Gabo assina "Réu n.º 1" com o polegar; a Mesa é eleita por tipos de chumbo e Krell pede salvo-conduto |
+| XXV | 241–245 | A Carta | A Carta de Fé Pública de Lívia nomeia Gabo como primeiro réu e veta Marco e Clara da Mesa; Gabo assina "Réu n.º 1" com o polegar; a Mesa é eleita por tipos de chumbo e Krell pede salvo-conduto |
 | XXVI | 246–251 | O Contraditório | Gabo escreve a lista de culpas e se declara culpado do fato; Ísis separa 288 rubricas de Krell e 12 de outra mão, que Marco confessa; Bio-Dante depõe; Krell oferece o iate em troca do lacre do índice, e a Mesa lacra os nomes |
 | XXVII | 252–256 | A Sentença | Vilar morre na porta do cinema; o pulso 902.4 cai com Bio-Dante; Krell foge no *Concórdia* e é julgado à revelia; Gabo entrega Caronte e a Glock e começa as oito portas |
 
@@ -113,8 +113,8 @@ gantt
     section Família
     Dante — desaparecido/no tanque       :done, 1, 27
     Bio-Dante — cópia (desligado 254)    :active, 106, 254
-    Elena — na cidade                    :done, 17, 114
-    Elena — fora da cúpula               :crit, 115, 227
+    Lívia — na cidade                    :done, 17, 114
+    Lívia — fora da cúpula               :crit, 115, 227
     Marco (o rival)                      :active, 4, 174
     Marco — réu de doze co-assinaturas  :crit, 236, 256
     Clara (a reconstrução)               :active, 29, 162

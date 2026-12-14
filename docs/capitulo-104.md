@@ -1,6 +1,6 @@
 ---
 image: /raizes-amargas.jpg
-Personagens Presentes: Gabriel "Gabo" Moretti, Roberto Miranda, Elena Moretti e protótipos
+Personagens Presentes: Gabriel "Gabo" Moretti, Roberto Miranda, Lívia Moretti e protótipos
 Participação em registros e referência: Dra. Elara Vance, Silas Vance, Dante Moretti
 Localização: 'Zona de Exclusão Sul - Sala de Controle do "Berçário"'
 ---
@@ -19,13 +19,13 @@ Gabo manteve o revólver apontado para a cabeça humana de Roberto, embora suspe
 
 — *O resgate tem seu preço* — a voz nos alto-falantes riu. — *A carne queima, a gordura derrete, mas os dados... ah, Gabo, os dados persistem. A Aeterna tinha backups de todo o seu pessoal chave. Meu registro foi atualizado depois que me recolheram. É o que o sistema diz, pelo menos. E quando o "Jardineiro" precisou de alguém com experiência em... controle de pragas... ele me cultivou de novo.*
 
-Elena deu um passo à frente, a espingarda engatilhada. Seus olhos varriam os monitores atrás de Roberto. Telas de tubo antigas, verdes e âmbar, exibiam gráficos de crescimento celular e frequências cerebrais.
+Lívia deu um passo à frente, a espingarda engatilhada. Seus olhos varriam os monitores atrás de Roberto. Telas de tubo antigas, verdes e âmbar, exibiam gráficos de crescimento celular e frequências cerebrais.
 
 — Vocês não estão apenas cultivando monstros lá fora — disse ela, o horror amanhecendo em sua voz. — Aqueles "protótipos"... eles não são armas. São recipientes.
 
 Roberto bateu palmas, um som úmido, já que suas mãos agora eram garras de osso fundidas ao metal da cadeira.
 
-— *Bingo, detetive. Sempre perspicaz. O mundo digital acabou, Elena. A "Nuvem" caiu. Mas as mentes que viviam nela... as consciências ricas e poderosas que compraram a imortalidade digital com a Aeterna... elas ficaram presas no escuro. Gritando no vácuo.*
+— *Bingo, detetive. Sempre perspicaz. O mundo digital acabou, Lívia. A "Nuvem" caiu. Mas as mentes que viviam nela... as consciências ricas e poderosas que compraram a imortalidade digital com a Aeterna... elas ficaram presas no escuro. Gritando no vácuo.*
 
 Ele se inclinou para frente, os tubos em suas costas chiando.
 
@@ -43,7 +43,7 @@ Um tentáculo de metal e vinha chicoteou do teto, rápido como uma cobra. Gabo s
 
 — *Sem truques digitais hoje, Gabo* — zombou Roberto. — *Aqui embaixo, somos apenas nós e a biologia.*
 
-Elena disparou. O tiro de escopeta atingiu o ombro de Roberto, arrancando pedaços de carne pálida e circuitos. Ele nem piscou.
+Lívia disparou. O tiro de escopeta atingiu o ombro de Roberto, arrancando pedaços de carne pálida e circuitos. Ele nem piscou.
 
 — *Isso é rude.*
 
@@ -51,7 +51,7 @@ Mais tentáculos desceram do teto escuro. O laboratório inteiro parecia estar v
 
 — Aos monitores! — gritou Gabo, rolando para trás de uma bancada de metal enquanto um chicote biológico esmagava uma fileira de provetas.
 
-— O que tem neles? — Elena se agachou ao lado dele, recarregando a arma com mãos trêmulas.
+— O que tem neles? — Lívia se agachou ao lado dele, recarregando a arma com mãos trêmulas.
 
 — Se ele é o gerente, ele tem uma lista. Precisamos saber quem eles estão trazendo de volta!
 
@@ -61,11 +61,11 @@ Gabo se levantou e disparou três vezes contra o rosto de Roberto. As balas rico
 
 O chão tremeu. As raízes sob a cadeira de Roberto começaram a se erguer, levantando-o como um rei em um trono de pesadelos.
 
-Elena correu para os terminais laterais, seus dedos voando sobre o teclado mecânico barulhento.
+Lívia correu para os terminais laterais, seus dedos voando sobre o teclado mecânico barulhento.
 
 — Gabo! Segura ele!
 
-— Estou tentando! — Gabo largou o revólver vazio e pegou um sinalizador da bolsa de Elena. Ela pôs o pé de cabra ao alcance dele antes de voltar ao terminal. O painel de manutenção acima da cadeira oferecia outra chance.
+— Estou tentando! — Gabo largou o revólver vazio e pegou um sinalizador da bolsa de Lívia. Ela pôs o pé de cabra ao alcance dele antes de voltar ao terminal. O painel de manutenção acima da cadeira oferecia outra chance.
 
 Ele apontou para o painel de manutenção acima de Roberto. Os tubos de alimentação passavam atrás dele.
 
@@ -79,9 +79,9 @@ Ele gritou — um som humano de dor genuína desta vez. A blindagem baixou aos t
 
 As portas laterais da sala se abriram. Dois dos "Protótipos" entraram, movendo-se com aquela agilidade quebrada e perturbadora.
 
-— Elena! — chamou Gabo, recuando para a parede.
+— Lívia! — chamou Gabo, recuando para a parede.
 
-— Achei! — Elena arrancou uma folha de papel contínuo que a impressora matricial do terminal estava cuspindo. — Gabo, temos que ir! Eu sei onde ela está!
+— Achei! — Lívia arrancou uma folha de papel contínuo que a impressora matricial do terminal estava cuspindo. — Gabo, temos que ir! Eu sei onde ela está!
 
 — Quem?
 
@@ -89,9 +89,9 @@ As portas laterais da sala se abriram. Dois dos "Protótipos" entraram, movendo-
 
 Um dos protótipos saltou sobre Gabo. Ele usou o antebraço protegido por uma braçadeira metálica para bloquear as garras, sentindo o metal chiar sob a pressão. O cheiro da criatura era de amêndoas amargas e terra molhada.
 
-Gabo urrou, travando a órtese direita contra a base da bancada. Elena empurrou um carrinho contra o joelho da criatura. O osso estalou com um som seco. A coisa caiu, e Gabo aproveitou para bater com o pé de cabra no ponto em que a criatura prendia seu antebraço. A garra abriu e ele caiu de lado.
+Gabo urrou, travando a órtese direita contra a base da bancada. Lívia empurrou um carrinho contra o joelho da criatura. O osso estalou com um som seco. A coisa caiu, e Gabo aproveitou para bater com o pé de cabra no ponto em que a criatura prendia seu antebraço. A garra abriu e ele caiu de lado.
 
-— Saída de emergência! Atrás dos servidores! — apontou Elena.
+— Saída de emergência! Atrás dos servidores! — apontou Lívia.
 
 Gabo agarrou o braço dela e avançou apoiado na bancada. Atrás deles, Roberto, ainda limpando o fluido dos olhos biônicos, gritava ordens para o sistema.
 
@@ -105,7 +105,7 @@ Ficaram em silêncio por um momento, apenas o som de suas respirações ofegante
 
 — Você está bem? — perguntou Gabo, acendendo um sinalizador químico que banhou o túnel em luz vermelha.
 
-Elena assentiu, apertando o papel impresso contra o peito.
+Lívia assentiu, apertando o papel impresso contra o peito.
 
 — Gabo... a lista. Não é só a Elara.
 
@@ -119,7 +119,7 @@ Gabo dobrou o papel sem tocar na impressão, sentindo uma náusea súbita.
 
 — Querem um hospedeiro para o perfil do meu pai — sussurrou ele. — O cubo pode ser a chave. Não sabemos quem preparou isso.
 
-— Roberto disse que eles querem trazer os deuses de volta — disse Elena, sua voz dura. — Seu pai não era um deus, Gabo. Mas ele sabia onde todos os corpos estavam enterrados. Literalmente.
+— Roberto disse que eles querem trazer os deuses de volta — disse Lívia, sua voz dura. — Seu pai não era um deus, Gabo. Mas ele sabia onde todos os corpos estavam enterrados. Literalmente.
 
 Gabo olhou para a escuridão do túnel à frente. O caminho para o inferno não era pavimentado com boas intenções. Era pavimentado com raízes, carne e códigos antigos que se recusavam a morrer.
 

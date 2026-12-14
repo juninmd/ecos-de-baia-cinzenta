@@ -33,7 +33,7 @@ export const CAST = [
   { nome: 'BIO-DANTE', desde: 105, estados: [
     { de: 105, rotulo: 'ATIVO', tom: 'warning', papel: 'Cópia (biohost)' },
     { de: 254, rotulo: 'FALECIDO', tom: 'danger', papel: 'Cópia (biohost)' }] },
-  { nome: 'MORETTI, ELENA', desde: 14, estados: [
+  { nome: 'MORETTI, LÍVIA', desde: 14, estados: [
     { de: 14, rotulo: 'ATIVA', tom: 'text', papel: 'Jornalista' },
     { de: 239, rotulo: 'FALECIDA', tom: 'danger', papel: 'Jornalista' }] },
   { nome: 'PRADO, TERESA "TÊ"', desde: 245, estados: [{ de: 245, rotulo: 'ATIVA', tom: 'text', papel: 'Preside a Mesa' }] },

@@ -401,11 +401,11 @@ O capítulo 220 não é conhecimento disponível aos personagens nesta etapa.
 | 21 | Cobalt muda de lugar sem percurso | Retorno à lavanderia; garagem e recuperação do equipamento mostradas |
 | 21 | Geladeira desmontada com braço lesionado; relógio e mercúrio congelados | Ampola do estojo aparece antes; contenção não para contagem nem certifica bomba |
 | 21 | Escolha de fio aleatória e prognóstico instantâneo | Informação limitada, tentativa assumida, atendimento e dois dedos lesionados |
-| 21 | Elena apenas refém e guardiã inexplicada de arquivo de quinze anos | Jornalista pesquisa após a divulgação de 13 e conserva decisão sobre publicação |
+| 21 | Lívia apenas refém e guardiã inexplicada de arquivo de quinze anos | Jornalista pesquisa após a divulgação de 13 e conserva decisão sobre publicação |
 | 22 | Fonte física e fotografada se contradizem | Impressões, fotografias, recibo e originais são distinguidos |
 | 22 | Relógio quebrado fornece senha sonora sem plantio | Índice, chave já recuperada e teste local abrem uma tabela |
 | 22 | Diagrama equivale a cirurgia executada e paciente atual | Plano, execução e estado atual ficam separados |
-| 22 | Gabo dirige e sustenta lançador com os dois braços lesionados | Elena dirige; armamento fica no estojo; rota requer atualização |
+| 22 | Gabo dirige e sustenta lançador com os dois braços lesionados | Lívia dirige; armamento fica no estojo; rota requer atualização |
 
 ## Plantios e prova
 
@@ -415,9 +415,9 @@ O capítulo 220 não é conhecimento disponível aos personagens nesta etapa.
 | S02 | 11: assinatura dos testes; 19: nome no código | Pode haver uso de conta ou montagem | Gabo abandona a acusação total antes de examinar |
 | S03 | 19: lote e remoção anunciada | Aviso pode ser verdadeiro ou isca | 20: caixão aberto e acionamento registrados |
 | S04 | 20: cunha e fio vistos antes de entrar | Não imuniza contra gás ou outro acesso | Cunha dá tempo de usar alavanca e sair sem salto |
-| S05 | 13: divulgação parcial do cadastro | Consulta ao arquivo deixa rastro e põe fonte em risco | 21: Elena encontra o protocolo; 22: origem é confrontada |
+| S05 | 13: divulgação parcial do cadastro | Consulta ao arquivo deixa rastro e põe fonte em risco | 21: Lívia encontra o protocolo; 22: origem é confrontada |
 | S06 | 21: ampola e manual no estojo recolhido | Manual não descreve a montagem inteira; risco permanece | Tentativa de contenção termina com lesão, sem prognóstico inventado |
-| S07 | 18: filme clínico com letreiro e data | Filme pode ser antigo, reutilizado ou rotulado de modo falso | 22: Elena exige preservar a sequência completa |
+| S07 | 18: filme clínico com letreiro e data | Filme pode ser antigo, reutilizado ou rotulado de modo falso | 22: Lívia exige preservar a sequência completa |
 | S08 | 21: planta médica; 22: revisão de manutenção diferente | Coleções podem compartilhar origem; não são testemunhos totalmente independentes | Comparação orienta procura do paciente e do registro atual |
 
 Os detalhes acrescentados nesta revisão são reparações atuais, não evidência de
@@ -429,7 +429,7 @@ não resolve a motivação de Dante nem autentica quem executou o procedimento.
 19 inclui atendimento e recarga obtida ao recuperar um monitor do abrigo.
 20 conserva as limitações e termina exigindo retorno ao atendimento.
 21 volta à triagem, recupera o carro e acrescenta a lesão por frio na mão esquerda.
-22 mantém tipoia, mão coberta, tornozelo apoiado e direção a cargo de Elena.
+22 mantém tipoia, mão coberta, tornozelo apoiado e direção a cargo de Lívia.
 Aria depende do deck e de arquivos locais; não ganha acesso à torre pelo mapa.
 Glock: cinco cartuchos sem novos disparos. Caronte: cinco cartuchos recuperados.
 Leviatã: concussão e nitrogênio conservados; ampola de manutenção consumida.
@@ -437,7 +437,7 @@ O destino de Miranda, de Nise e da paciente não é resolvido por inferência.
 
 Gabo precisa observar e perguntar antes de transformar luto em acusação.
 Valéria admite limites técnicos e não é tratada como médica ou perita universal.
-Elena pesquisa, preserva contexto, protege fonte e contesta decisões de Gabo.
+Lívia pesquisa, preserva contexto, protege fonte e contesta decisões de Gabo.
 O atendimento é feito por profissional do abrigo, sem criar nova protagonista.
 
 ## Portões e notas de autorrevisão
@@ -491,7 +491,7 @@ Espelhos permanecem symlinks relativos; não foram substituídos por cópias.
 
 ## Entrada, pergunta e atuação
 
-Em 22, Elena dirige. Gabo mantém tipoia no braço direito, mão esquerda com dois
+Em 22, Lívia dirige. Gabo mantém tipoia no braço direito, mão esquerda com dois
 dedos lesionados e queimadura esquerda; não sustenta lançador nem dirige.
 Valéria tem mãos e tornozelo lesionados, visão básica e módulo externo retirado.
 Aria depende do deck; o rádio externo foi quebrado em 18. Glock: cinco tiros.
@@ -504,7 +504,7 @@ Pergunta maior: qual foi a escolha de Dante e quem responde pela máquina?
 Gabo não conhece a revelação de 220. Documento, voz e curva não a antecipam.
 
 Gabo permanece investigador e anti-herói responsável, mesmo quando não pode
-ser o combatente. Elena dirige, negocia, pergunta, cobre e registra decisões
+ser o combatente. Lívia dirige, negocia, pergunta, cobre e registra decisões
 contrárias ao protagonista. Valéria usa acessos demonstrados, reconhece trabalho
 próprio e admite limites; não é médica ou chave universal. Neide tem autoridade
 profissional que o policial ignora. O Taxidermista usa pessoas, não monstros
@@ -514,11 +514,11 @@ sem direitos. Miranda negocia, evita explicar custódia e ainda depende de outro
 
 | Cap. | Problema anterior | Correção aplicada |
 | --- | --- | --- |
-| 23 | Gabo dirige, corre e atira com os braços feridos | Elena dirige; Valéria usa apoio e dispara; Gabo observa e negocia |
+| 23 | Gabo dirige, corre e atira com os braços feridos | Lívia dirige; Valéria usa apoio e dispara; Gabo observa e negocia |
 | 23 | Atropelar o salão recebe absolvição pelo cargo | A entrada fere uma funcionária e vira imagem editável contra o grupo |
 | 23 | Prótese esquerda nova e pulso que controla todo o cassino | Prótese direita reparada; alarme continua; conexão física e sessão restrita |
 | 23 | Extrair mapas da mente sem limite e declarar morte | Terminal, autorização e exportação; Miranda responde ao sair com atendimento pedido |
-| 24 | Pessoas viram alvos sem individualidade | Elena pergunta nome; os tiros e o fechamento também ferem vítimas |
+| 24 | Pessoas viram alvos sem individualidade | Lívia pergunta nome; os tiros e o fechamento também ferem vítimas |
 | 24 | Valéria reconhece projeto e passa a controlar tudo | Projeto público foi alterado; reconhecimento não equivale a permissão ou domínio |
 | 24 | Granada surge sem origem; explosão derruba fundações | Pressão e braçadeira aparecem antes da ruptura local que lesa a audição |
 | 25 | Munição infinita, Gabo sustenta lançador e salta pendurado | Armas apoiadas, tiros contados, passagem pelo cinto e escada comum com pausas |
@@ -536,14 +536,14 @@ sem direitos. Miranda negocia, evita explicar custódia e ainda depende de outro
 | --- | --- | --- | --- |
 | T01 | 8: custódia; 12: transferência escondida; 13: Miranda deixado vivo | Quem o retirou não está provado | 23: está vivo, evita a pergunta; não se inventa signatário |
 | T02 | 22: busca de revisões; 23: sessão e leitor | Não libera mente nem prédio inteiro; permissão revogável | 24–25: manutenção e carga funcionam onde autorizadas |
-| T03 | 23: carro e edição do vídeo | Recorte não mostra a ameaça inicial | Elena conserva gravação e dano próprio, sem absolvição automática |
+| T03 | 23: carro e edição do vídeo | Recorte não mostra a ameaça inicial | Lívia conserva gravação e dano próprio, sem absolvição automática |
 | T04 | 24: pressão, cano e braçadeira | Porta protege o grupo, mas rompe a instalação | Ruptura local, audição prejudicada, vítimas inacessíveis |
 | T05 | 24: revisão reconhecida e fala do Taxidermista | Adaptação não segue necessariamente o modelo público | Valéria escolhe a saída sem prometer controle universal |
 | T06 | 23: carrinho; 24: transporte; 25: apoios e munição | Gabo não pode sustentar peso; equipamento pode ser perdido | Uso finito do lançador e abandono no elevador |
 | T07 | 25: passarela e escada em lances | Não são vinte andares pendurado num braço lesionado | Travessia com apoio e quase uma hora de subida |
 | T08 | 26: projetores, limites e objeto duplicado | Montagem não identifica a fonte completa da reconstrução | Valéria não promete ler pensamento nem autenticar Bia |
 | T09 | 22: dependência clínica; 26: aviso clínico | Não prova autorização, consciência ou alternativa clínica perfeita | 27: recusa de acesso e decisão letal assumida |
-| T10 | 28: ordem anterior e campo humano | Ainda exige autenticação e pessoa responsável | Elena registra antes da saída, sem esconder pista até o fim |
+| T10 | 28: ordem anterior e campo humano | Ainda exige autenticação e pessoa responsável | Lívia registra antes da saída, sem esconder pista até o fim |
 | T11 | 28: Neide descreve rota e bloqueio | Gabo prefere aparência de descida rápida ao saber profissional | O bloqueio confirma o aviso; o atraso termina em morte |
 
 As reparações e plantios desta rodada são novos nesta revisão. Não são prova
@@ -617,7 +617,7 @@ Entram no nível 70 pela rota de Neide, morta em 28 depois do desvio imposto por
 Gabo. Caronte e Glock vazias; Leviatã abandonado no elevador do 80. Gabo conserva
 tipoia direita, mão esquerda limitada, queimadura, dor torácica e ouvido esquerdo
 lesionado. Val tem ombro direito baleado, mãos e tornozelo sem cura, visão básica
-e módulo externo de rádio retirado. Elena conserva gravações, câmera e crachá.
+e módulo externo de rádio retirado. Lívia conserva gravações, câmera e crachá.
 Aria depende do hardware e da energia disponíveis, sem corpo físico novo.
 
 Pergunta local: conseguem interromper o uso forçado dos registros e sair vivos?
@@ -625,7 +625,7 @@ Pergunta do caso: o que conseguem demonstrar sobre exploração e dependência d
 cidade? Pergunta maior: quem autorizou a estrutura e quem responderá pelo custo?
 Nenhuma mensagem de servidor autentica sozinha identidade, consciência ou paz.
 
-Val escolhe a transferência e admite destino inseguro; Elena testa e registra
+Val escolhe a transferência e admite destino inseguro; Lívia testa e registra
 inclusive os riscos escolhidos pelo grupo. Gabo recua da ordem que transforma
 outros em instrumentos. A derrota corporal torna sua saída dependente de ajuda.
 Miranda negocia para sobreviver; Silas o quer útil e vivo, sem absolvição.
@@ -637,8 +637,8 @@ Miranda negocia para sobreviver; Silas o quer útil e vivo, sem absolvição.
 | U01 | 29 reconecta olhos à rede sem interface após retirada do rádio | Leitor e cabo físicos; sessão de manutenção limitada |
 | U02 | Contador prova dor; rostos provam identidades | Teste de tarefa, foto reconhecida e resposta ambígua; limites declarados |
 | U03 | Transferência garante paz e destrói toda tecnologia para sempre | Recibos e execução local; destinos inseguros e contingências com risco |
-| U04 | Gabo ordena sacrifício de Val | Val assume decisão; Elena grava alternativas tentadas e recusadas |
-| U05 | 30 repõe munição e permite luta com membros lesionados | Armas vazias, obstáculo com a perna esquerda, ajuda de Elena |
+| U04 | Gabo ordena sacrifício de Val | Val assume decisão; Lívia grava alternativas tentadas e recusadas |
+| U05 | 30 repõe munição e permite luta com membros lesionados | Armas vazias, obstáculo com a perna esquerda, ajuda de Lívia |
 | U06 | Rede eletrocuta Kael; luva permite tocar alta tensão | Falha breve antecedida, porta com contrapeso e ferramenta |
 | U07 | Acidente dá diagnóstico certo do olho e da perna | Perdas funcionais observadas; prognóstico exige atendimento |
 | U08 | 30.5 explica morte inexistente com biomorfo sem plantio | Sobrevivência de 23, remoção privada, alta e captura viva |
@@ -672,7 +672,7 @@ Não se inventa horário absoluto para comprimir dezenas de andares em minutos.
 
 - Gabo: perna direita esmagada e apoiada, corte comprimido, demais lesões presentes.
 - Val: ombro direito ferido, olho esquerdo sem visão, deck com pouca reserva.
-- Elena: golpe na cabeça, provas e armas vazias conservadas; câmera salva e desliga.
+- Lívia: golpe na cabeça, provas e armas vazias conservadas; câmera salva e desliga.
 - Aria: módulo recolhido, sem deleção por ausência de rede ou capacidade universal.
 - Kael: respira e move a mão; não é declarado morto antes dos retornos posteriores.
 - Miranda: vivo, sem prótese direita, levado por Silas; reposição antes de 55 pendente.
@@ -731,7 +731,7 @@ Quatro fontes, resumos e pareceres; correções locais, sem aprovação global.
 
 31 termina no nível 28. Dois funcionários levam Gabo numa prancha. Perna direita
 esmagada, braço direito na tipoia, mão esquerda limitada, ouvido lesionado.
-Val tem ombro direito baleado e visão esquerda ausente. Elena sofreu golpe na
+Val tem ombro direito baleado e visão esquerda ausente. Lívia sofreu golpe na
 cabeça, leva provas, crachá e armas vazias. Deck e módulo de Aria vão na bolsa.
 Cobalt permanece no acesso de manutenção até recuperação efetivamente narrada.
 
@@ -740,7 +740,7 @@ competências pelo corte entre capítulos? Pergunta do caso: o que fazem com o
 abuso visto na rua, inclusive o próprio? Pergunta maior: proteção e testemunho
 continuam possíveis quando o policial também mata quem deveria proteger?
 
-Elena conduz, escolhe o resgate e conserva provas contra o ex-marido. Val decide
+Lívia conduz, escolhe o resgate e conserva provas contra o ex-marido. Val decide
 o uso da energia, participa com o braço disponível e recusa justificativa coletiva
 para o tiro em Éder. Aria mantém voz adulta, hardware e limites de percepção.
 Gabo não vira fisicamente capaz por estar moralmente errado: atira do apoio.
@@ -754,14 +754,14 @@ Otávio não é chave universal; conhece as máquinas que guarda e protege a esp
 | V02 | Falta de rede mata Aria e cria vínculo fixo falso com comunicador | Suspensão por energia; módulo no deck, arquivos preservados |
 | V03 | Norma de incêndio justificaria tranca mortal | Ferrolho acrescentado com etiqueta fotografada; autoria ainda aberta |
 | V04 | Silêncio causa diagnóstico universal de vertigem; horário exato sem fonte | Paisagem sonora residual, causas clínicas em aberto, duração sem relógio inventado |
-| V05 | Oito dias escondem cuidado e cura; Cobalt muda de lugar | Triagem, cadeira e imobilização; Elena recupera no segundo dia e guarda |
+| V05 | Oito dias escondem cuidado e cura; Cobalt muda de lugar | Triagem, cadeira e imobilização; Lívia recupera no segundo dia e guarda |
 | V06 | 33 atribui toda falha a eletrônica e dono remoto | Otávio distingue onze testados e falhas diversas |
 | V07 | Chaves equivalem a consentimento dos donos | Registro de vagas e autorização parcial, obrigação preservada |
-| V08 | 34 faz Gabo dirigir e sustentar lançador que surge no porta-malas | Elena dirige; retirada com resgate de dois, sem lançador ou explosão seletiva |
+| V08 | 34 faz Gabo dirigir e sustentar lançador que surge no porta-malas | Lívia dirige; retirada com resgate de dois, sem lançador ou explosão seletiva |
 | V09 | Libertação de reféns não tem limite ou acompanhamento | Restantes ficam presos; depoimento, nome incompleto e entrega ao abrigo |
 | V10 | 35 repõe cartuchos, bombeia arma de dois canos e faz Gabo avançar | Estojo contado em 33; dois tiros apoiados, arma vazia depois |
 | V11 | Dois pneus estouram, mas um estepe resolve | Um pneu dianteiro direito perdido e trocado |
-| V12 | Elena vira irmã; reflexo dilui a autoria do tiro | Ex-mulher; Gabo vê rendição, mantém mira e atira; duas testemunhas contestam |
+| V12 | Lívia vira irmã; reflexo dilui a autoria do tiro | Ex-mulher; Gabo vê rendição, mantém mira e atira; duas testemunhas contestam |
 | V13 | Direção vai de Nise à delegacia sem transição | Rádio e transporte do Setor Quatro tornam a delegacia o destino escolhido |
 
 O resgate de 34 foi redimensionado, preservando execução do idoso, ameaça dos
@@ -776,12 +776,12 @@ foi preservado e tornado deliberado, sem transformar cuidado em absolvição.
 | 29: escala; 30: pedido; 31: prancha e funcionários | 32: carregadores têm limite e vida própria; não são força emprestada ao protagonista |
 | 31: deck na reserva; arquivos recolhidos | 32: Val prioriza luz; 33: alimentação reinicia Aria, que pede tempo e posição |
 | 32: escola e triagem | 33: sete dias de cuidado inicial, sem correção ortopédica nem apoio da perna |
-| 23–24: Cobalt no acesso aos túneis | 33: recuperação por Elena no segundo dia e guarda posterior na garagem |
+| 23–24: Cobalt no acesso aos túneis | 33: recuperação por Lívia no segundo dia e guarda posterior na garagem |
 | 33: estojo, carga de telefone e câmera do deck | 34: seis tiros viram quatro; 35: fotografias e três tiros deixam um |
 | 33: quatro cartuchos, dois nos canos | 34: nenhum usado; 35: dois disparados, dois ainda guardados |
 | 33: Dilma piora, médico pedido e dezenove dias anunciados | 75/86: referências à morte consultadas em passagens; restante dessas cenas não aprovado |
 | 34: mapa salvo e reféns sem reforço | 35: rua bloqueada contradiz o mapa; relato acompanha o grupo até o Setor Quatro |
-| 35: arma largada, mãos e luz observadas | Gabo atira; Elena conserva posição e Val afirma ouvir pedido de calma |
+| 35: arma largada, mãos e luz observadas | Gabo atira; Lívia conserva posição e Val afirma ouvir pedido de calma |
 
 Triagem, recuperação, reserva e detalhes de consentimento são reparos desta
 revisão, não plantios antigos alegados retroativamente. A fala que fornece Soraia
@@ -825,7 +825,7 @@ Lint adiado por instrução do autor. Testes e verificações finais no
 
 ## Saída e continuação
 
-Gabo no banco do passageiro, perna sem apoio e braço na tipoia; Elena dirige.
+Gabo no banco do passageiro, perna sem apoio e braço na tipoia; Lívia dirige.
 Glock: um tiro; Caronte: vazia e dois cartuchos guardados. Um pneu substituído.
 Aria ativa pelo sistema alimentado do carro; câmera e mapa limitados, sem rede.
 Provas antigas e novas conservadas; reforço para reféns ainda não confirmado.

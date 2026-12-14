@@ -11,7 +11,7 @@ Dante é vítima de cativeiro; a fita de admissão (222) não apaga suas escolha
 | Gabo | Investiga, agride e responde pelo próprio método; braço direito biológico fraturado e imobilizado. |
 | Valéria | Especialista em redes; decide sobre o modo de segurança, sem ser propriedade de Gabo. |
 | Aria | Mulher adulta autônoma de IA; escolhe o risco em 169 e morre. Tem origem, voz e histórico próprios. |
-| Elena | Ex-esposa e jornalista; mantém originais, publica inclusive crimes de Gabo; morre 238/239, enterrada 240. |
+| Lívia | Ex-esposa e jornalista; mantém originais, publica inclusive crimes de Gabo; morre 238/239, enterrada 240. |
 | Elias | Técnico de drenagem,38 anos; pode ir embora e escolhe ficar 224. |
 | Rangel | Burocrata e desertor; cuidado e transporte tentados, morte 152, corpo registrado 153. |
 | Vilar | Comando comunitário e omissões próprias; perde o braço esquerdo após 83; morre em 252 ao guardar a porta do cinema. |

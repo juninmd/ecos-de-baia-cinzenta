@@ -3,7 +3,7 @@ image: /cenas/capitulo_230/cena_1.jpg
 Título: O Grupo de Controle
 Data In-Game: Segunda madrugada na Velha Baía
 Localização: Galpão de Impressão, Velha Baía (Superfície)
-Personagens Presentes: Gabo, Valéria, Elias, Dra. Elara Vance, Elena
+Personagens Presentes: Gabo, Valéria, Elias, Dra. Elara Vance, Lívia
 ---
 
 # Capítulo 230: O Grupo de Controle
@@ -34,17 +34,17 @@ Não eram fichas. Eram **pastas de acompanhamento**. Grossas, com abas coloridas
 MORETTI, D.
 MORETTI, H.
 MORETTI, M.
-ELENA — CONTATO CONJUGAL / ARQUIVO DE VIGILÂNCIA
+LÍVIA — CONTATO CONJUGAL / ARQUIVO DE VIGILÂNCIA
 MORETTI, C.
 ANEXO TÉCNICO — MÓDULO AUTÔNOMO ARIA (SETOR 7)
 E, no fundo, sozinha, mais gorda que todas as outras juntas, com a aba já sem cor de tanto ser manuseada:
 
 MORETTI, G.
-Fiquei olhando para cinco pastas com o meu sobrenome, mais a pasta da Elena, dentro de um arquivo corporativo.
+Fiquei olhando para cinco pastas com o meu sobrenome, mais a pasta da Lívia, dentro de um arquivo corporativo.
 
 — Explica, — falei. E a minha voz não estava boa. A Dra. Vance puxou a pasta do meu pai e abriu na primeira página.\
 — Lázaro tinha um defeito: **deriva**. A mente extraída degradava; em seis meses virava ruído, em dois anos já não correspondia a ninguém.\
-— Então não conseguiam manter as pessoas — disse Elena.\
+— Então não conseguiam manter as pessoas — disse Lívia.\
 — O produto estragava, senhora. Para medir a perda, comparavam a mente extraída com outra parecida: uma referência viva, de preferência parente de primeiro grau. — A Vance virou a página. — A hipótese de que parentesco aproximaria os padrões nunca foi validada; os próprios arquivos mostram deriva entre familiares.\
 — Coletavam famílias.\
 — Uma nesta série. — Ela sustentou meu olhar. — O protocolo escolheu a sua como referência.\
@@ -59,7 +59,7 @@ Ela girou um documento timbrado para mim: autorização, vinte e um anos antes, 
 Dante Moretti — Consultor de Segurança Sênior.
 — Ele assinou, — falei.
 
-— A justificativa anexada à seleção diz: *consultor signatário; exposição administrativa em caso de denúncia*. — Ela virou a folha para que Elena lesse. — Krell apostou que Dante teria medo de confessar a própria participação. Não escolheu uma família superior às outras; escolheu uma que julgava poder calar.\
+— A justificativa anexada à seleção diz: *consultor signatário; exposição administrativa em caso de denúncia*. — Ela virou a folha para que Lívia lesse. — Krell apostou que Dante teria medo de confessar a própria participação. Não escolheu uma família superior às outras; escolheu uma que julgava poder calar.\
 — E depois da prisão, em 2041?\
 — Não sei quanto ele conseguiu alterar. A fita não prova que cada falha da máquina foi obra dele. O registro só mostra a saída que lhe restou: agir como vírus, não como testemunha.
 
@@ -72,11 +72,11 @@ Fui abrindo as pastas.
 **MORETTI, C.** — Clara, nascida depois do início do estudo: *Manter em observação. Não interferir.*
 
 ANEXO TÉCNICO — MÓDULO AUTÔNOMO ARIA (PORTA DE SERVIÇO SETOR 7).
-Não consegui abrir esse de primeira. Elena veio, sentou no chão do meu lado, pegou a pasta da minha mão e abriu ela mesma. Leu em silêncio, com o queixo travado. Depois fechou e ficou com a pasta no colo, as duas mãos por cima, como quem segura uma prova de crime que pesa demais.
+Não consegui abrir esse de primeira. Lívia veio, sentou no chão do meu lado, pegou a pasta da minha mão e abriu ela mesma. Leu em silêncio, com o queixo travado. Depois fechou e ficou com a pasta no colo, as duas mãos por cima, como quem segura uma prova de crime que pesa demais.
 
-— A Aeterna sabia da cabine — disse Elena, lendo a nota: *D. Moretti contribuiu com código para unidade autônoma em hardware portátil; durante a inundação, o componente foi registrado no terminal da Via Costeira. A autoria da rotina de ejeção não foi confirmada.*
+— A Aeterna sabia da cabine — disse Lívia, lendo a nota: *D. Moretti contribuiu com código para unidade autônoma em hardware portátil; durante a inundação, o componente foi registrado no terminal da Via Costeira. A autoria da rotina de ejeção não foi confirmada.*
 
-— O despacho manda não recolher o pendrive e mantê-lo comigo para observar a resposta ao suporte tático. Chamaram a morte da minha mãe de perda ambiental; meu uso do módulo, de dado de campo. Elena manteve a pasta fechada no colo.
+— O despacho manda não recolher o pendrive e mantê-lo comigo para observar a resposta ao suporte tático. Chamaram a morte da minha mãe de perda ambiental; meu uso do módulo, de dado de campo. Lívia manteve a pasta fechada no colo.
 
 ---
 
@@ -89,7 +89,7 @@ V. KRELL. V. KRELL. V. KRELL
 
 ---
 
-— Aqui estão suas sessões, Gabo — disse Elena, sem desviar os olhos da pasta. — O carimbo prova que a Aeterna incorporou o material à vigilância. Não prova que a doutora Weiss autorizou, soube ou entregou qualquer coisa. Valéria pediu uma folha de registro e anotou a localização da pasta, o carimbo e a chave REF-0. Disse que requisitaria a trilha de acesso e a lista de cópias antes de publicar os trechos. Elena assinou como testemunha. Não era resposta para Weiss; era o primeiro modo de deixar a violação verificável.
+— Aqui estão suas sessões, Gabo — disse Lívia, sem desviar os olhos da pasta. — O carimbo prova que a Aeterna incorporou o material à vigilância. Não prova que a doutora Weiss autorizou, soube ou entregou qualquer coisa. Valéria pediu uma folha de registro e anotou a localização da pasta, o carimbo e a chave REF-0. Disse que requisitaria a trilha de acesso e a lista de cópias antes de publicar os trechos. Lívia assinou como testemunha. Não era resposta para Weiss; era o primeiro modo de deixar a violação verificável.
 
 Eu não gritei. Queria ter gritado.
 
@@ -127,7 +127,7 @@ Eu não gritei. Queria ter gritado.
 
 A rotativa batia. Ninguém pediu que eu respondesse.
 
-— Então ele tem um problema. Elena virou a cabeça.
+— Então ele tem um problema. Lívia virou a cabeça.
 
 — Como?
 

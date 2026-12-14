@@ -37,7 +37,7 @@
 
 **M03 — Reduzir repetição por função.** Mapear especialmente 135–166 e 198–217: obstáculo, decisão, informação nova, custo e mudança da pergunta. Fundir somente cenas que repetem essa função. Manter as travessias que dramatizam cuidado, consentimento, abandono ou perda; não criar outra morte para “dar peso”.
 
-**M04 — Tornar o estado de Aria rastreável.** Marcar com economia núcleo, interface, dock, rotina distribuída e conexão em 74/97/109/118/125/134. Já há distinções explícitas; aperfeiçoar legibilidade sem afirmar que Aria ressuscita ou fala pelo cubo no 100 — ali a voz é de Elena.
+**M04 — Tornar o estado de Aria rastreável.** Marcar com economia núcleo, interface, dock, rotina distribuída e conexão em 74/97/109/118/125/134. Já há distinções explícitas; aperfeiçoar legibilidade sem afirmar que Aria ressuscita ou fala pelo cubo no 100 — ali a voz é de Lívia.
 
 **M05 — Recuperar pessoas, não preencher fichas.** Clara, Enzo, Sofia e algumas vítimas têm menos espaço que os perfis sugerem. Escolher retornos concretos: uma recusa, um trabalho, uma dívida ou uma notícia com origem. Não exigir fechamento individual de todo figurante nem inventar psicologia ausente.
 
@@ -47,9 +47,9 @@
 
 ## Alegações retiradas na checagem
 
-- “Aria fala pelo cubo no 100”: leitura incorreta; é Elena.
-- “O 100 acrescenta quatro meses depois do 99”: não demonstrado; os meses se referem à pesquisa de Elena e podem correr em paralelo.
-- “Elena não tem preparação para operar transmissão/usar Caronte”: 234 estabelece a competência e as limitações do grupo; 235 recorda uso anterior da arma. Apoio externo pode ser reforçado, mas sua ausência não prova incoerência.
+- “Aria fala pelo cubo no 100”: leitura incorreta; é Lívia.
+- “O 100 acrescenta quatro meses depois do 99”: não demonstrado; os meses se referem à pesquisa de Lívia e podem correr em paralelo.
+- “Lívia não tem preparação para operar transmissão/usar Caronte”: 234 estabelece a competência e as limitações do grupo; 235 recorda uso anterior da arma. Apoio externo pode ser reforçado, mas sua ausência não prova incoerência.
 - “Núcleo do Jardim destruído significa todo Jardim morto”: o texto preserva explicitamente a sobrevivência de raízes e a incerteza sobre cópias.
 
 Os achados permanecem abertos porque esta tarefa não reescreveu a obra. A recomendação é revisar, sem chamar a versão atual de integralmente coerente ou atribuir nota automática de qualidade literária.

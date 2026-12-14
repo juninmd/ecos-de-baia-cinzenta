@@ -10,7 +10,7 @@ Atualizada após as correções de 23/10/2026. Spoilers. “Depois” indica ord
 | [8](../../docs/capitulo-8.md) | Três semanas após a retirada de Miranda, Gabo perde o controle institucional do caso. | Começa a nova frente ligada a Kiko; intervalo corrigido mantém a abertura em 2056. |
 | [9–11](../../docs/capitulo-9.md) | Fábrica de Sorrisos, sobrevivente e registros de Kiko. | Consentimento e exploração tornam-se centrais; aparece autorização de Dante nos testes. |
 | [12–18](../../docs/capitulo-12.md) | Caçada pública e confronto com o Gamemaster. | A máscara conduz a outra representação de Dante; imagem não resolve identidade. |
-| [19–25](../../docs/capitulo-19.md) | Reagrupamento, Elena, arquivo e invasão da Torre. | Gabo distingue a certidão e o enterro de caixão fechado de um corpo que nunca viu; abandona o lançador Leviatã no 25. |
+| [19–25](../../docs/capitulo-19.md) | Reagrupamento, Lívia, arquivo e invasão da Torre. | Gabo distingue a certidão e o enterro de caixão fechado de um corpo que nunca viu; abandona o lançador Leviatã no 25. |
 | [26–27](../../docs/capitulo-26.md) | Think Tank e confronto com o suporte orgânico de Dante. | O original morre no 27; a simulação de Bia não comprova restituição da pessoa. |
 | [28–30](../../docs/capitulo-28.md) | Queda da Torre e evacuação. | Neide corrige a rota; a decisão de Gabo e a perda dela permanecem registradas. Lesões limitam sua saída. |
 | [30.5](../../docs/capitulo-30.5.md) | 24 horas após a queda, Miranda negocia sua sobrevivência. | Está ferido e sem a prótese direita; não é reaparição sem custo físico. |
@@ -30,7 +30,7 @@ Atualizada após as correções de 23/10/2026. Spoilers. “Depois” indica ord
 | [82–85](../../docs/capitulo-82.md) | Pessoas integradas à infraestrutura e ascensão do Sol Negro. | Espiral de ocorrências é modelo, não prova isolada de origem; vítimas técnicas são reconhecidas com limites. |
 | [86–93](../../docs/capitulo-86.md) | Três semanas após o Sol Negro; proposta do Jardim e segredo de Vilar. | Amputação já ocorreu; oferta é ocultada por nove dias. Mortes e sobreviventes cobram sua decisão. |
 | [94–97](../../docs/capitulo-94.md) | Convergência; dano de Val e de Aria; uma semana de consequências. | Mão esquerda de Val permanece limitada; raiz viva impede declarar o Jardim extinto. |
-| [98–100](../../docs/capitulo-98.md) | Três semanas após o Grande Silêncio, cadáver com cubo; Elena conduz aos cadernos e ao Berçário. | Os quatro meses de pesquisa de Elena podem ocorrer em paralelo; não são salto explícito após 99. No cubo fala Elena. |
+| [98–100](../../docs/capitulo-98.md) | Três semanas após o Grande Silêncio, cadáver com cubo; Lívia conduz aos cadernos e ao Berçário. | Os quatro meses de pesquisa de Lívia podem ocorrer em paralelo; não são salto explícito após 99. No cubo fala Lívia. |
 | [101–104](../../docs/capitulo-101.md) | Fila de hospedeiros e cultivo do biohost; morte de Miranda e drenagem de Silas no 103. | Bio-Dante é cópia; corpo original não ressuscita. Índice de Elara não localiza por si sua pessoa. |
 
 Continuação: [Livro 2](linha-do-tempo-livro-2.md).

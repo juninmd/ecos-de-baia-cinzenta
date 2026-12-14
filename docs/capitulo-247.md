@@ -1,6 +1,6 @@
 ---
 Título: O Iate
-Data In-Game: Oitavo dia após o enterro de Elena, manhã
+Data In-Game: Oitavo dia após o enterro de Lívia, manhã
 Localização: Cais de Ponto Zero, setor marítimo da Baía Cinzenta
 Personagens Presentes: Gabo, Valéria, Elias, Capitão Jonas Vilar, Saulo Brito
 ---

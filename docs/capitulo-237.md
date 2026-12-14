@@ -3,7 +3,7 @@ Título: Fé Pública
 Data In-Game: Sexta tarde na Velha Baía
 Localização: Posto de Controle da Estrada da Serra, Velha Baía
 Personagens Presentes: Gabo, Valéria, Elias, Marco Moretti
-Participação por rádio: Elena, Dra. Elara Vance
+Participação por rádio: Lívia, Dra. Elara Vance
 ---
 
 # Capítulo 237: Fé Pública
@@ -62,7 +62,7 @@ Marco apoiou as mãos nos joelhos e esperou.
 
 Fiquei olhando para ele e vi a coisa que eu não tinha visto na Torre, porque na Torre ele ainda era o irmão que queria o lugar do pai. Ali, na cadeira dobrável, ele era outra coisa: um homem que tinha aprendido a viver dentro da máquina e agora defendia a máquina como quem defende a própria casa.
 
-— A Elena já rodou — falei. — Seu nome está na página três.
+— A Lívia já rodou — falei. — Seu nome está na página três.
 
 Marco ficou muito quieto.
 
@@ -140,7 +140,7 @@ Elias soltou o ar que estava segurando desde o começo.
 
 Subimos no jipe. O rádio chiou antes de eu fechar a porta.
 
-— Gabriel. — Era a Elena, e a voz dela saiu com aquele peso de quem está com pressa e não vai dizer. — A doutora já viu o ato?
+— Gabriel. — Era a Lívia, e a voz dela saiu com aquele peso de quem está com pressa e não vai dizer. — A doutora já viu o ato?
 
 — Está sem assinatura.
 

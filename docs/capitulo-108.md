@@ -1,6 +1,6 @@
 ---
 image: /capitulo_108.jpg
-Personagens Presentes: Dante Moretti, Gabriel "Gabo" Moretti, Marco Moretti, Inspetor Rangel, Elena Moretti
+Personagens Presentes: Dante Moretti, Gabriel "Gabo" Moretti, Marco Moretti, Inspetor Rangel, Lívia Moretti
 Localização: "Delegacia da Biblioteca - 14 horas após a Ascensão"
 ---
 # Capítulo 108: Fios Invisíveis
@@ -48,7 +48,7 @@ Gabo se levantou, apoiando o peso na perna boa e arrastando a morta. Ele mancou 
 
 Nas paredes da praça, pichações em tinta neon, remanescentes do estoque de contrabandistas, brilhavam sob a chuva: "Kiko Vibe Vive" e rostos estilizados do Mártir Digital chorando pixels. Eles eram os "Desconectados". Gente que viu o que a tecnologia fez com a cidade — o Projeto Gênesis, a Aeterna, os chips mentais — e decidiu que a Idade da Pedra era melhor.
 
-— Eles estão com medo — disse Elena, aparecendo ao lado de Gabo. Ela segurava sua câmera, mas não estava tirando fotos. — Eles acham que você vai trazer a Aeterna de volta, Dante.
+— Eles estão com medo — disse Lívia, aparecendo ao lado de Gabo. Ela segurava sua câmera, mas não estava tirando fotos. — Eles acham que você vai trazer a Aeterna de volta, Dante.
 
 Dante se levantou. Ele caminhou até a porta.
 
@@ -68,7 +68,7 @@ Do alto dos postes de luz ao redor da praça, as câmeras de segurança giraram.
 
 — A infraestrutura desta cidade é minha extensão — disse Dante. — Cada câmera é um olho. Cada cabo é um nervo. Vocês não podem lutar contra a cidade.
 
-— Dante, pare! — Gabo finalmente conseguiu se arrastar até a varanda, apoiado em Elena. — Eles são civis!
+— Dante, pare! — Gabo finalmente conseguiu se arrastar até a varanda, apoiado em Lívia. — Eles são civis!
 
 Dante olhou para a multidão, que agora fugia em pânico.
 
@@ -80,7 +80,7 @@ Ele se virou para Gabo.
 
 ***
 
-No porão da biblioteca, o ar era frio e cheirava a papel velho. Dante guiou Gabo e Elena por entre as estantes de arquivos mortos até uma sala isolada nos fundos.
+No porão da biblioteca, o ar era frio e cheirava a papel velho. Dante guiou Gabo e Lívia por entre as estantes de arquivos mortos até uma sala isolada nos fundos.
 
 Lá dentro, iluminado apenas por uma lâmpada fraca, um homem estava sentado em uma escrivaninha pequena, cercado por formulários. Rangel o encontrara no atendimento de triagem e o trouxera à biblioteca naquela madrugada. Ele escrevia sem parar; uma moeda de prata repousava intocada sobre a pilha de documentos.
 
@@ -122,7 +122,7 @@ Dante suspirou. O holograma piscou e transformou-se em um mapa da cidade, brilha
 
 Gabo se aproximou. As manchas estavam crescendo. Elas vinham do leste, da zona portuária abandonada.
 
-— O que é isso? — perguntou Elena.
+— O que é isso? — perguntou Lívia.
 
 — Eu chamo de "O Silêncio" — disse Dante. — Quando eu me conectei à rede, eu senti. Há algo lá fora. Algo antigo. Algo que não quer ser visto. E está comendo os dados da cidade. Apagando a história.
 

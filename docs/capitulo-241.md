@@ -8,7 +8,7 @@ Personagens Presentes: Gabo, Valéria, Clara Moretti, Osmar Figueira
 
 # Capítulo 241: A Chave do Bolso
 
-Val esperava de pé, ao lado da mesa da prensa, com a jaqueta de Elena dobrada sobre o antebraço. Segurava com a mão esquerda, a da luva atuada, que aperta sem sentir o que aperta. Por isso ela segurava devagar.
+Val esperava de pé, ao lado da mesa da prensa, com a jaqueta de Lívia dobrada sobre o antebraço. Segurava com a mão esquerda, a da luva atuada, que aperta sem sentir o que aperta. Por isso ela segurava devagar.
 
 — Lavei a manga com sabão de prensa — disse. — O peito não saiu. Tentei duas vezes.
 

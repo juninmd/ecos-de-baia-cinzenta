@@ -124,7 +124,7 @@ O técnico se aproximou com o fuzil apontado. Era um sujeito de uns trinta anos,
 
 Gabo olhou para o cano.
 
-Ele estava com o rosto no chão molhado, com sangue quente escorrendo por dentro da roupa, com o ombro direito completamente fora de serviço, e a coisa que passou pela cabeça dele naquele instante — e ele nunca contou isso para a Dra. Weiss — não foi a Elena, não foi a mãe, não foi a Aria.
+Ele estava com o rosto no chão molhado, com sangue quente escorrendo por dentro da roupa, com o ombro direito completamente fora de serviço, e a coisa que passou pela cabeça dele naquele instante — e ele nunca contou isso para a Dra. Weiss — não foi a Lívia, não foi a mãe, não foi a Aria.
 
 Foi que ele estava **cansado**. Fechou os olhos e deixou a mão esquerda escorregar até a *Caronte*. O técnico deu mais um passo. Gabo abriu os olhos e disparou do chão. O tiro atingiu a perna do homem, que caiu gritando; o fuzil deslizou para baixo da grade. Restava um cartucho.
 

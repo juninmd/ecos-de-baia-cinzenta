@@ -3,7 +3,7 @@ layout: doc
 title: "Capítulo 38: A Linha Azul"
 description: "A delegacia aguenta a noite inteira. O preço aparece de manhã, algemado ao volante de um caminhão."
 image: /capitulo_38.jpg
-Personagens Presentes: Gabriel "Gabo" Moretti, Elena Moretti, Valéria "Val" Cruz, Capitão Jonas Vilar
+Personagens Presentes: Gabriel "Gabo" Moretti, Lívia Moretti, Valéria "Val" Cruz, Capitão Jonas Vilar
 Localização: "Delegacia Central"
 ---
 
@@ -37,7 +37,7 @@ Colocaram a cadeira de Gabo junto do primeiro degrau do saguão. A perna direita
 
 Trinta e um policiais olhavam para ele. Nenhum era subordinado dele. A metade estava sem dormir havia dois dias e um terço estava em abstinência da Rede, com tremor nas mãos.
 
-E, no canto, encolhido numa cadeira, desarmado, sob a vigilância da Elena, estava o homem que ainda era o Capitão do prédio.
+E, no canto, encolhido numa cadeira, desarmado, sob a vigilância da Lívia, estava o homem que ainda era o Capitão do prédio.
 
 — Escutem — disse Gabo, e a voz saiu rouca e cansada, e ele decidiu deixar sair assim. — Vocês têm três informações e todas as três são ruins.
 
@@ -57,7 +57,7 @@ Gabo apontou o megafone para o saguão, para as duzentas pessoas deitadas em col
 
 O que subiu não foi grito de guerra. Foi um murmúrio feio e cansado de homens concordando. Serviu.
 
-— **POSIÇÕES!** — gritou o sargento grisalho, tomando o comando da defesa. Elena recolheu sua câmera e ficou com a evacuação do corredor. — Atirador no segundo andar, dois por janela, um atira e um observa! Contenção no saguão! Charlie nos fundos, e nos fundos ninguém atira sem confirmar alvo, tem casa colada na parede!
+— **POSIÇÕES!** — gritou o sargento grisalho, tomando o comando da defesa. Lívia recolheu sua câmera e ficou com a evacuação do corredor. — Atirador no segundo andar, dois por janela, um atira e um observa! Contenção no saguão! Charlie nos fundos, e nos fundos ninguém atira sem confirmar alvo, tem casa colada na parede!
 
 ---
 
@@ -83,13 +83,13 @@ A segunda foi uma senhora de setenta e dois anos que estava dormindo no corredor
 
 Ele olhou pela fresta. Um caminhão de lixo, blindado com chapa de aço soldada por cima da cabine, subindo a avenida vazia em segunda marcha, ganhando velocidade, mirando as portas principais.
 
-— **ELENA! O LANÇADOR!**
+— **LÍVIA! O LANÇADOR!**
 
-O sargento apareceu na varanda interna com o lançador de quarenta milímetros retirado do arsenal. Elena ficou junto dele, vendo o caminhão pela janela.
+O sargento apareceu na varanda interna com o lançador de quarenta milímetros retirado do arsenal. Lívia ficou junto dele, vendo o caminhão pela janela.
 
 — Gás na cabine! — gritou Gabo. — Ele vai desviar sozinho!
 
-O sargento mirou. Elena pediu que esperasse para ver a cabine. O sargento hesitou e disparou antes de conseguir distinguir o motorista.
+O sargento mirou. Lívia pediu que esperasse para ver a cabine. O sargento hesitou e disparou antes de conseguir distinguir o motorista.
 
 A granada entrou pela janela lateral quebrada e a cabine encheu de branco em menos de um segundo. O caminhão guinou para a esquerda, derrapou no asfalto molhado, pegou o poste de luz de raspão e o derrubou, e parou de nariz numa vitrine a nove metros da entrada.
 
@@ -111,15 +111,15 @@ O peito estava comprimido contra o volante. O choque podia ter matado o rapaz; d
 
 O sargento grisalho olhou aquilo, tirou o boné e ficou com o boné na mão. Gabo não fez nada disso. Ficou olhando as abraçadeiras.
 
-— Chama a Elena — ele disse.
+— Chama a Lívia — ele disse.
 
 — Inspetor, ela não precisa—
 
-— **Chama a Elena.**
+— **Chama a Lívia.**
 
 ---
 
-Elena e o sargento vieram, olharam e ficaram até acabar de ver. O sargento que disparara manteve o boné nas mãos.
+Lívia e o sargento vieram, olharam e ficaram até acabar de ver. O sargento que disparara manteve o boné nas mãos.
 
 — Eu ia disparar de qualquer jeito — disse ele.
 
@@ -127,15 +127,15 @@ Elena e o sargento vieram, olharam e ficaram até acabar de ver. O sargento que 
 
 — Se eu não disparasse, aquilo entrava no saguão com duzentas pessoas deitadas no chão.
 
-— Eu ouvi a ordem — disse Elena. — E vou registrar quem atirou e o que conseguimos ver.
+— Eu ouvi a ordem — disse Lívia. — E vou registrar quem atirou e o que conseguimos ver.
 
 — Então por que chamou a gente aqui? — perguntou o sargento.
 
 Gabo demorou a responder, e quando respondeu não foi para machucar. Foi a coisa mais parecida com um presente que ele sabia dar.
 
-— Porque hoje eu atirei num rapaz que tinha largado a arma. A Elena me fez olhar. — Gabo manteve as mãos sobre o colo. — Não vou usar o que fiz para esconder o que aconteceu aqui.
+— Porque hoje eu atirei num rapaz que tinha largado a arma. A Lívia me fez olhar. — Gabo manteve as mãos sobre o colo. — Não vou usar o que fiz para esconder o que aconteceu aqui.
 
-Elena não chorou ali. Ela agachou, tirou o canivete do bolso e cortou as quatro abraçadeiras, uma por uma, para tirar o menino do volante com os braços livres. Foi a única coisa que ainda dava para fazer, e ela fez.
+Lívia não chorou ali. Ela agachou, tirou o canivete do bolso e cortou as quatro abraçadeiras, uma por uma, para tirar o menino do volante com os braços livres. Foi a única coisa que ainda dava para fazer, e ela fez.
 
 ---
 

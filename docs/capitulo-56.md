@@ -1,7 +1,7 @@
 ---
 image: /capitulo_56.jpg
 Personagens Presentes: Gabriel "Gabo" Moretti, Valéria "Val" Cruz, Isadora e dono do bar
-Participação em relato: Marco Moretti, Roberto Miranda, Elena Moretti
+Participação em relato: Marco Moretti, Roberto Miranda, Lívia Moretti
 Localização: "Dia 46 do Dilúvio - Refúgio Subterrâneo"
 ---
 # Capítulo 56: A Tentação de Lázaro
@@ -13,7 +13,7 @@ Ele estava sozinho no bar improvisado do esconderijo, tentando afogar a dor em u
 
 O bar era um balcão de compensado sobre dois tonéis e uma prateleira de garrafas com o rótulo arrancado. O gerador tossia a cada quarenta segundos, e a cada tossida a luz amarela piscava, e a cada piscada todo mundo levantava os olhos, porque luz que pisca nesta cidade é ensaio de apagão. O uísque tinha gosto de remédio e cheiro de solvente. Gabo bebia devagar, a bengala de cano de PVC atravessada no colo, para que ninguém tropeçasse nela e o derrubasse junto.
 
-Não era Val, nem Elena. Era uma mulher que ele nunca tinha visto, mas que parecia conhecer cada um de seus pesadelos.
+Não era Val, nem Lívia. Era uma mulher que ele nunca tinha visto, mas que parecia conhecer cada um de seus pesadelos.
 
 Ela usava um vestido vermelho que parecia líquido, deslizando sobre curvas perigosas. Seu cabelo platinado capturava a pouca luz do ambiente. O cheiro de jasmim sintético invadiu o ar viciado do porão.
 
