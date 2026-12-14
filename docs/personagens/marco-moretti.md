@@ -1,6 +1,10 @@
 <!-- markdownlint-disable MD041 -->
 
+<CharacterPortraits name="Marco Moretti" portrait="/personagens/marco.png">
+
 ![Marco Moretti](/personagens/marco.png)
+
+</CharacterPortraits>
 
 * **Idade:** 35 anos (Revivido)
 * **Altura:** 1,80 m

@@ -1,6 +1,10 @@
 <!-- markdownlint-disable MD041 -->
 
+<CharacterPortraits name="Kiko Vibe" portrait="/personagens/kiko.png">
+
 ![Kiko Vibe](/personagens/kiko.png)
+
+</CharacterPortraits>
 
 * **Status:** Falecido (Parte III). Continua "vivo" como recorte de vídeo em replay pela cidade.
 * **Idade:** 20 anos (Eternamente preservado no cache).
