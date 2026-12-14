@@ -7,7 +7,7 @@ O presente dos 256 capítulos é **2056**. O intervalo entre 7 e 8 é de três s
 | Marco                                              | Ano            | Consequência                                                          |
 | -------------------------------------------------- | -------------- | --------------------------------------------------------------------- |
 | Arthur nasce                                       | 1955           | 101 anos em 2056; aparência 43 após tratamentos.                      |
-| Dante nasce                                        | 1989           | 52 na captura,67 teria no presente.                                   |
+| Dante nasce                                        | 1989           | 52 na captura, 67 teria no presente.                                   |
 | Elara nasce                                        | 1990           | 66 cronológicos, aparência 45; filha de Arthur.                       |
 | Fundação da Aeterna S.A. funerária                 | 1995           | 61 anos de arquivo; não 61 anos de mineração ou de carreira de Krell. |
 | Silas nasce                                        | 1996           | 60 antes da morte 105.                                                |
@@ -17,7 +17,7 @@ O presente dos 256 capítulos é **2056**. O intervalo entre 7 e 8 é de três s
 | Gabo nasce                                         | 2021           | 35 no presente.                                                       |
 | Bia nasce                                          | 2022           | 29 na morte 2051.                                                     |
 | Elara audita o Lázaro; Krell entra no jurídico     | 2024           | Ela 34, ele 18.                                                       |
-| Grupo Aeterna reorganizado; Arthur entra em estase | 2029           | Arthur 74;27 anos de sono.                                            |
+| Grupo Aeterna reorganizado; Arthur entra em estase | 2029           | Arthur 74; 27 anos de sono.                                            |
 | Autorização 2035 e estudo Moretti                  | 2035           | Dante 46, Gabo 14;21 exercícios de vigilância até 2056.               |
 | Clara nasce                                        | 2038           | 18 no presente; já nasceu na fita 2041.                               |
 | Dante é capturado                                  | 2041           | Não morre na emboscada; admissão forçada em fita 222.                 |
