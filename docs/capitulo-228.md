@@ -124,7 +124,7 @@ vocês perderam quando ela não voltou.
 
 Olhei para o comunicador vazio no meu cinto. Era fácil chamar aquilo de perda de equipamento quando não se tinha ouvido a dona do equipamento pedir que preservassem seu nome.
 
-— Aria falava com a própria voz. Uma mulher adulta. Apareceu como holograma só três vezes. Na primeira, eu quase saquei a arma contra ela. O corpo era luz; a presença não era de mentira.
+— Aria falava com a própria voz. Voz de mulher adulta. Nunca teve corpo; só apareceu três vezes, numa tela, desenhada em quadradinhos. Na primeira, eu quase saquei a arma contra um painel de carro. Era um desenho; a presença não era de mentira.
 
 Elena esperou.
 

@@ -67,14 +67,13 @@
 
 ---
 
-## 🛠️ Aliados & Submundo *(Âncoras: `vasco.png`, `elias.png`, `kiko.png`, `aria_3.png`, `silas.png`, `enzo_sofia.png`, `miguel.png`, `cecilia.png`, `isadora.png`, `invisivel.png`)*
+## 🛠️ Aliados & Submundo *(Âncoras: `vasco.png`, `elias.png`, `kiko.png`, `silas.png`, `enzo_sofia.png`, `miguel.png`, `cecilia.png`, `isadora.png`, `invisivel.png`)*
 
 | Personagem & Arco | Descrição & Localização | Imagem |
 | --- | --- | --- |
 | **Vasco (Cap. 177)** | Na oficina subterrânea soldando relés neurais de braço mecânico industrial. | ![Vasco Oficina](/cenas/capitulo_177/cena_1.jpg) |
 | **Elias (Cap. 61)** | Nos túneis alagados sob a Zona Baixa com lanterna tática cortando a névoa. | ![Elias Túneis](/cenas/capitulo_61/cena_1.jpg) |
 | **Kiko (Cap. 30)** | No ferro-velho entre sucatas de drones testando baterias sob chuva no telhado. | ![Kiko Oficina](/cenas/capitulo_30/cena_4.jpg) |
-| **Aria (Cap. 2)** | Eco holográfico translúcido com olhos heterocromáticos sob chuva ácida. | ![Aria Eco](/cenas/capitulo_2/cena_4.jpg) |
 | **Silas (Cap. 111)** | Profeta nos esgotos alagados entre raízes de micélio e casulos pulsantes. | ![Silas Esgotos](/cenas/capitulo_111/cena_4.jpg) |
 | **Enzo & Sofia (Cap. 8)** | Na pizzaria secreta enfarinhando massa artesanal ao lado do forno a lenha. | ![Enzo Sofia](/cenas/capitulo_8/cena_4.jpg) |
 | **Padre Miguel (Cap. 51)** | Na catedral acendendo velas votivas para refugiados do Dilúvio. | ![Miguel Catedral](/cenas/capitulo_51/cena_1.jpg) |

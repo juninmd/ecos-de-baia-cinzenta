@@ -1,8 +1,8 @@
 <!-- markdownlint-disable MD041 -->
 
-<CharacterPortraits name="Aria" portrait="/personagens/aria_3.png">
+<CharacterPortraits name="Aria" portrait="/personagens/aria_pixel.png">
 
-![Aria](/personagens/aria_3.png)
+![Aria](/personagens/aria_pixel.png)
 
 </CharacterPortraits>
 
@@ -18,16 +18,16 @@
 >
 > **Consequência:** no Capítulo 169, para derrotar o **Aeterna Sentinel** no Subnível 2.0, Aria aceita o risco e Valéria conecta o pendrive da Aria diretamente no terminal mestre do Arquivo Executivo. A sobrecarga térmica funde e carboniza o pendrive no slot. Nenhuma cena posterior ao 169 pode mostrar Aria ativa; resta apenas o drive de silício derretido e o silêncio no comunicador.
 
-* **Aparições visuais:** Apenas três hologramas no livro: 57 (o primeiro, que assusta Gabo), 136 e 168. Fora deles, Aria é só voz, LED e o drive físico; nada de avatar em cenas ou capas.
-* **Idade:** Data de criação e tempo de operação a investigar; avatar de mulher adulta, aparentando 35–40 anos. Ciclos de compilação não equivalem a idade humana.
-* **Altura:** 7 cm (componente físico tipo pendrive blindado); avatar holográfico de mulher adulta em escala compatível com a cena, emitido pelo módulo ou equipamento conectado.
-* **Porte Físico:** **Hardware portátil (componente tipo pendrive)** em carcaça prismática de titânio fosco e polímero negro, pesando 45 gramas, com conector universal retrátil; pode emitir avatar holográfico volumétrico translúcido de mulher adulta, com linhas de dados azuis; não possui massa nem corpo físico.
-* **Cabelo:** Na projeção gráfica de interface (HUD), fios estilizados em branco-platinado como feixes de fibra ótica.
-* **Olhos:** Avatar com um olho azul tático e outro âmbar/dourado; o brilho oscila sob sobrecarga. A heterocromia pertence à interface, não a um corpo biológico.
+* **Aparições visuais:** Aria **não tem aparência física** e **nunca aparece como holograma**. Só três vezes o livro a mostra, e sempre dentro de uma tela, como uma figurinha em pixel art: 57 (painel do *Cobalt*, a primeira, que assusta Gabo), 136 (todos os monitores do Ateliê) e 168 (visor do deck de Valéria). Fora delas, Aria é só voz, LED e o drive físico; nada de rosto em cenas ou capas.
+* **Idade:** Data de criação e tempo de operação a investigar; voz e postura de mulher adulta, sem corpo nem rosto humano. Ciclos de compilação não equivalem a idade humana.
+* **Altura:** 7 cm (componente físico tipo pendrive blindado). A figura em pixel art ocupa o canto de uma tela; não tem escala no mundo físico.
+* **Porte Físico:** **Hardware portátil (componente tipo pendrive)** em carcaça prismática de titânio fosco e polímero negro, pesando 45 gramas, com conector universal retrátil; não possui massa, corpo nem projeção. Só se mostra numa tela conectada.
+* **Cabelo:** Na figura em pixel art, branco-platinado em degraus de pixel.
+* **Olhos:** Na figura em pixel art, um pixel azul e outro âmbar; o brilho oscila sob sobrecarga. A heterocromia pertence ao desenho na tela, não a um corpo.
 * **Marcas Distintivas:** Carcaça metálica do pendrive marcada por arranhões de extração, um único LED de status que pulsa conforme a voz modulada e aquecimento térmico intenso sob processamento pesado; gravação a laser `ARIA // REV-0` junto ao conector.
-* **Vestuário:** No avatar, jaqueta de malha de dados geométrica grafite, gola alta fechada, mangas longas e linhas azuis discretas; no suporte físico, invólucro blindado de titânio fosco e polímero negro.
-* **Prompt Visual:** Black high-neck geometric data-mesh jacket, blue seams, mature adult woman, oval face, long straight platinum hair, blue and amber eyes, translucent volumetric hologram, fine scan lines, calm gaze, realistic 35 mm grain.
-* **Equipamento:** Microemissor holográfico de alcance e energia limitados, barramento de conexão local com adaptadores e permissões, banco criptográfico com o *Código Morto* de Dante e coprocessador heurístico de guerra eletrônica.
+* **Vestuário:** Na figura em pixel art, jaqueta grafite de gola alta com linhas azuis; no suporte físico, invólucro blindado de titânio fosco e polímero negro.
+* **Prompt Visual:** Pixel art sprite on a dark CRT screen, low resolution, platinum hair, one blue and one amber pixel eye, charcoal high-neck jacket with blue seams, scanlines, no hologram, no real face.
+* **Equipamento:** Saída gráfica para telas conectadas (sem emissor holográfico), barramento de conexão local com adaptadores e permissões, banco criptográfico com o *Código Morto* de Dante e coprocessador heurístico de guerra eletrônica.
 * **Gostos/Traços:** Postura de mulher adulta, serena e observadora, humor seco, economia de palavras e critérios próprios; assiste Gabo, confronta sua autodestruição e pode recusar ordens.
 * **Perfil Psicológico:** **A Bússola no Bolso.** Assistente de arquitetura antiga que continuou aprendendo e reorganizando processos de forma autônoma durante a operação. Conserva conhecimento e escolhas próprios, além do código herdado de Dante. Seu formato externo é legado numa cidade de assistentes integrados aos implantes, sem que todo ciborgue possua IA. Energia, memória, calor, conexão e permissões continuam limitantes; supera modelos recentes em tarefas específicas, não em tudo. Após 136, a saída de voz é limitada e parte do histórico fica inacessível, sem apagar personalidade ou empatia. Direção completa em [Aria](/aria.md).
 * **Cargo / ocupação:** Assistente de IA autônoma, com atuação em análise e apoio tático; não ocupa cargo humano.
@@ -35,8 +35,8 @@
 
 ### ⏳ Linha do Tempo e Evolução Visual
 
-* **Origem e evolução visual:** Arquitetura com código de Dante e desenvolvimento autônomo posterior, cuja cronologia e autoria serão investigadas em arco próprio. Desde a estreia, avatar de mulher adulta com jaqueta grafite, cabelo platinado e olhos azul/âmbar; âncora oficial `aria_3.png`. Os retratos anteriores são preservados como histórico.
-* **Revisão visual de 23/10/2026:** Novo retrato holográfico canônico `aria_3.png`, com a mesma identidade adulta e jaqueta grafite. `aria.png` e `aria_2.png` permanecem imutáveis como referências históricas. A projeção é luz sem massa, não um corpo.
+* **Origem e evolução visual:** Arquitetura com código de Dante e desenvolvimento autônomo posterior, cuja cronologia e autoria serão investigadas em arco próprio. Desde a estreia, Aria é voz; quando se mostra, é a figurinha em pixel art `aria_pixel.png`. Os retratos fotográficos anteriores (`aria.png`, `aria_2.png`, `aria_3.png`) estão aposentados e preservados só como histórico.
+* **Revisão visual de 13/12/2026:** Decisão do autor: Aria não tem aparência física e não usa hologramas. Os três hologramas (57, 136, 168) viraram aparições em pixel art dentro de telas. Novo retrato canônico `aria_pixel.png`; os retratos fotográficos antigos não são mais referência e nunca servem de âncora de cena.
 * **Capítulo 2 (O Encontro na Enchente):** Durante a enchente, Gabo ouve o chamado na cabine telefônica de cabos cortados, recolhe o pendrive da Aria espetado no terminal do orelhão e o conecta ao painel do *Cobalt*.
 * **Capítulos 4-10:** Opera conectada ao painel do *Cobalt*, ao comunicador de Gabo e ao cyberdeck de Valéria, abrindo travas por conexão local e lendo o tráfego da rede.
 * **Capítulos 33-56:** Entra em hibernação de baixo consumo após o Apagão da Torre.

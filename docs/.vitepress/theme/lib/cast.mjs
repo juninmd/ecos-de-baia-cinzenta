@@ -6,7 +6,7 @@ import { CAST, stateAt } from '../terminal-lore.mjs'
 export const PORTRAITS = {
   'MORETTI, GABRIEL': { nome: 'Gabriel "Gabo" Moretti', anchor: 'gabriel-gabo-moretti', alias: ['Gabo'], fases: [[1, '/personagens/gabo.jpg']] },
   'CRUZ, VALÉRIA': { nome: 'Valéria "Val" Cruz', anchor: 'valeria-val-cruz', alias: ['Valéria'], fases: [[1, '/personagens/val.png']] },
-  ARIA: { nome: 'Aria', anchor: 'aria', alias: ['Aria'], fases: [[1, '/personagens/aria_3.png']] },
+  ARIA: { nome: 'Aria', anchor: 'aria', alias: ['Aria'], fases: [[1, '/personagens/aria_pixel.png']] },
   'VILAR, CAPITÃO': { nome: 'Capitão Jonas Vilar', anchor: 'capitao-jonas-vilar', alias: ['Vilar'], fases: [[1, '/personagens/jonas.jpg']] },
   'RANGEL, INSPETOR': { nome: 'Inspetor Rangel', anchor: 'inspetor-rangel', alias: ['Rangel'], fases: [[1, '/personagens/rangel.png']] },
   'MORETTI, MARCO': { nome: 'Marco Moretti', anchor: 'marco-moretti', alias: ['Marco'], fases: [[1, '/personagens/marco.png']] },

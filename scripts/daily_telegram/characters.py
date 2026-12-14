@@ -2,6 +2,7 @@ import re
 from pathlib import Path
 from typing import Dict, List, Optional
 
+from scripts.art_gen import aria_visual
 from scripts.art_gen.character_db import CharacterDatabase
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -94,8 +95,8 @@ def detect(texto: str, limit: int = 3) -> List[Dict]:
 
 
 def pick_anchor(chars: List[Dict]) -> Optional[Dict]:
-    """First character with a usable reference portrait."""
+    """First character with a usable reference portrait (Aria has no face to anchor)."""
     for char in chars:
-        if reference_image(char):
+        if not aria_visual.sem_ancora(char) and reference_image(char):
             return char
     return None

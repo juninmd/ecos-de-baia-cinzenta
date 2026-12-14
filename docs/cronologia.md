@@ -58,7 +58,7 @@ O presente dos 256 capítulos é **2056**. O intervalo entre 7 e 8 é de três s
 - Gabo nunca fuma. Alucinação de tabaco é sofrimento, não acesso ao pai real. Autolesão cobra função e não constitui tratamento; a visão cessa 227 sem apagar a infância abusiva.
 - Colar de Sol dado por Helena antes 1; o pingente de Elena é outro objeto, recebido 239 e usado 240.
 - Leviatã, o lançador, fica para trás 25. As máquinas anfíbias homônimas de 47 são outra coisa. Caronte tem dois canos e exige recarga.
-- Aria: avatar de mulher adulta, cabelo platinado, olhos azul/âmbar e jaqueta grafite de gola alta. Projeção sem massa, dependente de emissor e energia; voz própria. Bia é fonte explorada, não identidade de Aria.
+- Aria: sem aparência física e sem holograma. Voz própria de mulher adulta; nas telas, só uma figura em pixel art (cabelo platinado, olhos azul/âmbar, jaqueta grafite de gola alta), vista em 57, 136 e 168. Bia é fonte explorada, não identidade de Aria.
 - Aria: saída danificada 98, texto 99, dock 111, curto 120, reparo 127, reinício 136, morte 169. Gravações posteriores não são instância ativa.
 - Val: olhos azul-gelo na fase inicial, prateados depois da Convergência; LEDs azuis. Mão esquerda lesionada 97-99, sem regeneração. Contenção afetiva oscila após 177, estabiliza 223; restauração depende dela.
 - Elara: detida 40, transferência e refúgio posteriores, meses no berço; não passou 61 anos consciente ali. Cadeira de rodas após 225.

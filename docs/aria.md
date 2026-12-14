@@ -3,13 +3,13 @@
 Direção de personagem e aparência adotada em 21/10/2026, a partir da decisão do
 autor. Complementa o [dossiê](personagens.md); o arco da origem ainda será escrito.
 
-![Aria, interface de mulher adulta](/personagens/aria_3.png)
+![Aria, figura em pixel art numa tela](/personagens/aria_pixel.png)
 
 ## Identidade e relação com Gabo
 
-Aria é uma assistente virtual autônoma com voz, apresentação e postura de mulher
-adulta. A interface aparenta cerca de 35–40 anos; isso não define idade biológica
-nem data de criação. É serena, observadora, econômica nas palavras e capaz de
+Aria é uma assistente virtual autônoma com voz e postura de mulher adulta, sem
+corpo e sem rosto humano. A voz soa como a de alguém de 35–40 anos; isso não
+define idade biológica nem data de criação. É serena, observadora, econômica nas palavras e capaz de
 humor seco. Pode discordar de Gabo e recusar uma ordem; acompanhá-lo não significa
 aprovar suas decisões. A companhia nasce da convivência, além da utilidade tática.
 
@@ -39,26 +39,25 @@ a uma câmera desligada ou a um servidor sem conexão.
 
 ## Aparência estável
 
-- **Âncora oficial:** `docs/public/personagens/aria_3.png`.
-- **Rosto:** traços reconhecíveis do retrato anterior, com maturidade adulta.
-- **Cabelo:** longo, liso, branco-platinado.
-- **Olhos da interface:** um azul e um âmbar, com oscilação de luz sob sobrecarga.
-- **Vestuário:** jaqueta de malha de dados geométrica, grafite, gola alta fechada,
-  mangas longas e linhas azuis discretas.
-- **Manifestação:** no livro inteiro, Aria é voz e drive físico. O holograma
-  volumétrico de mulher adulta aparece **só três vezes**: no 57 (primeira vez,
-  assusta Gabo dentro do *Cobalt*), no 136 (mostra o próprio rosto diante da réplica
-  de Bia) e no 168 (despedida, do tamanho de uma mão, antes do terminal). Nenhuma
-  outra cena, ilustração ou capa deve mostrar o avatar; o pipeline de arte aplica
-  essa regra em `scripts/art_gen/aria_visual.py`.
+- **Sem aparência física.** Aria não tem corpo, avatar humano nem holograma.
+  Decisão do autor de 13/12/2026, que substitui a regra dos hologramas.
+- **Na tela:** quando se mostra, é uma figurinha em **pixel art**, de baixa
+  resolução, dentro de uma tela que já está na cena: cabelo branco-platinado em
+  degraus, jaqueta grafite de gola alta com linhas azuis, um pixel azul e outro
+  âmbar no lugar dos olhos. Retrato canônico: `docs/public/personagens/aria_pixel.png`.
+- **Aparições:** só três, sempre em tela: no 57 (o painel do *Cobalt* troca o
+  verde por cor e assusta Gabo), no 136 (os monitores do Ateliê, diante da réplica
+  de Bia) e no 168 (o visor do deck de Valéria, antes do terminal). Nenhuma outra
+  cena, ilustração ou capa deve mostrar a figura; fora das telas, nada dela sai.
+  O pipeline de arte aplica essa regra em `scripts/art_gen/aria_visual.py`.
 - **Suporte:** módulo computacional blindado de 7 cm, titânio fosco e polímero
   negro, dissipadores e LED azul; conecta-se ao equipamento que usa.
 
-A revisão visual vale desde a primeira aparição. Não representa envelhecimento
-físico entre capítulos. Os arquivos anteriores são preservados para histórico.
-O timbre canônico permanece; maturidade aparece na interpretação e na escrita.
-A projeção não tem massa nem toca objetos; depende de energia e do emissor.
-Não substituir sua presença por televisores ou computadores gigantes nas cenas.
+Os retratos fotográficos antigos (`aria.png`, `aria_2.png`, `aria_3.png`) ficam
+preservados só como histórico e nunca servem de âncora. O timbre canônico
+permanece; maturidade aparece na interpretação e na escrita. Aria não aparece
+como corpo, projeção ou mulher em cena: o que se vê dela é o drive, o LED e, nas
+três vezes, um desenho de pixels numa tela.
 
 ## Arco proposto: quem fez as versões que ninguém publicou?
 
