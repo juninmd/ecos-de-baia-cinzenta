@@ -129,17 +129,17 @@ No console central, o pendrive de titânio da Aria continuava encaixado na porta
 
 A tela monocromática do painel mostrou o número do protocolo municipal capturado pela câmera conectada ao módulo: `2056/61 — PROTOCOLO CAPTURADO; ORIGINAIS A CONFERIR`.
 
-A luz subiu do painel sem aviso.
+A tela piscou sem aviso e trocou o verde monocromático por cor.
 
-Gabo recuou contra a porta antes de entender o que via. O cotovelo bateu no vidro; a mão foi ao coldre e as órteses rangeram presas aos apoios. Havia uma mulher saindo do console como de água parada, a cintura afundada no plástico, a meio palmo do rosto dele: cabelo branco-platinado, jaqueta grafite de gola alta, um olho azul e outro âmbar fixos nele. As bordas falhavam. Por um segundo o rosto ficou sem boca, só malha de dados, e o coração de Gabo bateu na garganta.
+Gabo recuou contra a porta antes de entender o que via. O cotovelo bateu no vidro; a mão foi ao coldre e as órteses rangeram presas aos apoios. No retângulo rachado do painel, onde até então só passavam números, havia uma figura. Pequena, feita de quadrados de luz do tamanho de uma unha: cabelo branco-platinado em degraus de pixel, jaqueta grafite de gola alta, um ponto azul e outro âmbar no lugar dos olhos, fixos nele. A imagem travou no meio de um quadro, perdeu a boca, voltou. O coração de Gabo bateu na garganta, e ele se sentiu ridículo por ter levado a mão à arma por causa de uma tela.
 
 Em todas aquelas semanas, a voz nunca tivera rosto.
 
 — Desliga isso. — Saiu mais alto do que ele queria. — Desliga essa merda, Aria.
 
-— *Desculpe. O mecânico religou o projetor do console junto com os controles.* — A figura baixou os olhos para o painel, com um cuidado que piorava tudo. — *Isso liga o anúncio a um protocolo. Precisamos dos originais para dizer o que foi aprovado.*
+— *Desculpe. O mecânico religou o modo gráfico do console junto com os controles.* — A figurinha baixou os olhos para a borda da tela, dois pixels que desceram juntos, com um cuidado que piorava tudo. — *Isso liga o anúncio a um protocolo. Precisamos dos originais para dizer o que foi aprovado.*
 
-A mulher de luz sumiu de uma vez. Aria conservou a captura local; a inteligência continuava na peça de titânio. Gabo ficou olhando o espaço vazio acima do painel, a mão ainda no coldre, até a respiração voltar ao ritmo.
+A tela voltou ao verde de uma vez. Aria conservou a captura local; a inteligência continuava na peça de titânio, e o desenho era só a cara que ela escolhera mostrar. Gabo ficou olhando o painel, a mão ainda no coldre, até a respiração voltar ao ritmo.
 
 — Eu sei, Aria — ele disse para o painel, quando conseguiu. — Eu vou ler o rodapé, tá? E não faz mais isso sem avisar.
 
