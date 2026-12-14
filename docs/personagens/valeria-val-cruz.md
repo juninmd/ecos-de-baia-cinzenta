@@ -1,6 +1,10 @@
 <!-- markdownlint-disable MD041 -->
 
+<CharacterPortraits name="Valéria &quot;Val&quot; Cruz" portrait="/personagens/val.png">
+
 ![Valéria "Val" Cruz](/personagens/val.png)
+
+</CharacterPortraits>
 
 * **Idade:** 28 anos
 * **Altura:** 1,60 m
