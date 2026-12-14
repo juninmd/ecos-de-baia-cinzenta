@@ -3,7 +3,7 @@ layout: doc
 title: "Capítulo 39: A Ressaca"
 description: "A cidade sobreviveu à noite e começa a morrer de abstinência. No arquivo morto do porão, Gabo descobre a única rede que a Aeterna nunca conseguiu desligar."
 image: /capitulo_39.jpg
-Personagens Presentes: Gabriel "Gabo" Moretti, Elena Moretti, Valéria "Val" Cruz, Capitão Jonas Vilar
+Personagens Presentes: Gabriel "Gabo" Moretti, Lívia Moretti, Valéria "Val" Cruz, Capitão Jonas Vilar
 Localização: "Delegacia Central (saguão e arquivo morto do porão)"
 ---
 
@@ -17,7 +17,7 @@ Gabo estava sentado nos degraus da entrada limpando a fuligem do cano da escopet
 
 Cheirava a cordite, borracha queimada e, por baixo, o começo do outro cheiro — o que os corpos da avenida iam ter em mais umas seis horas de calor.
 
-Elena empurrou sua cadeira de volta para dentro.
+Lívia empurrou sua cadeira de volta para dentro.
 
 ---
 
@@ -31,7 +31,7 @@ Não gritando: falando, no tom educado de quem reclama com um atendente. *Atuali
 
 Um terceiro, o mais novo, estava deitado de lado embaixo da bancada da recepção, em posição fetal, com as mãos entre os joelhos, tremendo de um jeito ritmado e contínuo.
 
-— O que houve com eles? — perguntou Elena, que distribuía água engarrafada e tinha parado no meio do corredor com a caixa nos braços.
+— O que houve com eles? — perguntou Lívia, que distribuía água engarrafada e tinha parado no meio do corredor com a caixa nos braços.
 
 — Abstinência — disse Val, saindo da sombra da escada.
 
@@ -85,7 +85,7 @@ O velho encaixou o queixo.
 
 — Eu achei que podia negociar uma saída.
 
-— Você pediu lugar para a família. Está gravado — disse Elena.
+— Você pediu lugar para a família. Está gravado — disse Lívia.
 
 — Eu sei. E eu não entreguei e morreram dois. — Gabo reajustou a perna sobre o apoio da cadeira. — Guarda essa conta, Capitão, porque um dia ela inverte, e no dia em que inverter eu vou querer você por perto para me dizer isso na cara.
 
@@ -99,11 +99,11 @@ Foi o momento exato em que os dois começaram a se respeitar, e nenhum dos dois 
 
 — Disseram que destruíram os originais depois da digitalização, em quarenta e sete — disse Vilar. — Era parte do contrato de TI.
 
-— Nem todos — disse Elena. — Um funcionário me deixou fotografar o volume de Dante no arquivo morto. Os originais ficaram lá. Não vi os outros armários.
+— Nem todos — disse Lívia. — Um funcionário me deixou fotografar o volume de Dante no arquivo morto. Os originais ficaram lá. Não vi os outros armários.
 
 — Então ainda há uma coleção a conferir — disse Val. — O que sobreviveu pode estar incompleto, ou ter sido alterado depois.
 
-Gabo pediu que verificassem a rampa de carga do arquivo antes de descer a cadeira. Não era uma rede secreta descoberta naquele dia. Era o mesmo depósito de onde Elena trouxera as cópias, e agora precisavam saber o que mais tinha resistido.
+Gabo pediu que verificassem a rampa de carga do arquivo antes de descer a cadeira. Não era uma rede secreta descoberta naquele dia. Era o mesmo depósito de onde Lívia trouxera as cópias, e agora precisavam saber o que mais tinha resistido.
 
 ---
 
@@ -125,7 +125,7 @@ Ele riu sozinho no escuro, e foi a primeira vez em oito dias.
 
 — Então eles apagaram tudo que estava ligado. — Ele puxou a primeira gaveta até o batente. — E algumas destas gavetas ficaram fora desse alcance. Isso não prova que ninguém tenha entrado aqui nem que o arquivo esteja inteiro.
 
-Elena parou na porta do porão com a lanterna na mão.
+Lívia parou na porta do porão com a lanterna na mão.
 
 — Quanto tempo leva para achar alguma coisa aí no meio?
 
@@ -133,6 +133,6 @@ Elena parou na porta do porão com a lanterna na mão.
 
 — A gente não tem semanas.
 
-— A gente não tem mais nada, Elena. — Ele virou a primeira folha. — Só isso.
+— A gente não tem mais nada, Lívia. — Ele virou a primeira folha. — Só isso.
 
 Lá em cima, gente sem luz procurava água, remédio e pessoas desaparecidas. No porão, três pessoas começaram a conferir uma gaveta de cada vez.

@@ -1,6 +1,6 @@
 ---
 Título: Direito de Resposta
-Data In-Game: Décimo segundo dia após o enterro de Elena, dezembro de 2056
+Data In-Game: Décimo segundo dia após o enterro de Lívia, dezembro de 2056
 Localização: Cine Arcádia, Setor 4, Velha Baía
 Personagens Presentes: Gabo, Valéria, Elias, Dra. Elara Vance, Ísis Nogueira, Nina Duarte, Tê Prado, Clara Moretti, Marco Moretti, Capitão Jonas Vilar, Viktor Krell, Saulo Brito
 ---

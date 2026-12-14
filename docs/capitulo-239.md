@@ -2,7 +2,7 @@
 Título: O Lado B
 Data In-Game: Sétima madrugada na Velha Baía
 Localização: Subestação Orla Norte em Chamas, Velha Baía
-Personagens Presentes: Gabo, Valéria, Elias, Elena
+Personagens Presentes: Gabo, Valéria, Elias, Lívia
 ---
 
 # Capítulo 239: O Lado B
@@ -21,7 +21,7 @@ A ala de potência tinha desabado. A sala de transmissão ainda estava de pé, s
 
 Os drones sentinelas jaziam espalhados pelo cascalho como besouros pisoteados. Nenhum deles operava. A perda do alimentador derrubara os sentinelas ligados àquela subestação. Não sabíamos quantos outros continuavam operando além da orla.
 
-Elena havia cumprido o que prometeu: ela mantivera a transmissão tempo bastante para alguém repeti-la.
+Lívia havia cumprido o que prometeu: ela mantivera a transmissão tempo bastante para alguém repeti-la.
 
 — Para o carro, Elias — ordenei, batendo com a mão esquerda na chapa da porta.
 
@@ -39,7 +39,7 @@ Entrei na sala de comando.
 
 A fumaça preta acumulava-se no teto, mas a chuva fria que descia pelo rombo da laje atravessava a fumaça sem torná-la respirável. Valéria me passou o equipamento de resgate do jipe antes de entrarmos. No centro do recinto, o console de baquelite verde continuava brilhando com relés incandescentes, sustentando o sinal que subia para a torre como um coração artificial teimoso.
 
-Apoiada na base do transmissor, sentada sobre o piso de borracha alagado, estava Elena.
+Apoiada na base do transmissor, sentada sobre o piso de borracha alagado, estava Lívia.
 
 A *Caronte* repousava ao lado de sua coxa, com a culatra aberta e dois cartuchos deflagrados fumegando no cascalho — a mesma arma que ela havia empunhado na Torre e que eu carregava desde o Dilúvio. A jaqueta verde-oliva estava empapada de um vermelho escuro e pesado que escorria até o chão, colorindo a poça de água salobra em que ela descansava as pernas esticadas.
 
@@ -51,11 +51,11 @@ Caí de joelhos ao lado dela.
 
 O impacto do cascalho estourou a dor no meu menisco remendado, mas eu não senti nada além do frio repentino que tomou minha nuca.
 
-— Elena.
+— Lívia.
 
 Estendi a mão esquerda e toquei a lateral do pescoço dela, logo abaixo da linha da mandíbula suja de carvão. A pele ainda guardava o calor da sala em chamas, mas não havia pulso. Apenas o silêncio liso e absoluto de quem cruzou a linha sem retorno.
 
-Valéria ajoelhou-se do outro lado. Os dedos da mão direita de Val tocaram a carótida de Elena por alguns segundos antes de conferir o monitor portátil de resgate.
+Valéria ajoelhou-se do outro lado. Os dedos da mão direita de Val tocaram a carótida de Lívia por alguns segundos antes de conferir o monitor portátil de resgate.
 
 — Sem sinais de circulação detectáveis nesta avaliação. Hora em que a encontramos: quatro e vinte e sete — declarou Valéria. Houve uma pausa incomum na modulação de sua voz sintética. Ela interrompeu a frase para respirar e olhou para mim antes de continuar. — Os ferimentos balísticos e a perda de sangue são compatíveis com choque hipovolêmico; não posso determinar a causa clínica sem exame. O transmissor ainda opera, mas está falhando. Vamos tirar os dois daqui.
 
@@ -63,11 +63,11 @@ Atrás de nós, Elias tirou o boné de estivador da cabeça e deu dois passos pa
 
 Fiquei olhando para o rosto dela.
 
-Elena parecia mais jovem assim, sem a tensão que repuxava os cantos de sua boca toda vez que ela olhava para as minhas cicatrizes ou conferia o nível de água nos porões. Não havia horror na expressão dela. Havia apenas uma determinação teimosa, petrificada no formato de seus lábios entreabertos.
+Lívia parecia mais jovem assim, sem a tensão que repuxava os cantos de sua boca toda vez que ela olhava para as minhas cicatrizes ou conferia o nível de água nos porões. Não havia horror na expressão dela. Havia apenas uma determinação teimosa, petrificada no formato de seus lábios entreabertos.
 
 Eu não sabia tudo o que acontecera ali dentro. Ela tinha chegado ao transmissor e a voz da doutora ainda saía dos rádios. O resto estava espalhado pela sala, entre os cartuchos e os estilhaços.
 
-Valéria voltou com Elias e uma lona de resgate. Ele recolheu a Caronte; Val conferiu a coronha antes de levá-la ao jipe. Prendemos Elena na lona e a levamos para fora, devagar, afastando-nos da parede ameaçada. Eu quis carregar mais peso do que podia; Elias segurou a outra ponta quando meu joelho cedeu. Só no jipe, com a porta fechada contra a chuva, puxei o gravador de microcassete de seus dedos.
+Valéria voltou com Elias e uma lona de resgate. Ele recolheu a Caronte; Val conferiu a coronha antes de levá-la ao jipe. Prendemos Lívia na lona e a levamos para fora, devagar, afastando-nos da parede ameaçada. Eu quis carregar mais peso do que podia; Elias segurou a outra ponta quando meu joelho cedeu. Só no jipe, com a porta fechada contra a chuva, puxei o gravador de microcassete de seus dedos.
 
 A carcaça plástica estava quente ao toque, marcada com a impressão digital de sangue que ela havia deixado ao pressionar o botão de parada. O contador marcava poucos minutos de gravação. O transporte tinha parado.
 
@@ -79,7 +79,7 @@ Parei. Apertei o *PLAY*.
 
 O estalo característico do cabeçote magnético soou no meu tímpano, seguido por um ruído de fundo ensurdecedor — o rugido dos maçaricos corporativos cortando a porta, o alarme de emergência da subestação uivando em dois tons e o chiar contínuo da alta tensão da antena.
 
-Depois, a respiração de Elena.
+Depois, a respiração de Lívia.
 
 Curta. Quebrada por uma tosse molhada.
 
@@ -91,7 +91,7 @@ Ela tossiu, um som úmido e áspero que fez meu estômago revirar.
 
 O disco na coronha. Eu tinha visto aquilo entrar na arma, no galpão, e não tinha perguntado.
 
-O som de metal sendo rasgado ecoou na fita. Uma nova rajada atingiu o painel perto do microfone. Elena gemeu; ela começara a gravar já ferida.
+O som de metal sendo rasgado ecoou na fita. Uma nova rajada atingiu o painel perto do microfone. Lívia gemeu; ela começara a gravar já ferida.
 
 Silêncio por cinco segundos intermináveis. Eu prendi a respiração, temendo que a gravação tivesse acabado ali.
 

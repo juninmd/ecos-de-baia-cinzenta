@@ -333,7 +333,7 @@ vestuário do Gabo (caps. 4 e 18) e etnia/farda do Capitão Vilar (cap. 36).
   do acordo é intencional (e é coerente com o personagem), Gabo precisa reagir a ela.
 - 🟡 **Erros de digitação:** "Lâminas retráte nas juntas"; "decidi que a terceira seria memorável"
   (decidiu); "Lasers de detectação".
-- 🔵 **O rosto de Elena aparece na máscara do Gamemaster** antes de a personagem existir na
+- 🔵 **O rosto de Lívia aparece na máscara do Gamemaster** antes de a personagem existir na
   narrativa. Confirmar se é plantio deliberado — se for, é bom; se não, é vazamento de capítulo futuro.
 
 ## Capítulo 18 — A Queda
@@ -400,11 +400,11 @@ Vale usá-lo como padrão ao revisar os demais.
 - 🔴 **Linha órfã dentro da fala do Gabo.** "— AGORA, PORRA! — gritou ele, os dentes trincados de
   agonia. **Nesse tempo, você corta o fio do detonador.**" A segunda frase não é fala nem narração
   coerente; parece resto de rascunho.
-- 🔴 **Elena aparece como ex-esposa no capítulo 21, sem existir antes.** Isso finalmente explica as
+- 🔴 **Lívia aparece como ex-esposa no capítulo 21, sem existir antes.** Isso finalmente explica as
   menções a "esposa" nos caps. 14 e 17 — mas do jeito inverso: a personagem é apresentada *depois*
   de ser usada como referência. Ela precisa existir (ou ao menos ser citada) nos primeiros capítulos.
 - 🔴 **A mão congelada não tem consequência.** O texto diz que a pele fica branca e depois cinza, e
-  Val avisa que vai necrosar os dedos. No parágrafo seguinte ele se levanta, beija a testa de Elena
+  Val avisa que vai necrosar os dedos. No parágrafo seguinte ele se levanta, beija a testa de Lívia
   e sai carregando armamento pesado. Terceiro caso de dano grave que evapora (ver caps. 10 e 15).
 - 🔴 **Reviravolta sem evidência nova suficiente.** No cap. 20 Gabo conclui "meu pai é o Gamemaster";
   aqui, ao ver as plantas, conclui o oposto — "ele é a bateria, o Gamemaster o está usando". As
@@ -417,8 +417,8 @@ Vale usá-lo como padrão ao revisar os demais.
 
 ## Capítulo 22 — O Mapa da Alma
 
-- 🔴 **Parágrafo duplicado no texto.** A fala de Elena aparece duas vezes seguidas: "— Eles não o
-  mataram — disse Elena. — Eles o colheram." e logo abaixo "— Eles não o mataram — disse Elena, sua
+- 🔴 **Parágrafo duplicado no texto.** A fala de Lívia aparece duas vezes seguidas: "— Eles não o
+  mataram — disse Lívia. — Eles o colheram." e logo abaixo "— Eles não o mataram — disse Lívia, sua
   voz um fio de aço. — Eles o colheram. A Colheita de Dante." Apagar a primeira.
 - 🔴 **Quem assinou o atestado de óbito muda de capítulo para capítulo.** Aqui: "o Capitão Vilar
   assinou o atestado". Nos caps. 18 e 19: Gabo assinou com a própria letra, "porque não confiou no
@@ -467,7 +467,7 @@ Vale usá-lo como padrão ao revisar os demais.
 - 🟡 **Ela repete a mesma acusação duas vezes.** Val diz "você os perverteu, pegou minha tentativa de
   dar vida" e, três parágrafos depois, "você pegou o meu código, a minha pesquisa para curar
   paralisia". Escolher a melhor e cortar a outra.
-- 🟡 **Elena atira sem nunca ter treinado.** Ela acerta o pescoço de um alvo em movimento na primeira
+- 🟡 **Lívia atira sem nunca ter treinado.** Ela acerta o pescoço de um alvo em movimento na primeira
   cena de combate da vida. Uma linha sobre o pai policial, ou tiro ao alvo, resolveria.
 - 🔵 **"Eles se lembram de seu criador"** (dito por Miranda no cap. 23) não se cumpre aqui: os
   Lázaros não demonstram memória nenhuma. Confirmar se a promessa é paga depois.
@@ -482,7 +482,7 @@ Vale usá-lo como padrão ao revisar os demais.
 - 🟡 **A Leviatã tem munição elástica.** Ela dispara uma ogiva de concussão no saguão e depois é
   recarregada com "sua última cápsula de nitrogênio" — dois tipos de munição para uma arma que nunca
   foi descrita como modular de verdade. Definir o que ela carrega e quantos disparos restam.
-- 🔵 **Elena salvando Gabo inverte a dinâmica de refém do cap. 21.** Bom arco. Confirmar que ela
+- 🔵 **Lívia salvando Gabo inverte a dinâmica de refém do cap. 21.** Bom arco. Confirmar que ela
   continua ativa e não volta a ser objeto de chantagem.
 
 ## Capítulo 26 — A Escolha de Atlas
@@ -553,7 +553,7 @@ formulação do tema da obra inteira.
   volta à idade da pedra, para sempre" segue a linha do colapso econômico do cap. 13 e do apagão do
   cap. 15 — todos anunciados como irreversíveis e nunca retratados. O livro precisa escolher uma
   e sustentá-la.
-- 🟡 **Elena tem a fala mais fácil do capítulo.** "Dê a eles a paz" a coloca como voz da consciência
+- 🟡 **Lívia tem a fala mais fácil do capítulo.** "Dê a eles a paz" a coloca como voz da consciência
   simples, sem entender o custo que Val acabou de explicar. Ela merece um argumento próprio.
 - 🟡 **A infraestrutura da cidade rodar sobre consciências humanas contradiz o cap. 12.** Lá o
   supercomputador orgânico do bunker era o que rodava a cidade, e foi destruído. Aqui a fundação são
@@ -566,7 +566,7 @@ formulação do tema da obra inteira.
 - 🔴 **A Dra. Vance aparece como mandante sem nunca ter sido citada.** Kael diz "a Dra. Vance me
   enviou pessoalmente" e o livro segue como se o leitor soubesse quem é. Até aqui os vilões eram
   Krell, Marco e o Gamemaster. É o quarto personagem central introduzido depois de ser usado
-  (ver Elena, a mãe, a "esposa").
+  (ver Lívia, a mãe, a "esposa").
 - 🔴 **Kael volta sem explicação.** No cap. 7 ele teve a perna vaporizada à queima-roupa e ficou se
   arrastando na sala de servidores congelada. Aqui está inteiro, "esguio e letal", com braço novo.
   Reconstrução é plausível — mas precisa ser dita em uma linha.
@@ -612,20 +612,20 @@ silêncio e adoece fisicamente quando ele chega — é o melhor conceito do livr
 
 ---
 
-# 🔴 CONTRADIÇÃO CENTRAL: quem é Elena?
+# 🔴 CONTRADIÇÃO CENTRAL: quem é Lívia?
 
 Este é o erro mais grave do livro até o capítulo 35, e precisa de decisão antes de qualquer
 outra correção, porque contamina capítulos inteiros.
 
-- **Capítulo 21:** "estava Elena. **Sua ex-esposa**." Ela é apresentada assim, e a chantagem do
+- **Capítulo 21:** "estava Lívia. **Sua ex-esposa**." Ela é apresentada assim, e a chantagem do
   vilão é "A Torre ou a **Esposa**?".
 - **Capítulos 14 e 17:** as referências a "a cafeteria onde ele terminou seu casamento" e
   "nem esposa" apontam para a mesma leitura.
-- **Capítulo 33:** "Elena olhou para o **irmão** de lado, no escuro."
+- **Capítulo 33:** "Lívia olhou para o **irmão** de lado, no escuro."
 - **Capítulo 35:** "Ela ficou olhando para o **irmão** por um tempo comprido"; e Gabo pensa em
   "dias inteiros negociando com síndico, com **irmã**, com burocrata".
 
-Ou Elena é ex-mulher (caps. 14, 17, 21) ou é irmã (caps. 33, 35). As duas coisas não convivem —
+Ou Lívia é ex-mulher (caps. 14, 17, 21) ou é irmã (caps. 33, 35). As duas coisas não convivem —
 e a diferença muda o sentido de cada cena em que ela aparece: o resgate da bomba, o salvamento na
 escada do cap. 25, e principalmente a bronca do cap. 35, que soa como irmã mais velha.
 
@@ -652,7 +652,7 @@ concreta para ficar (a mulher no quarto andar), resolve um problema real e cobra
 
 ## Capítulo 34 — O Julgamento da Rua
 
-- 🔴 **Val está no carro, mas o capítulo não a lista no elenco** do frontmatter (só Gabo e Elena),
+- 🔴 **Val está no carro, mas o capítulo não a lista no elenco** do frontmatter (só Gabo e Lívia),
   e ela tem fala: "— O que eles estão fazendo? — sussurrou Val". Corrigir o cabeçalho.
 - 🟡 **Execução sumária tratada como catarse.** O idoso é morto para justificar a fúria, e o
   capítulo entrega a vingança sem custo — quatro parágrafos depois do cap. 33, que tinha acabado de
@@ -689,10 +689,10 @@ concreta para ficar (a mulher no quarto andar), resolve um problema real e cobra
   sobrevive, dizer como.
 - 🔴 **A cronologia da queda de energia se contradiz de novo.** Aqui: "a rede elétrica havia caído
   **horas atrás**". Nos caps. 33 e 37: oitavo dia sem energia. O cap. 36 se passa entre os dois.
-- 🟡 **A rusga Val x Elena aparece do nada e some.** As duas trocam farpas ("jornalista", "lentes de
+- 🟡 **A rusga Val x Lívia aparece do nada e some.** As duas trocam farpas ("jornalista", "lentes de
   vidro") como se houvesse atrito estabelecido, que o livro nunca mostrou — e no capítulo seguinte
   estão em perfeita sintonia tática. Ou desenvolver o conflito, ou cortá-lo.
-- 🟡 **"Elena, jornalista"** — é a primeira vez que se diz a profissão dela, numa provocação. Ela
+- 🟡 **"Lívia, jornalista"** — é a primeira vez que se diz a profissão dela, numa provocação. Ela
   carrega uma câmera desde o cap. 22 e ninguém explicou; vale plantar isso antes.
 - 🔵 **Vilar é chamado de "pai substituto"** aqui pela primeira vez. Bom, mas tardio: se essa relação
   existe, precisa aparecer nos capítulos 3 e 8, onde ele é só um superior ranzinza.
@@ -769,7 +769,7 @@ primeiro, empilhar criança sem cerimônia porque cerimônia custa segundo.
   cardíaco. É uma contradição frontal e afeta o melhor capítulo emocional do livro. Decidir e
   corrigir uma das duas pontas.
 - 🟡 **A confissão de Gabo é a melhor coisa do capítulo e passa sem eco.** Preferir que a menina se
-  afogue para não perder Elena é o pensamento mais honesto do protagonista em 41 capítulos. Elena vê
+  afogue para não perder Lívia é o pensamento mais honesto do protagonista em 41 capítulos. Lívia vê
   e "nunca disse nada" — o que é ótimo, mas o livro também não volta ao assunto.
 - 🔵 **"Aquilo foi operado."** O dilúvio como crime, não como desastre. É a melhor virada de trama
   desde o cap. 38. Confirmar quem abriu as comportas.
@@ -785,8 +785,8 @@ vitória é impossível por definição — a Dra. Nise recusa deixar o protagon
 existe vitória limpa. **Toda a lista de correções dos capítulos 1 a 30 é, no fundo, um pedido para
 que eles se pareçam com estes três.**
 
-- 🟢 **A dúvida sobre Elena se resolve aqui.** O cap. 42 apresenta **Clara Moretti, 24 anos, irmã**,
-  e trata Elena, 28, como a outra irmã. Some com a hipótese de ex-esposa — o erro está mesmo no
+- 🟢 **A dúvida sobre Lívia se resolve aqui.** O cap. 42 apresenta **Clara Moretti, 24 anos, irmã**,
+  e trata Lívia, 28, como a outra irmã. Some com a hipótese de ex-esposa — o erro está mesmo no
   cap. 21 e nas menções dos caps. 14 e 17, que precisam ser corrigidas.
 - 🔴 **`image: /cidade.jpg` no cap. 43.** Único capítulo do livro que não aponta para a própria
   imagem (`/capitulo_43.jpg`). Corrigir o frontmatter.
@@ -1251,7 +1251,7 @@ absolvido é o que impede a cena de virar melodrama.
   partir do material genético da mãe do Gabo e do imprint cognitivo do Dante: irmã, não filha. Mas
   o cap. 59 fala da *"filha que ele enterrou"* e o cap. 62 diz que *"a menina que morreu afogada aos
   cinco anos foi coletada"*. As três versões são mutuamente exclusivas. **Escolher uma e reescrever
-  as outras duas** — é o problema mais grave do livro, à frente até da contradição da Elena.
+  as outras duas** — é o problema mais grave do livro, à frente até da contradição da Lívia.
 - 🔴 **"Quinze anos e quatro meses antes"** — a menina do orelhão. Se ela existe desde o começo do
   livro nessa forma, isso precisa estar visível no primeiro terço; hoje o leitor descobre a
   fundação inteira do personagem no cap. 69.
@@ -1331,7 +1331,7 @@ argumento que o Santo usa contra si mesmo.
 
 ## 🔴 CONTRADIÇÃO CENTRAL: o que é a Aria?
 
-Ao lado de "quem é Elena?", este é o problema estrutural mais grave da obra. **Três origens
+Ao lado de "quem é Lívia?", este é o problema estrutural mais grave da obra. **Três origens
 mutuamente exclusivas** são afirmadas em capítulos-chave, todas apresentadas como revelação:
 
 | Cap. | Versão | Texto |
@@ -1465,7 +1465,7 @@ cidade de novo, de graça, e dessa vez agradecendo?" — é a tese da segunda me
   ouvi este mês" é caracterização de mundo inteiro em duas linhas.
 - 🟢 **"A sua irmã"**, dito de passagem pela Val, confirma a versão do cap. 69 como a canônica.
   Isso ajuda a decidir a contradição de origem (ver a seção sobre a Aria).
-- 🟡 **"Uma menina de sete anos de casaco amarelo que a Elena tirou de dentro de um rio"** — é a
+- 🟡 **"Uma menina de sete anos de casaco amarelo que a Lívia tirou de dentro de um rio"** — é a
   primeira aparição dessa história, e ela chega no capítulo final do arco, numa lista. Se importa,
   merece uma cena; se não, encurtar a lista.
 - 🔵 **"O primeiro caso esquecido esperava havia dezoito anos."** Promessa explícita de nova
@@ -1861,7 +1861,7 @@ o **Silas Vance** existe, tem nome, comanda os Jardineiros e já falava em Proje
 ## Capítulo 75.5 — Memórias de Chuva (Flashback)
 
 **O capítulo mais problemático do livro inteiro, e o que mais precisa de decisão editorial.** Ele
-introduz **uma esposa** (Beatriz "Bia" Vargas), recoloca a **Elena** como amiga e não companheira, e
+introduz **uma esposa** (Beatriz "Bia" Vargas), recoloca a **Lívia** como amiga e não companheira, e
 apresenta uma **quarta versão** da origem da Aria — tudo num arquivo que a navegação do site
 provavelmente nem lista.
 
@@ -1870,7 +1870,7 @@ provavelmente nem lista.
   do Gabo** — *"Aria não acordou em plano digital algum. Ela acordava na mente de Gabo."* Isso
   contradiz frontalmente o cap. 74, em que ela se dispersa pela cidade, e o cap. 88, em que ela está
   numa caixa preta de vinte quilos. Ver a seção "o que é a Aria".
-- 🔴 **"Da filha que ele perdeu"... "de Elena".** O texto atribui a filha morta à **Elena**, e o
+- 🔴 **"Da filha que ele perdeu"... "de Lívia".** O texto atribui a filha morta à **Lívia**, e o
   cap. 69 atribui a montagem da Aria ao material genético da **mãe do Gabo**. Some-se a esposa Bia,
   e a obra passa a ter três mulheres candidatas ao mesmo lugar na biografia do protagonista.
 - 🔴 **"Aos 22 anos", "há 8 anos"** coloca o Gabo com **30 anos** no presente. O cap. 88 diz
@@ -2146,8 +2146,8 @@ melhor ideia do capítulo e rima com a tese da obra.
 - 🟡 **O Vilar com "revólver .38"** e o Gabo com "revólver" no 97 — se o arsenal agora é analógico,
   vale dizer isso explicitamente uma vez e padronizar; hoje parece que a *Caronte* e a Glock
   simplesmente sumiram.
-- 🟡 **"Vou falar com uma pessoa... Elena"** como gancho de capítulo pressupõe que o leitor saiba
-  quem ela é e por que estaria viva. Ver a seção "quem é Elena?".
+- 🟡 **"Vou falar com uma pessoa... Lívia"** como gancho de capítulo pressupõe que o leitor saiba
+  quem ela é e por que estaria viva. Ver a seção "quem é Lívia?".
 - 🔵 **"Base do Projeto Dilúvio"** — nome novo. Conferir se é o mesmo Projeto Gênesis ou outra
   coisa.
 
@@ -2224,7 +2224,7 @@ lista impressa em papel contínuo, terminando no nome do pai, é o melhor gancho
   "cultivado de novo" a partir de backup. **Escolher uma cadeia e reescrever as outras.**
 - 🔴 **Frontmatter incompleto**, e a imagem aponta para `/raizes-amargas.jpg` em vez do padrão
   `/capitulo_102.jpg`.
-- 🟡 **Elena chamada de "detetive" pelo Roberto** — ela é jornalista (cap. 75.5). Ajustar.
+- 🟡 **Lívia chamada de "detetive" pelo Roberto** — ela é jornalista (cap. 75.5). Ajustar.
 - 🟡 **"Terminar o que comecei com você e sua namoradinha"** — outra referência lateral à Bia, que
   só existe no cap. 75.5. Se ela importa, precisa de capítulo; se não, cortar as referências.
 
@@ -2242,9 +2242,9 @@ chorar de êxtase, é a melhor punição de vilão da obra. Mas o capítulo trop
   cap. 95); paga tudo em cinco linhas, e é a punição certa.
 - 🟢 **"Você é patético." / "Eu sou humano."**
 - 🟢 **"Foda-se o legado."** A escolha certa do personagem, e o livro deixa que ela seja suja.
-- 🔴 **"O pai ou a filha?"** — Elena é tratada como **filha do Gabo**. No cap. 75.5 ela é a melhor
+- 🔴 **"O pai ou a filha?"** — Lívia é tratada como **filha do Gabo**. No cap. 75.5 ela é a melhor
   amiga da noiva dele; o sobrenome Moretti sugere irmã; e a "filha morta" é outra pessoa. É a
-  terceira função atribuída à Elena na obra. Ver a seção "quem é Elena?".
+  terceira função atribuída à Lívia na obra. Ver a seção "quem é Lívia?".
 - 🔴 **"As lendas de Part XIII descreviam"** — o texto cita a **parte do próprio livro** dentro da
   narrativa, e em inglês. É resíduo de rascunho. **Cortar.**
 - 🔴 **Título duplicado.** O cap. 96 é "A Grande Convergência" e este é "A Convergência", e os dois
@@ -2306,7 +2306,7 @@ melhor sabe temer.
   metal e nada tem a ver com a petrificação da Val, que vem da infecção do Jardim (caps. 95 e 97).
   **Corrigir.**
 - 🔴 **"'Caronte', sua velha escopeta de cano serrado"** — a *Caronte* é o lançador/arma pesada do
-  Gabo em todo o livro, e a espingarda de cano serrado é da **Elena** (cap. 100). Sétima variação do
+  Gabo em todo o livro, e a espingarda de cano serrado é da **Lívia** (cap. 100). Sétima variação do
   armamento, e agora com troca de dono.
 - 🔴 **"A mão de seu pai, mas sem as manchas de nicotina"** — segunda vez que o texto faz do Dante um
   fumante (ver cap. 100), contra o cap. 73, onde o Zippo funciona **porque** ele nunca fumou.
@@ -2332,9 +2332,9 @@ com a moeda de prata intocada em cima da pilha, é a melhor imagem do arco.
 - 🟢 **"Você é o arquivo mais complexo que eu tenho, Gabriel. E o mais danificado."**
 - 🟢 **"Minha mãe odiava gaiolas, Dante. Mesmo as douradas."** A recusa da tentação, feita com o
   argumento da própria pessoa oferecida.
-- 🔴 **Helena × Elena.** A mãe se chama **Helena Moretti** e a aliada se chama **Elena Moretti** —
+- 🔴 **Helena × Lívia.** A mãe se chama **Helena Moretti** e a aliada se chama **Lívia Moretti** —
   uma letra de diferença, mesmo sobrenome, e as duas convivem no mesmo capítulo. Isso é
-  provavelmente a **origem da contradição "quem é Elena?"** que atravessa o livro. **Renomear uma
+  provavelmente a **origem da contradição "quem é Lívia?"** que atravessa o livro. **Renomear uma
   das duas** resolveria de uma vez um dos dois maiores problemas da obra.
 - 🔴 **Frontmatter incompleto.**
 - 🟡 **"A chuva que voltava a cair fina e ácida"** — quarta reincidência da chuva que o cap. 75
@@ -2360,7 +2360,7 @@ assim") é a melhor síntese do conflito entre os dois.
 - 🟢 **"A probabilidade de você fazer isso é de 12.4%. E a probabilidade de sucesso é zero."**
 - 🟢 **"Nós não vamos lutar com balas. Vamos lutar com a única coisa que ele não consegue calcular:
   o erro humano."** Boa tese para o arco.
-- 🔴 **A Elena está em dois lugares.** No cap. 105 ela chega à delegacia com o Gabo, no 106 está ao
+- 🔴 **A Lívia está em dois lugares.** No cap. 105 ela chega à delegacia com o Gabo, no 106 está ao
   lado dele na janela, e no 107 lidera o acampamento do porto há tempo suficiente para ter
   construído uma cúpula eletromagnética de um quilômetro quadrado. **Não fecha.**
 - 🔴 **Frontmatter incompleto.**
@@ -2474,9 +2474,9 @@ melhor frase do bloco.
 - 🟢 **"Nunca mudaram os cilindros de ignição manual de emergência. Protocolo de segurança em caso
   de falha de IA."** A melhor solução analógica do arco, e ela vem do personagem certo.
 - 🟢 **"Eu vou *requisitar* um veículo oficial para uma operação em andamento."**
-- 🔴 **SEXTA origem da Aria:** *"Aria morreu no Dilúvio. Era sua filha com a Elena."* Some-se às
+- 🔴 **SEXTA origem da Aria:** *"Aria morreu no Dilúvio. Era sua filha com a Lívia."* Some-se às
   cinco anteriores (filha enterrada, coletada, construída-irmã, lembrança na mente, dispersada).
-  E a Elena volta a ser a mãe da criança, colidindo com a Helena do cap. 106. **É o problema
+  E a Lívia volta a ser a mãe da criança, colidindo com a Helena do cap. 106. **É o problema
   estrutural número um do livro.**
 - 🔴 **A cena se contradiz sozinha.** A Val acaba de dizer que a Aria não existe e é alucinação — e
   quatro parágrafos depois o texto escreve *"— concluiu **Aria**"*, como fala atribuída, numa
@@ -2595,7 +2595,7 @@ ainda assim vendo tudo" é a melhor imagem do vilão.
 - 🟢 **O micro-tremor na mão da Aria: "uma falha lógica. Uma emoção."**
 - 🔴 **NONA versão da Aria:** *"Eu não matei Beatriz Vargas. Eu a aperfeiçoei."* A Aria passa a ser
   a **esposa morta convertida**, o que colide com todas as oito versões anteriores. Some-se ao
-  cap. 112 ("filha com a Elena") e ao 69 ("irmã construída"). **Este é o item que mais urge decidir
+  cap. 112 ("filha com a Lívia") e ao 69 ("irmã construída"). **Este é o item que mais urge decidir
   no livro inteiro.**
 - 🔴 **"Você matou Rangel"** — o Rangel não é confirmado morto no cap. 116; ele fica segurando
   posição. A Val o dá por morto uma cena depois, sem informação.
@@ -2796,7 +2796,7 @@ protagonista com três balas.
 
 ## 🔴 CONTRADIÇÃO CENTRAL: quem é Dante Moretti?
 
-Ao lado de "o que é a Aria" e "quem é Elena", esta é a terceira fratura estrutural da obra — e é a
+Ao lado de "o que é a Aria" e "quem é Lívia", esta é a terceira fratura estrutural da obra — e é a
 mais destrutiva das três, porque **desmonta retroativamente os melhores capítulos do livro**.
 
 **Versão A — o pai amado (caps. 67, 69, 73, 75, 95, 97).** Comissário íntegro. Forjou a própria
@@ -2920,7 +2920,7 @@ você?" é pior do que qualquer ameaça que o livro já escreveu.
 - 🔴 **"Você sempre ficava bravo quando perdia o isqueiro. Mas você não fuma mais, Gabo. Você
   prometeu."** Quinta posição sobre o cigarro em cinco capítulos — e a primeira em que o **Gabo
   fumou**. Ver a seção sobre o Dante.
-- 🟡 **"Eles se conheceram na Academia de Polícia"** contra o cap. 75.5, onde a Elena é testemunha
+- 🟡 **"Eles se conheceram na Academia de Polícia"** contra o cap. 75.5, onde a Lívia é testemunha
   da Bia e a família dela se opõe ao casamento — nada indica Academia. Fechar a biografia da Bia.
 - 🟡 **"O exoesqueleto de Gabo, os servos hidráulicos"** — quinta reincidência das órteses
   motorizadas depois do modelo passivo do cap. 98.
@@ -3015,7 +3015,7 @@ do último terço: **a Aeterna começou como administradora de cemitério em 192
   fumava"). É a versão certa, e é compatível com o Zippo do cap. 73. **Usar este capítulo como
   cânone e corrigir os caps. 100, 105, 115, 121, 123, 124, 127 e 128 por ele.**
 - 🟢 **"A saudade não tem cheiro nenhum."**
-- 🟢 **Rangel dizendo "Marta" sem acordar, "com a entonação de quem responde a uma pergunta."**
+- 🟢 **Rangel dizendo "Irene" sem acordar, "com a entonação de quem responde a uma pergunta."**
   Melhor momento do capítulo.
 - 🟢 **"Um cartucho." / "Para quatro pessoas." / "Três."** Diz tudo sobre onde eles estão.
 - 🔴 **"Gabo carregou isso por vinte e dois capítulos sem contar a ninguém."** O narrador referencia
@@ -3442,7 +3442,7 @@ percebe até o silêncio.
   catorze nomes e promete lê-los em voz alta; no cap. 94 ele diz "eu vou ler todos, um por um,
   quando isso acabar". **O Rangel morre sem entrar em lista nenhuma, e sem que o caderno seja
   mencionado.** É a colheita óbvia deste capítulo e ela não acontece. Adicionar duas linhas: o
-  caderno, o nome, e "Marta" (cap. 131).
+  caderno, o nome, e "Irene" (cap. 131).
 - 🟡 **"A gente enterra os nossos"** e, na frase seguinte, o narrador informa que ele não vai
   enterrar. O contraste é bom, mas o corpo é simplesmente abandonado sem uma decisão na página.
 - 🟡 **Sétima ocorrência do ritual da dor** em nove capítulos.
@@ -3913,7 +3913,7 @@ Val, e a melhor decisão moral do último terço. **E paga a lista.**
 - 🔴 **"Dez semanas de cicatrização"** para a cauterização do cap. 155 — que aconteceu **horas
   antes**, no mesmo arco contínuo. E "a quarta vez **esta semana**" pressupõe semanas de convívio.
   **A linha do tempo do arco 145–170 precisa ser refeita:** ou se passaram horas, ou meses.
-- 🟡 **"A Elena vai me matar quando descobrir"** — a Elena não aparece desde o cap. 107. Boa
+- 🟡 **"A Lívia vai me matar quando descobrir"** — a Lívia não aparece desde o cap. 107. Boa
   lembrança de que ela existe; conferir onde ela está.
 
 ## Capítulo 170 — O Fim do Expediente
@@ -5864,7 +5864,7 @@ tem a coragem de fazer o pai vir **gentil** na última vez.
 
 ## Capítulo 226 — A Mulher de Fora
 
-**O capítulo que fecha a ferida que o livro nunca tinha ousado tocar.** A Elena volta não como
+**O capítulo que fecha a ferida que o livro nunca tinha ousado tocar.** A Lívia volta não como
 reconciliação romântica, mas como **infraestrutura** — ela passou quatro anos montando exatamente a
 coisa que o arquivo ia precisar. E o livro usa esse reencontro para, enfim, dizer em voz alta o que
 o narrador escondeu por duzentos capítulos: **a Aria era a filha morta dele, e o rosto era o da
@@ -5877,7 +5877,7 @@ Bia**.
 - 🟢 **"Perto o bastante para eu sentir o cheiro de chuva e papel na jaqueta dela, longe o bastante
   para não encostar."**
 - 🟢 **"Foi por isso que eu fui embora, Gabo. Não foi de você. Foi para montar a gráfica."**
-  **Reabilita a Elena sem absolver o protagonista** — e transforma o abandono do primeiro livro em
+  **Reabilita a Lívia sem absolver o protagonista** — e transforma o abandono do primeiro livro em
   operação de longo prazo.
 - 🟢 **"Ela não estava fugindo. Ela estava construindo o tribunal antes de eu saber que ia precisar
   de um."** E o eco de *"aí a gente constrói o tribunal"* (225) chega **um capítulo depois**, já
@@ -5893,7 +5893,7 @@ Bia**.
 - 🟢 **"E eu deixei. (...) Eu preferi a minha filha com a cara errada do que não ter a minha filha."**
   **A confissão central do narrador**, guardada até o capítulo 226. **Sustenta a demora.**
 - 🟢 **"Não como quem volta. Como quem carrega junto."**
-- 🟢 **"Ela é incapaz de deixar uma reunião se estender."** e **"Elena virou jornalista em três
+- 🟢 **"Ela é incapaz de deixar uma reunião se estender."** e **"Lívia virou jornalista em três
   segundos, e eu vi a coisa acontecer."** Duas linhas, dois personagens inteiros.
 - 🟢 **"Contabilidade não se desmente com desmentido."** **Frase da obra.**
 - 🟢 **"Não digitalize. (...) Faça mil cópias ruins em vez de uma cópia boa."** A tese do livro sobre
@@ -5907,10 +5907,10 @@ Bia**.
 - 🔴 **"A coisa que eu não disse em DUZENTOS CAPÍTULOS."** — **décima**, no mesmo capítulo, e na
   frase que introduz a confissão central do romance. **Cortar: "a coisa que eu nunca disse em voz
   alta".**
-- 🟡 **"Quatro anos"** (desde a partida da Elena e o Apagão) contra **"dois anos e meio"** de
+- 🟡 **"Quatro anos"** (desde a partida da Lívia e o Apagão) contra **"dois anos e meio"** de
   pós-colapso (204) e **"quinze anos"** de luta (223, 227). **A linha do tempo precisa de uma tabela
   antes da publicação** — é a terceira vez que registro isso, e agora ela afeta o fecho.
-- 🔵 **Elena tem 11 assentamentos e rádio de onda curta.** Isso implica um mundo habitado **fora** da
+- 🔵 **Lívia tem 11 assentamentos e rádio de onda curta.** Isso implica um mundo habitado **fora** da
   cúpula que o livro nunca mostrou em 226 capítulos. **É a melhor semente para um quarto volume** —
   e, se não houver, vale uma linha dizendo o quanto é precário.
 
@@ -5999,7 +5999,7 @@ sempre por pouco — e transforma em prova documental de que ele nunca esteve no
   **A irmã do cap. 220 é paga aqui** — não com uma aparição, mas com um nome (**Clara**) e duas
   páginas de arquivo. **Retiro a preocupação que registrei nos caps. 220 e 227:** isto é fecho
   suficiente, e é temático.
-- 🟢 **"Como quem cobre uma criança dormindo."** A Elena abrindo a pasta que ele não consegue abrir.
+- 🟢 **"Como quem cobre uma criança dormindo."** A Lívia abrindo a pasta que ele não consegue abrir.
 - 🟢 **"Substrato ideal: ausência de trauma acumulado, arquitetura em formação, custo de manutenção
   mínimo."** Uma criança de cinco anos descrita como insumo. **Não suavizar.**
 - 🟢 **"EM CAMPO — NÃO COLETAR — GRUPO DE CONTROLE"** e as **sessenta rubricas anuais**. **A melhor
@@ -6068,10 +6068,10 @@ inquérito".
 - 🟡 **"Vinte e três de agosto, catorze anos atrás"** e **"faz catorze anos"** — mas a Bia terminou o
   relacionamento **por causa deste inquérito** e morreu antes dos eventos do primeiro volume. **A
   linha do tempo precisa comportar: inquérito → término → morte da Bia → morte da Aria → Apagão →
-  Colapso → hoje.** Com "quinze anos" de luta e "quatro anos" de Elena fora, **isso não fecha.**
+  Colapso → hoje.** Com "quinze anos" de luta e "quatro anos" de Lívia fora, **isso não fecha.**
   É a terceira vez que o mesmo problema aparece no bloco final. **Montar a tabela cronológica antes
   de qualquer outra correção.**
-- 🟡 **"Duarte" no início e "Duarte Falcão" na fala do Braga**, mas Elena diz que ele "tinha uma irmã
+- 🟡 **"Duarte" no início e "Duarte Falcão" na fala do Braga**, mas Lívia diz que ele "tinha uma irmã
   em Setor 9" — e o Elias, no 225, fala de "uma namorada em Setor 9". Coincidência inofensiva, mas
   num capítulo tão preciso, chama atenção.
 - 🔵 **Restam 4 capítulos, e agora há DOIS antagonistas** (Krell a caminho, Braga voltando às onze).
@@ -6087,9 +6087,9 @@ reescreve o luto central do protagonista: **não foi a morte da Bia que o quebro
 morrido antes que ele pudesse se corrigir.**
 
 - 🟢 **"Porque não havia mais cemitério e nem quem administrasse um."**
-- 🟢 **A irmã de dezenove anos que veio a pé.** *"E a Elena disse que sim, e não era mentira, e mesmo
+- 🟢 **A irmã de dezenove anos que veio a pé.** *"E a Lívia disse que sim, e não era mentira, e mesmo
   assim eu tive que sair de perto."* **Três linhas, e o custo humano do capítulo anterior está pago.**
-- 🟢 **"Deixou no chão, ao meu alcance."** A Elena não entrega o copo. **Um gesto, e a relação inteira
+- 🟢 **"Deixou no chão, ao meu alcance."** A Lívia não entrega o copo. **Um gesto, e a relação inteira
   está descrita.**
 - 🟢 **"Nem lavou a mão."** / **"Perdemos duzentos e onze processos. O dele foi um."** O sistema
   falhando por **hidrologia**, não por corrupção. Coerente com o mundo do livro.
@@ -6195,7 +6195,7 @@ gastar o capítulo inteiro no problema que a vitória não resolve. **É a tese 
 ## Capítulo 232 — O Justo
 
 **O capítulo mais difícil do livro, e ele não pisca.** O protagonista executa um homem rendido, o
-texto se recusa a chamar isso de outra coisa, e a Elena — a única pessoa que poderia absolvê-lo —
+texto se recusa a chamar isso de outra coisa, e a Lívia — a única pessoa que poderia absolvê-lo —
 é justamente quem o proíbe de se absolver. **É o oposto exato do que a ficção de detetive costuma
 fazer com essa cena.**
 
@@ -6204,7 +6204,7 @@ fazer com essa cena.**
   fabricado *e* escolheu. Determinismo e culpa cabendo juntos.
 - 🟢 **"Isso tem um nome, e o nome não é justiça."** e **"você vai fazer porque é o menor dos males
   disponíveis, e isso é uma razão legítima, e continua sendo um assassinato"**. **A melhor fala da
-  Elena na obra**, e a única linha de bússola moral que o livro se permite.
+  Lívia na obra**, e a única linha de bússola moral que o livro se permite.
 - 🟢 **"Se você chamar de outra coisa, daqui a dez anos você vai fazer de novo com menos cuidado. É
   assim que começa. Você mesmo me contou como começa."**
 - 🟢 **"Escreve. (...) Põe na tiragem junto com o Krell."** **A melhor decisão do protagonista em
@@ -6286,7 +6286,7 @@ uma recusa de absolvição.**
 - 🟢 **"Meu pai foi honesto duzentas e trinta páginas e mentiu na última."**
 - 🟢 **"A filha recusa a absolvição."** **A melhor última frase possível para este romance**, e ela
   aparece duas vezes: como ordem editorial e como rodapé impresso. **Fecha o tema (arquivo,
-  responsabilidade, recusa de perdão fácil) e ecoa o protagonista pedindo à Elena que publique o
+  responsabilidade, recusa de perdão fácil) e ecoa o protagonista pedindo à Lívia que publique o
   próprio crime.** Os dois recusam absolvição no mesmo livro, por escrito, em corpo miúdo.
 - 🟢 **"Ele esperou noventa e seis dias e não veio ninguém. Eu esperei anos e vieram vocês."** **O
   fecho emocional da obra**, e ele justifica retroativamente a tranca de duas chaves do 223.
@@ -6299,7 +6299,7 @@ uma recusa de absolvição.**
   número.
 - 🟡 **"Foi um quarta-feira"** — concordância (*uma quarta-feira*).
 - 🔵 **O Krell fica em aberto, e o livro não sinaliza isso.** É o único fio grande sem tratamento no
-  fecho. **Uma linha basta** — a Elena preparando a tiragem seguinte, ou a Val registrando que o
+  fecho. **Uma linha basta** — a Lívia preparando a tiragem seguinte, ou a Val registrando que o
   alvo primário segue sob a cúpula. **Sem isso, o leitor fecha o livro achando que o autor esqueceu**,
   quando na verdade a escolha (fechar o Braga) foi a correta.
 - 🔵 **O módulo da camada afetiva não é mencionado no último capítulo.** Depois do "mas eu registrei"
@@ -6316,7 +6316,7 @@ Fim da leitura capítulo a capítulo. As pendências estruturais do terceiro ato
    quantos ombros feridos). O lado troca dezenas de vezes entre os caps. 179 e 224 — inclusive na
    cena do sacrifício.
 2. **Tabela cronológica única.** Hoje convivem: 40–45 anos de idade, 34 anos de polícia (214), 18
-   anos de polícia (230), 15 anos de luta, 14 anos do caso Braga, 4 anos da partida da Elena, 2,5
+   anos de polícia (230), 15 anos de luta, 14 anos do caso Braga, 4 anos da partida da Lívia, 2,5
    anos de pós-colapso, 61 anos de Aeterna, 72 anos de isolamento do hub, documento de 1922 e a data
    "2069" (231). **Escolher um sistema e converter tudo.**
 3. **Dez quebras de quarta parede por número de capítulo** (caps. 103, 131, 180, 220, 221, 224, 225,
@@ -6536,7 +6536,7 @@ padrão** — `/cidade.jpg` repetida nos caps. 43, 52 e 65, e `/cenas/cidade.jpg
 Auditoria automática dos 121 capítulos que declaram `Personagens Presentes`:
 
 - **88 casos** de personagem que aparece no texto e **não está** no elenco (Miranda nos caps. 3, 4,
-  22, 24; Vilar nos caps. 22, 23, 40, 48; Elena nos caps. 17, 46, 50; Valéria nos caps. 5, 31, 40;
+  22, 24; Vilar nos caps. 22, 23, 40, 48; Lívia nos caps. 17, 46, 50; Valéria nos caps. 5, 31, 40;
   Krell no 7; Marco nos caps. 12 e 13; Rangel no 41…).
 - **33 casos** do inverso — listado e ausente. Descontando os capítulos em primeira pessoa (onde
   "Gabo" nunca é nomeado, o que é normal), sobram: **Aria** listada e ausente nos caps. 30.5, 61,

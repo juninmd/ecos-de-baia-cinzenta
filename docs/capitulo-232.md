@@ -3,12 +3,12 @@ image: /cenas/capitulo_232/cena_4.jpg
 Título: O Homem no Portão
 Data In-Game: Terceira manhã na Velha Baía
 Localização: Galpão de Impressão e Pátio Externo, Velha Baía
-Personagens Presentes: Gabo, Valéria, Elias, Elena, Anselmo Braga, Dra. Elara Vance
+Personagens Presentes: Gabo, Valéria, Elias, Lívia, Anselmo Braga, Dra. Elara Vance
 ---
 
 # Capítulo 232: O Homem no Portão
 
-O primeiro corpo apareceu antes do café. Não era um corpo de guerra. Eu já vi guerra. Corpo de guerra é feio de um jeito apressado — o tiro que pegou onde deu, a queda que torceu o que torceu. Aquilo ali era o oposto: era um corpo **arrumado**. O rapaz tinha uns vinte e cinco anos e trabalhava numa das prensas da Elena. Chamava-se Duarte Falcão. Estava sentado, encostado no portão de grade do pátio, com as pernas esticadas e as mãos no colo, e alguém tinha fechado os olhos dele com cuidado. Do peito para baixo, uma cinta de carga de poliéster laranja passava três voltas em torno dele e da grade, prendendo os dois. E no lado direito, na altura das costelas, havia uma catraca de aço — dessas de amarrar contêiner em navio, que qualquer estivador do Porto Velho sabe usar de olhos fechados. O roquete estava travado no último dente.
+O primeiro corpo apareceu antes do café. Não era um corpo de guerra. Eu já vi guerra. Corpo de guerra é feio de um jeito apressado — o tiro que pegou onde deu, a queda que torceu o que torceu. Aquilo ali era o oposto: era um corpo **arrumado**. O rapaz tinha uns vinte e cinco anos e trabalhava numa das prensas da Lívia. Chamava-se Duarte Falcão. Estava sentado, encostado no portão de grade do pátio, com as pernas esticadas e as mãos no colo, e alguém tinha fechado os olhos dele com cuidado. Do peito para baixo, uma cinta de carga de poliéster laranja passava três voltas em torno dele e da grade, prendendo os dois. E no lado direito, na altura das costelas, havia uma catraca de aço — dessas de amarrar contêiner em navio, que qualquer estivador do Porto Velho sabe usar de olhos fechados. O roquete estava travado no último dente.
 
 — Compressão torácica progressiva, — Valéria disse, agachada ao lado. — Há marcas compatíveis com aperto da cinta. Só daqui eu não sei a duração nem a sequência.
 
@@ -16,14 +16,14 @@ Elias virou de costas e vomitou no cascalho.
 
 — Ele estava consciente? — perguntei.
 
-— Não consigo afirmar. Vou registrar o que encontramos antes de tirar a cinta. Elena chegou correndo, viu, e parou. Não gritou. Ficou muito quieta, do jeito que ela fica.
+— Não consigo afirmar. Vou registrar o que encontramos antes de tirar a cinta. Lívia chegou correndo, viu, e parou. Não gritou. Ficou muito quieta, do jeito que ela fica.
 
 — Duarte, — ela disse. — Ele operava a rotativa. Tinha uma irmã em Setor 9.
 
 E foi aí que eu vi o papel. Estava dobrado em quatro e enfiado no bolso do peito do rapaz, com uma pontinha para fora, exatamente no ângulo em que alguém deixa quando quer que seja encontrado. Letra de fôrma, caprichada, feita com lápis e régua invisível.
 
 "Este não devia. Peço desculpas à família. Vim pelo Sr. Gabriel Moretti e ele não estava no portão. Voltarei às onze. — A. Braga."
-Li três vezes. Elena olhou por cima do meu ombro.
+Li três vezes. Lívia olhou por cima do meu ombro.
 
 — Gabo. Quem é A. Braga? E a minha boca ficou seca de um jeito que não tinha nada a ver com febre.
 
@@ -57,11 +57,11 @@ Valéria já estava com a *Caronte* no ombro, mira travada no peito dele.
 
 — Vinte, — ele corrigiu, sem defesa nenhuma na voz, como quem corrige um número numa nota fiscal. — Foi de vinte em vinte. Eu não gosto de fazer rápido, porque rápido é raiva, e raiva erra. Eu não erro.
 
-Elias fez um som atrás de mim. Braga olhou para ele. Depois para a Elena. Depois para a Valéria e a arma. Depois para a Dra. Vance na cadeira de aço, na sombra do galpão. Um por um, com atenção. Contando.
+Elias fez um som atrás de mim. Braga olhou para ele. Depois para a Lívia. Depois para a Valéria e a arma. Depois para a Dra. Vance na cadeira de aço, na sombra do galpão. Um por um, com atenção. Contando.
 
 — A senhora da cadeira eu não conheço, — ele disse. — A moça das lentes eu não conheço. O rapaz de macacão não deve nada. A jornalista... — ele parou. — A jornalista é a ex-esposa do senhor?
 
-— Não responde, — falei para a Elena, sem virar.
+— Não responde, — falei para a Lívia, sem virar.
 
 — Não precisa responder, — disse Braga. — Já respondeu. — E anotou alguma coisa num caderninho de bolso, com um lápis pequeno, apoiando na coxa. Eu senti o gelo descer.
 
@@ -75,7 +75,7 @@ Ele falou aquilo do mesmo jeito que falou "bom dia".
 
 ---
 
-— Que conta? — Elena perguntou.
+— Que conta? — Lívia perguntou.
 
 Ela deu um passo à frente, e eu tentei segurar o braço dela e não consegui, porque o meu direito estava quebrado na tipoia. Braga olhou para ela com um respeito que era pior que desprezo.
 
@@ -89,7 +89,7 @@ Silêncio absoluto no pátio.
 
 — Eu fiz isso, — disse Braga. — Isso é verdade. Eu nunca neguei, nem na delegacia, nem no júri, nem nos catorze anos. Podem escrever no jornal da senhora.
 
-— Então o senhor foi preso, — disse Elena. — O sistema funcionou.
+— Então o senhor foi preso, — disse Lívia. — O sistema funcionou.
 
 — Não, senhora. Ele virou os olhos pequenos e parados para mim.
 
@@ -99,7 +99,7 @@ Ele apontou para mim com o queixo. Sem raiva.
 
 — Aí apareceu uma faca na caixa d'água do barraco, com o sangue dela, que não estava lá quando eu fui levado. O ar sumiu do pátio.
 
-— Gabo, — Elena disse. Baixinho. — Isso é verdade?
+— Gabo, — Lívia disse. Baixinho. — Isso é verdade?
 
 Eu não respondi. E não responder foi responder, e eu vi o rosto dela mudar, e eu preferia ter levado um tiro.
 
@@ -145,6 +145,6 @@ Ele recuou um passo. Depois outro. Sem tirar os olhos.
 
 Ele desceu o barranco de costas até chegar na água.
 
-— Tenha um bom dia, senhora, — falou para a Elena, com a cabeça baixa. — Sinto muito pelo seu funcionário.
+— Tenha um bom dia, senhora, — falou para a Lívia, com a cabeça baixa. — Sinto muito pelo seu funcionário.
 
 E foi embora pelo canal, com a água pela canela, sem pressa nenhuma, como um homem indo para o turno.

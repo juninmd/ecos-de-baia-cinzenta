@@ -126,7 +126,7 @@ Ele levou um tempo para fazer a conta e a conta não fechou, e ele deixou para d
 
 Gabo fechou os olhos.
 
-Ele ia perguntar sobre o Taxidermista, sobre a Elena, sobre quantos morreram na Orla Norte. Perguntou outra coisa, e nem ele soube por quê.
+Ele ia perguntar sobre o Taxidermista, sobre a Lívia, sobre quantos morreram na Orla Norte. Perguntou outra coisa, e nem ele soube por quê.
 
 — A minha mãe. — A voz saiu áspera de tubo. — A Clara ligou?
 

@@ -1,6 +1,6 @@
 ---
 Título: A Sentença
-Data In-Game: Décimo quinto dia depois do enterro de Elena
+Data In-Game: Décimo quinto dia depois do enterro de Lívia
 Localização: Cine Arcádia, Setor 4, Velha Baía
 Personagens Presentes: Gabo, Valéria, Elias, Dra. Elara Vance, Clara Moretti, Marco Moretti, Tê Prado, Ísis Nogueira, Nina Duarte, Osmar Figueira, Jussara Leite
 ---
@@ -19,7 +19,7 @@ Ninguém riu. Osmar, na terceira fila, coçou a nuca com a mão de quem trabalho
 
 — O réu entrega à Mesa a arma chamada *Caronte* e a pistola de serviço. As duas ficam sob guarda até o fim desta Mesa. Fica proibido portar arma de qualquer calibre, em qualquer dos onze assentamentos, sem autorização expressa.
 
-Valéria tinha trazido a *Caronte* enrolada na mesma lona de algodão cru em que levamos Elena. Desembrulhou-a sobre a mesa do palco com a mão direita, a que ainda sentia o metal, e recuou um passo. Elias trouxera do porta-luvas do caminhão a Glock que eu deixara com ele no cais de Ponto Zero. Coloquei-a sobre a mesa com a mão esquerda. Ela pesou mais do que eu lembrava. Pesava o que eu tinha feito com ela, que é uma conta que não cabe em peso nenhum.
+Valéria tinha trazido a *Caronte* enrolada na mesma lona de algodão cru em que levamos Lívia. Desembrulhou-a sobre a mesa do palco com a mão direita, a que ainda sentia o metal, e recuou um passo. Elias trouxera do porta-luvas do caminhão a Glock que eu deixara com ele no cais de Ponto Zero. Coloquei-a sobre a mesa com a mão esquerda. Ela pesou mais do que eu lembrava. Pesava o que eu tinha feito com ela, que é uma conta que não cabe em peso nenhum.
 
 Pela primeira vez desde o Dilúvio, não tinha nada no cinto além do cinto. A mão esquerda demorou a aceitar o vazio do quadril e ainda procurou o cabo por um tempo, como quem coça um dente que foi arrancado.
 

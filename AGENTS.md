@@ -90,7 +90,7 @@ Lint: none configured in the repo (no linter config at the root). Typecheck: onl
      sem campo visual obrigatório quebra a build.
 3. **Retrato de referência é imutável.** Nunca sobrescreva um arquivo de
    `docs/public/personagens/`. Novo visual canônico = arquivo novo com sufixo
-   (`elena_2.png`) + registro na "Linha do Tempo e Evolução Visual" do personagem.
+   (`livia_2.png`) + registro na "Linha do Tempo e Evolução Visual" do personagem.
 4. **Seed determinística.** Mesma cena de mesmo capítulo tem que produzir a mesma imagem:
    `seed = numero_do_capitulo * 100 + indice_da_cena`. Nada de seed aleatória.
 5. **Uma âncora por cena.** Escolha o personagem com mais menções reais no trecho e trave a

@@ -22,10 +22,10 @@ os do [dossiê](../../docs/personagens.md). Fontes indicadas distinguem cena e f
 - **Desejo e necessidade:** quer continuar capaz de salvar pessoas; precisa decidir quem pretende ser sem transferir a decisão a Gabo.
 - **Contradição e trajetória:** conserva o módulo afetivo, mas adia usá-lo; confunde precisão com proteção. O percurso não termina automaticamente num retorno da antiga Val nem numa recompensa romântica.
 - **Voz proposta:** antes, provocações e analogias de falhas digitais; depois, enunciados curtos, com incerteza explicitada. Um cálculo recusado pode importar mais que outro percentual.
-- **Ajuste:** dar-lhe decisões próprias sobre fontes, privacidade e sacrifício. Sua divergência com Elena será profissional e ética; ciúme permanece possível, sem substituir personalidade.
+- **Ajuste:** dar-lhe decisões próprias sobre fontes, privacidade e sacrifício. Sua divergência com Lívia será profissional e ética; ciúme permanece possível, sem substituir personalidade.
 - **Evidência:** [3](../../docs/capitulo-3.md), [222](../../docs/capitulo-222.md), [224](../../docs/capitulo-224.md), [230](../../docs/capitulo-230.md), [232](../../docs/capitulo-232.md) e [236](../../docs/capitulo-236.md); fases anteriores detalhadas no dossiê.
 
-## Elena Moretti
+## Lívia Moretti
 
 - **Importância e posição:** essencial; heroína civil e coprotagonista da prova pública, com falhas e vínculo amoroso próprio.
 - **Profissão e passado:** jornalista independente, ex-esposa de Gabo; a rede de publicação construída fora da cúpula deve produzir evidências intermediárias de trabalho e custo.
@@ -67,5 +67,5 @@ os do [dossiê](../../docs/personagens.md). Fontes indicadas distinguem cena e f
 - **Desejo e necessidade propostos:** corrigir a investigação adulterada e preservar o vínculo apenas se houver responsabilidade. A hesitação em denunciar precisa ser uma falha dela, com motivo legível.
 - **Contradição e trajetória:** encontra a fraude, oferece acompanhar a confissão e morre sem resolver o que fazer. Não transferir para a morte toda a responsabilidade por Gabo ter recusado agir.
 - **Voz proposta:** perguntas breves, termos de procedimento e prazos. Confronta a decisão, em vez de oferecer outro discurso de consolo.
-- **Ajuste:** reconstruir a sequência namoro/união, descoberta, separação, assassinato e casamento de Elena. Preservar escolhas profissionais em lembranças; o timbre de Aria não substitui Bia.
+- **Ajuste:** reconstruir a sequência namoro/união, descoberta, separação, assassinato e casamento de Lívia. Preservar escolhas profissionais em lembranças; o timbre de Aria não substitui Bia.
 - **Evidência:** depoimento de Gabo em [230](../../docs/capitulo-230.md); abertura de [75.5](../../docs/capitulo-75.5.md) e ficha do dossiê. O depoimento é versão do protagonista, não observação independente.

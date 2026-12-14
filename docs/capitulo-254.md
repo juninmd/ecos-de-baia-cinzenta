@@ -1,6 +1,6 @@
 ---
 Título: Voto
-Data In-Game: Décimo quarto dia depois do enterro de Elena
+Data In-Game: Décimo quarto dia depois do enterro de Lívia
 Localização: Cine Arcádia, Setor 4, Velha Baía
 Personagens Presentes: Gabo, Valéria, Elias, Dra. Elara Vance, Clara Moretti, Marco Moretti, Tê Prado, Ísis Nogueira, Nina Duarte, Osmar Figueira, Jussara Leite, Bio-Dante
 ---

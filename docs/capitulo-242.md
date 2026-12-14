@@ -12,11 +12,11 @@ A Carta passou a noite na mesa da prensa, aberta, com um peso de chumbo em cada 
 
 — *Assina-se com o polegar* — leu ele, e parou. — Quem é I. Nogueira?
 
-— Uma perita — disse Val. — O nome está na caixa postal, e na carta. A Elena escreveu para ela, ou ela escreveu para a Elena. A ordem não está clara.
+— Uma perita — disse Val. — O nome está na caixa postal, e na carta. A Lívia escreveu para ela, ou ela escreveu para a Lívia. A ordem não está clara.
 
-— A Elena não deixava nada sem ordem.
+— A Lívia não deixava nada sem ordem.
 
-— A Elena deixava tudo no lugar onde a gente ia achar se tivesse paciência. — Val virou a folha e passou o polegar pela linha do Art. 8. — Ela não escreveria o nome de alguém que não aceitou.
+— A Lívia deixava tudo no lugar onde a gente ia achar se tivesse paciência. — Val virou a folha e passou o polegar pela linha do Art. 8. — Ela não escreveria o nome de alguém que não aceitou.
 
 Elias não entendeu. Eu entendi, e não disse nada, porque a frase tinha dois sentidos e o outro não era para a noite.
 
@@ -100,7 +100,7 @@ Ela não falou nada por um bom tempo. Depois, sem tirar os olhos da etiqueta, di
 
 — Você assinou o laudo.
 
-— Assinei. Passou porque eu deixei passar. — Ela recolocou a etiqueta no envelope, dobrando a aba com a unha, devagar. — A Elena me escreveu em novembro com a fotografia da etiqueta do caso Braga. Respondi com o método. Ela me perguntou se eu viria, e eu vim porque ela não pode mais perguntar.
+— Assinei. Passou porque eu deixei passar. — Ela recolocou a etiqueta no envelope, dobrando a aba com a unha, devagar. — A Lívia me escreveu em novembro com a fotografia da etiqueta do caso Braga. Respondi com o método. Ela me perguntou se eu viria, e eu vim porque ela não pode mais perguntar.
 
 Não consegui dizer nada que servisse. Fiquei olhando o relógio de pulso que eu não tinha, a mão esquerda enfaixada apoiada no joelho da órtese.
 

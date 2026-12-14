@@ -1,6 +1,6 @@
 ---
 Título: O Que a Mão Sente
-Data In-Game: Décimo terceiro dia após o enterro de Elena, dezembro de 2056
+Data In-Game: Décimo terceiro dia após o enterro de Lívia, dezembro de 2056
 Localização: Camarim do Cine Arcádia, Setor 4, Velha Baía
 Personagens Presentes: Gabo, Valéria, Dra. Nise, Clara Moretti, Elias, Jussara Leite, Osmar Figueira, Capitão Jonas Vilar (morto)
 ---

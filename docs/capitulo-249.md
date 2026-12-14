@@ -1,6 +1,6 @@
 ---
 Título: Primeira Sessão
-Data In-Game: Décimo dia após o enterro de Elena, manhã
+Data In-Game: Décimo dia após o enterro de Lívia, manhã
 Localização: Cine Arcádia, Setor 4
 Personagens Presentes: Gabo, Valéria, Dra. Elara Vance, Nina Duarte, Teresa Prado, Marco Moretti, Ísis Nogueira, Saulo Brito, Capitão Jonas Vilar
 ---

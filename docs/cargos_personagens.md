@@ -27,7 +27,6 @@ As ocupações refletem a fase indicada; atividades sob coerção ou informais n
 | Dra. Cecília Weiss | Psicóloga que atende policiais. |
 | Dra. Elara Vance | Consultora e auditora corporativa; antiga dirigente da Aeterna. |
 | Dra. Nise | Médica legista e atendimento de urgência. |
-| Elena Moretti | Jornalista e editora independente. |
 | Elias | Trabalhador de manutenção de drenagem e guia da infraestrutura. |
 | Enzo Rossi | Proprietário e trabalhador da pizzaria Rossi. |
 | Gabriel «Gabo» Moretti | Ex-inspetor da DPBC; investigador independente na resistência. |
@@ -37,11 +36,13 @@ As ocupações refletem a fase indicada; atividades sob coerção ou informais n
 | Ísis Nogueira | Perita grafotécnica do Cartório Central; perita da Mesa de Fé Pública. |
 | Kael «O Cirurgião» | Operativo de campo e executor da Aeterna. |
 | Kiko Vibe | Criador de conteúdo e apresentador digital. |
+| Lívia Moretti | Jornalista e editora independente. |
 | Marco Moretti | Administrador e dirigente político. |
 | Nina Duarte | Trabalhadora do Setor 9; acusadora formal da Mesa de Fé Pública. |
 | O Arquiteto | Dirigente do Sindicato criminoso. |
 | O Gamemaster | Sistema de IA de vigilância, controle e comunicação. |
 | O Taxidermista | Artista e taxidermista clandestino. |
+| Oficial Silva | Oficial de patrulha da DPBC. |
 | Operativo Aeterna Sec | Agente de segurança privada e operações táticas. |
 | Padre Miguel | Padre e organizador de abrigo e apoio comunitário. |
 | Prefeito Augusto Vale | Prefeito; anteriormente, líder sindical. |

@@ -117,7 +117,7 @@ Val ficou muito quieta.
 
 — A gente perde o registro original e talvez a sequência dos acessos. As fotos não substituem isso.
 
-— A gente perde parte da prova. — Ele encostou a mão boa no console. — E a Elena vai me matar quando descobrir, e ela vai estar certa, e eu vou aceitar. Anota o horário e o meu nome no teu registro. A ordem é minha.
+— A gente perde parte da prova. — Ele encostou a mão boa no console. — E a Lívia vai me matar quando descobrir, e ela vai estar certa, e eu vou aceitar. Anota o horário e o meu nome no teu registro. A ordem é minha.
 
 — Gabo—
 

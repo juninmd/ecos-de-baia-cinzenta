@@ -1,6 +1,6 @@
 ---
 Título: A Porta do Cinema
-Data In-Game: Décimo segundo dia após o enterro de Elena, noite, dezembro de 2056
+Data In-Game: Décimo segundo dia após o enterro de Lívia, noite, dezembro de 2056
 Localização: Cine Arcádia, Setor 4, Velha Baía
 Personagens Presentes: Gabo, Valéria, Elias, Clara Moretti, Marco Moretti, Tê Prado, Capitão Jonas Vilar, Saulo Brito, Viktor Krell
 ---

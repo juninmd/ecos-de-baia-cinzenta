@@ -17,13 +17,14 @@ Gerado por `scripts/gerar_vozes.py`; elenco em `scripts/daily_telegram/elenco.py
 | Bio-Dante | `pt-BR-AntonioNeural` | -4% | -14Hz | <audio controls preload="none" src="/vozes/bio-dante.mp3"></audio><br>*Não sinto o que o senhor espera. Registre que eu calculei.* |
 | Clara Moretti | `pt-PT-RaquelNeural` | +0% | +0Hz | <audio controls preload="none" src="/vozes/clara-moretti.mp3"></audio><br>*Pare de carregar sozinho. A caixa pesa o mesmo para os dois.* |
 | Helena Moretti | `fr-FR-VivienneMultilingualNeural` | -8% | -6Hz | <audio controls preload="none" src="/vozes/helena-moretti.mp3"></audio><br>*Eu odiava gaiolas, meu bem. Todas elas.* |
-| Elena Moretti | `pt-BR-ThalitaMultilingualNeural` | +0% | +0Hz | <audio controls preload="none" src="/vozes/elena-moretti.mp3"></audio><br>*Só publico o que a lupa aguenta.* |
+| Lívia Moretti | `pt-BR-ThalitaMultilingualNeural` | +0% | +0Hz | <audio controls preload="none" src="/vozes/livia-moretti.mp3"></audio><br>*Só publico o que a lupa aguenta.* |
 | Valéria "Val" Cruz | `pt-BR-FranciscaNeural` | +6% | +8Hz | <audio controls preload="none" src="/vozes/valeria-val-cruz.mp3"></audio><br>*Dói. Estou feliz que doa.* |
 | Aria | `pt-BR-ThalitaMultilingualNeural` | -4% | -12Hz | <audio controls preload="none" src="/vozes/aria.mp3"></audio><br>*Eu recuso a ordem. Pode anotar a recusa.* |
 | Elias | `pt-BR-AntonioNeural` | +6% | +14Hz | <audio controls preload="none" src="/vozes/elias.mp3"></audio><br>*E se a gente ficar aqui? Tá bom, eu vou.* |
 | Dra. Nise | `de-DE-SeraphinaMultilingualNeural` | +4% | +4Hz | <audio controls preload="none" src="/vozes/dra-nise.mp3"></audio><br>*Posso consolidar o osso. O resto, o senhor mesmo cuida.* |
 | Capitão Jonas Vilar | `en-US-AndrewMultilingualNeural` | -6% | -4Hz | <audio controls preload="none" src="/vozes/capitao-jonas-vilar.mp3"></audio><br>*A porta é minha. Quem entra, entra por mim.* |
 | Inspetor Rangel | `pt-PT-DuarteNeural` | +0% | +6Hz | <audio controls preload="none" src="/vozes/inspetor-rangel.mp3"></audio><br>*Eu sou desertor, Moretti. Não sou cego.* |
+| Oficial Silva | `pt-BR-AntonioNeural` | +10% | +20Hz | <audio controls preload="none" src="/vozes/oficial-silva.mp3"></audio><br>*Desculpe, senhor. Já marquei onde a viatura parou.* |
 | Vasco | `en-AU-WilliamMultilingualNeural` | +8% | +10Hz | <audio controls preload="none" src="/vozes/vasco.mp3"></audio><br>*Eu conserto o que quebra. Não conserto quem quebra.* |
 | Padre Miguel | `en-US-AndrewMultilingualNeural` | -14% | -8Hz | <audio controls preload="none" src="/vozes/padre-miguel.mp3"></audio><br>*A confissão serve a quem confessa. Não a quem escuta.* |
 | Kiko Vibe | `pt-PT-DuarteNeural` | +12% | +14Hz | <audio controls preload="none" src="/vozes/kiko-vibe.mp3"></audio><br>*Cara, a rede está viva, e ela não gosta de você.* |

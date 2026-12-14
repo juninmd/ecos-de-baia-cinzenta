@@ -17,7 +17,7 @@ CASTING: Dict[str, Tuple[str, str, str, str]] = {
     "Bio-Dante": ("pt-BR-AntonioNeural", "-4%", "-14Hz", "Não sinto o que o senhor espera. Registre que eu calculei."),
     "Clara Moretti": ("pt-PT-RaquelNeural", "+0%", "+0Hz", "Pare de carregar sozinho. A caixa pesa o mesmo para os dois."),
     "Helena Moretti": ("fr-FR-VivienneMultilingualNeural", "-8%", "-6Hz", "Eu odiava gaiolas, meu bem. Todas elas."),
-    "Elena Moretti": ("pt-BR-ThalitaMultilingualNeural", "+0%", "+0Hz", "Só publico o que a lupa aguenta."),
+    "Lívia Moretti": ("pt-BR-ThalitaMultilingualNeural", "+0%", "+0Hz", "Só publico o que a lupa aguenta."),
     # ---- núcleo
     'Valéria "Val" Cruz': ("pt-BR-FranciscaNeural", "+6%", "+8Hz", "Dói. Estou feliz que doa."),
     "Aria": ("pt-BR-ThalitaMultilingualNeural", "-4%", "-12Hz", "Eu recuso a ordem. Pode anotar a recusa."),
@@ -25,6 +25,7 @@ CASTING: Dict[str, Tuple[str, str, str, str]] = {
     "Dra. Nise": ("de-DE-SeraphinaMultilingualNeural", "+4%", "+4Hz", "Posso consolidar o osso. O resto, o senhor mesmo cuida."),
     "Capitão Jonas Vilar": ("en-US-AndrewMultilingualNeural", "-6%", "-4Hz", "A porta é minha. Quem entra, entra por mim."),
     "Inspetor Rangel": ("pt-PT-DuarteNeural", "+0%", "+6Hz", "Eu sou desertor, Moretti. Não sou cego."),
+    "Oficial Silva": ("pt-BR-AntonioNeural", "+10%", "+20Hz", "Desculpe, senhor. Já marquei onde a viatura parou."),
     "Vasco": ("en-AU-WilliamMultilingualNeural", "+8%", "+10Hz", "Eu conserto o que quebra. Não conserto quem quebra."),
     "Padre Miguel": ("en-US-AndrewMultilingualNeural", "-14%", "-8Hz", "A confissão serve a quem confessa. Não a quem escuta."),
     "Kiko Vibe": ("pt-PT-DuarteNeural", "+12%", "+14Hz", "Cara, a rede está viva, e ela não gosta de você."),

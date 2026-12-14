@@ -40,7 +40,7 @@ O monitor secundário exibia o salão do cassino antes da invasão. Miranda sele
 
 Parou a imagem antes da queda.
 
-A câmera guardara o próprio rosto dele, com a boca aberta. Elena também tinha filmado. O cassino já vendera versões mais curtas. Miranda precisava descobrir quem tinha a longa antes de poder comprar silêncio.
+A câmera guardara o próprio rosto dele, com a boca aberta. Lívia também tinha filmado. O cassino já vendera versões mais curtas. Miranda precisava descobrir quem tinha a longa antes de poder comprar silêncio.
 
 Ele arrastou a cadeira para longe da tela.
 

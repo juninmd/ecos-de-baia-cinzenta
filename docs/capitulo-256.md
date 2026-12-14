@@ -1,6 +1,6 @@
 ---
 Título: Oito Portas
-Data In-Game: Décimo sexto dia depois do enterro de Elena
+Data In-Game: Décimo sexto dia depois do enterro de Lívia
 Localização: Rua dos Estivadores, Setor 9, Velha Baía
 Personagens Presentes: Gabo, Valéria, Elias, Ísis Nogueira
 ---
@@ -63,7 +63,7 @@ Bati no portão. Não havia campainha. Bati de novo, com a mão esquerda, e o so
 
 Nas janelas da rua, as cortinas se mexiam uma de cada vez, sem que ninguém se mostrasse. Setor 9 aprendeu a olhar por frestas. Um menino de bicicleta sem corrente parou no meio da calçada, nos viu passar e voltou a pedalar em círculo, sem pressa, como se a rua fosse dele e a notícia também.
 
-Pensei em Elena. Ela teria perguntado o nome da viúva antes de qualquer coisa, e escreveria a entrada com menos adjetivos e mais datas. Eu já sabia o nome. Não sabia o que fazer com ele, além de dizê-lo.
+Pensei em Lívia. Ela teria perguntado o nome da viúva antes de qualquer coisa, e escreveria a entrada com menos adjetivos e mais datas. Eu já sabia o nome. Não sabia o que fazer com ele, além de dizê-lo.
 
 Ísis parou no pé do degrau e não subiu. Deu um passo para trás, como quem sai do campo da lupa. Disse que a porta era de quem tinha perdido, e que a lupa ficava no bolso enquanto a conversa não pedisse prova.
 

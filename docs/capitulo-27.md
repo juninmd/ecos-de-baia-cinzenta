@@ -1,21 +1,21 @@
 ---
 image: /capitulo_27.jpg
-Personagens Presentes: Gabriel "Gabo" Moretti, Dante Moretti (corpo e voz atribuída), Valéria "Val" Cruz, Elena Moretti, Aria (módulo no deck), Gamemaster (voz)
+Personagens Presentes: Gabriel "Gabo" Moretti, Dante Moretti (corpo e voz atribuída), Valéria "Val" Cruz, Lívia Moretti, Aria (módulo no deck), Gamemaster (voz)
 Localização: "Torre Aeterna, nível 100 — núcleo clínico e sala de servidores"
 ---
 # Capítulo 27: O Filho Sacrifica o Pai
 
 A primeira torre de defesa atirou antes de Valéria alcançar o console.
 
-O impacto a virou de lado. Ela caiu sobre o braço direito e levou a mão esquerda ao ombro atingido. Quando Gabo tentou sair de trás do rack, Elena o prendeu pelo casaco. Outra descarga abriu um sulco no metal à altura da cabeça dele.
+O impacto a virou de lado. Ela caiu sobre o braço direito e levou a mão esquerda ao ombro atingido. Quando Gabo tentou sair de trás do rack, Lívia o prendeu pelo casaco. Outra descarga abriu um sulco no metal à altura da cabeça dele.
 
 — Val!
 
 Ela respondeu. Conseguiu se arrastar para trás da base do console, deixando sangue no piso. O movimento da mão direita ainda existia; levantar o braço é que lhe arrancava o ar.
 
-— Duas na pistola — disse Elena. — Duas na Caronte.
+— Duas na pistola — disse Lívia. — Duas na Caronte.
 
-Gabo apontou a articulação que precisava girar para acompanhar Valéria. Elena apoiou a escopeta no rack e disparou. O primeiro tiro quebrou parte da carenagem. O segundo arrancou a torre da posição; ela tombou e continuou soltando faíscas no próprio suporte.
+Gabo apontou a articulação que precisava girar para acompanhar Valéria. Lívia apoiou a escopeta no rack e disparou. O primeiro tiro quebrou parte da carenagem. O segundo arrancou a torre da posição; ela tombou e continuou soltando faíscas no próprio suporte.
 
 A Caronte ficou vazia. A outra defesa, do lado do tanque, permaneceu ativa.
 
@@ -29,7 +29,7 @@ Valéria a selecionou. **AUTORIZAÇÃO INSUFICIENTE.** A permissão de manutenç
 
 — **VOCÊ DESTRÓI A ORDEM POR UM CAPRICHO SENTIMENTAL** — disse o Gamemaster. — **MILHARES MORRERÃO NO CAOS.**
 
-Elena disparou a Glock contra o conjunto óptico da defesa restante. Um tiro se perdeu na divisória; o outro fez a câmera recolher por alguns segundos. A arma ficou vazia também. Ela baixou a cabeça antes que o cano voltasse a procurar.
+Lívia disparou a Glock contra o conjunto óptico da defesa restante. Um tiro se perdeu na divisória; o outro fez a câmera recolher por alguns segundos. A arma ficou vazia também. Ela baixou a cabeça antes que o cano voltasse a procurar.
 
 Gabo atravessou o espaço durante essa pausa, quase deitado. Não levou uma arma para o tanque. Arrastou a mão coberta sobre o piso e protegeu a tipoia contra o corpo, até alcançar o abrigo da base.
 
@@ -49,7 +49,7 @@ Aria leu os rótulos disponíveis, incluindo o aviso sobre a interrupção do su
 
 — Existe desligamento manual do conjunto — disse Valéria. A voz falhou antes do resto. — Inclui a vida dele, Gabo.
 
-Elena rastejou até a lateral do tanque. A cobertura do painel tinha um fecho de emergência lacrado. Ela usou a coronha da Caronte vazia para quebrar o lacre; não bateu no vidro do paciente nem deixou Gabo fazê-lo com o braço ferido.
+Lívia rastejou até a lateral do tanque. A cobertura do painel tinha um fecho de emergência lacrado. Ela usou a coronha da Caronte vazia para quebrar o lacre; não bateu no vidro do paciente nem deixou Gabo fazê-lo com o braço ferido.
 
 — Você entendeu o que está ali? — perguntou.
 
@@ -71,13 +71,13 @@ Valéria virou a tela para tentar acompanhar. O monitor e o alto-falante pertenc
 
 — Eu não quero morrer de novo, Gabriel. Aqui eu vejo seus passos. Tenho orgulho de você. Se desligar, fica o silêncio.
 
-Elena ficou com a mão sobre o fecho aberto. Não disse que era só uma máquina. Também não disse que o paciente estava pedindo de forma livre por aquele canal.
+Lívia ficou com a mão sobre o fecho aberto. Não disse que era só uma máquina. Também não disse que o paciente estava pedindo de forma livre por aquele canal.
 
 Gabo se lembrou das mãos do pai fechando o coldre, do relógio batendo no botão do sobretudo quando ele se inclinava para falar baixo. O homem que lhe ensinara hapkido aos dez anos sabia esperar que uma criança errasse o movimento sem rir dela.
 
 O rosto diante dele podia não conseguir esperar mais nada. Ou podia estar ouvindo o filho decidir o que fazer com a única vida que lhe restara. Gabo não encontraria uma resposta limpa a tempo de salvá-los.
 
-Do outro lado do tanque, Valéria perdeu o apoio e gemeu. A descarga seguinte atingiu a borda da base do console. Elena puxou o corpo dela para o recuo, comprimindo o tecido sobre o ombro com a mão livre.
+Do outro lado do tanque, Valéria perdeu o apoio e gemeu. A descarga seguinte atingiu a borda da base do console. Lívia puxou o corpo dela para o recuo, comprimindo o tecido sobre o ombro com a mão livre.
 
 — Eu te amo, meu filho. Não me mate.
 
@@ -99,13 +99,13 @@ A voz se rompeu num grito. Os indicadores caíram em tempos diferentes. Gabo fic
 
 A defesa restante travou. O motor do rack perdeu o zumbido contínuo e passou a intervalos até parar. A alimentação principal da sala caiu; uma faixa vermelha de emergência acendeu sobre a porta. Outros setores não apareciam naquela tela.
 
-Valéria retirou o cabo e guardou o deck com o módulo de Aria. Elena manteve a pressão no ombro dela. O adaptador deixou de receber energia do console; os dois aparelhos continuavam fisicamente com o grupo.
+Valéria retirou o cabo e guardou o deck com o módulo de Aria. Lívia manteve a pressão no ombro dela. O adaptador deixou de receber energia do console; os dois aparelhos continuavam fisicamente com o grupo.
 
 No tanque, a cabeça de Dante cedeu sobre o apoio. Os tubos seguraram o corpo. Não afundou nem desapareceu; continuou diante de Gabo, com o bigode aparado e a mão onde ninguém mais lhe pediria que a colocasse.
 
 Gabo se sentou no piso. Fora do vidro, não havia exame que pudesse fazer, nem como substituir o circuito interrompido. A voz cessara. A curva que ele procurava não voltava.
 
-Elena chamou seu nome. Ele não a ouviu na primeira vez.
+Lívia chamou seu nome. Ele não a ouviu na primeira vez.
 
 A etiqueta junto da mão dele continuava dizendo **SUPORTE À VIDA**.
 

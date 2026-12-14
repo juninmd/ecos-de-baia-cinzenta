@@ -48,7 +48,7 @@ Escrevi o relato inteiro. Não usei adjetivos, porque ninguém precisa deles par
 
 *3. A faca de 2042, com o sangue velho da câmara fria e a etiqueta preenchida de madrugada. A estagiária que assinou o laudo viu a tinta fresca demais e calou. Tinha vinte e um anos. Eu contei com o silêncio dela, e ela me deu.*
 
-*4. O nome de Elena. Usei sem lhe contar. Ela sabia disso quando escreveu a carta, e ainda assim pagou a conta por mim, no galpão, com as duas mãos.*
+*4. O nome de Lívia. Usei sem lhe contar. Ela sabia disso quando escreveu a carta, e ainda assim pagou a conta por mim, no galpão, com as duas mãos.*
 
 *5. Helena. Não fui ao túmulo. Não fui ao lugar do cerco. Enquanto eu não fosse, ela não tinha morrido, e eu continuava com uma coisa para consertar.*
 
@@ -58,7 +58,7 @@ Ao entardecer, a Nina me esperou no portão.
 
 Ela tinha vindo a pé do Setor 9, pela estrada da serra. As botas estavam cobertas de barro vermelho até o tornozelo, e a fita laranja nas tranças tinha perdido a cor no lugar onde o suor secava. Não disse oi. Foi andando na minha frente, pela trilha atrás do galpão, até o fundo do terreno, onde a encosta de barro descia até as poças de óleo da praia morta.
 
-Os dois montes estavam ali. O de Duarte, com as pedras que o Elias tinha empilhado. O de Elena, com a terra ainda escura da chuva, sem capim, a pedra no topo com o nome escrito a caneta de bico. Quatro metros de capim cinzento entre eles.
+Os dois montes estavam ali. O de Duarte, com as pedras que o Elias tinha empilhado. O de Lívia, com a terra ainda escura da chuva, sem capim, a pedra no topo com o nome escrito a caneta de bico. Quatro metros de capim cinzento entre eles.
 
 Nina parou diante do monte do irmão. Não se ajoelhou. Ficou de pé com as mãos nos bolsos da jaqueta, que era dele e ainda grande demais para ela.
 
@@ -78,7 +78,7 @@ Ela se virou devagar. Os olhos estavam secos, e continuaram secos enquanto ela m
 
 — Então quero os outros.
 
-Olhei para a terra fresca sobre Elena. A mão esquerda, enfaixada, pesava no bolso da calça.
+Olhei para a terra fresca sobre Lívia. A mão esquerda, enfaixada, pesava no bolso da calça.
 
 — Não vou pedir perdão — falei.
 
@@ -96,7 +96,7 @@ Esperou o tempo de uma resposta que não veio, e depois falou de novo, mais baix
 
 — Bom.
 
-Ficou ali até a luz sumir atrás dos armazéns da orla. Quando voltou para o portão, não olhou para trás. Eu fiquei com o monte de Elena e com a pedra escrita a caneta de bico.
+Ficou ali até a luz sumir atrás dos armazéns da orla. Quando voltou para o portão, não olhou para trás. Eu fiquei com o monte de Lívia e com a pedra escrita a caneta de bico.
 
 No galpão, Valéria e Elias estavam na mesa de leitura, com a lâmpada de querosene acesa e o caderninho de Braga aberto sobre uma lona. As páginas estavam cobertas de colunas: letras que se repetiam a cada cinco linhas, siglas com um ponto no meio, números que não eram datas.
 

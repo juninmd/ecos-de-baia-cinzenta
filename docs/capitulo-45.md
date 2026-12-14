@@ -3,18 +3,18 @@ layout: doc
 title: "Capítulo 45: O Que Saiu do Ralo"
 description: "Dois cartuchos, cinco criaturas e uma escolha entre duas caixas. No depósito da Alfândega, Gabo descobre o que a Aeterna fazia com quem sobrava."
 image: /capitulo_45.jpg
-Personagens Presentes: Gabriel "Gabo" Moretti, Elena Moretti
+Personagens Presentes: Gabriel "Gabo" Moretti, Lívia Moretti
 Localização: "Depósito da Alfândega, Cais Três — Nível 20"
 ---
 
 # Capítulo 45: O Que Saiu do Ralo
 
 Depósito da Alfândega, Cais Três — Nível 20.
-O depósito era um labirinto de contêineres empilhados em quatro alturas, e a água tinha entrado só até o meio do primeiro nível, o que fazia daquele o lugar mais seco de Baía Cinzenta e o pior lugar do mundo. Elena prendeu o bote entre os pilares da entrada de carga. Gabo permaneceu sentado, com a perna apoiada e a Caronte sobre a borda; não atravessaria o depósito a pé. Ela seguiria pelas passarelas para buscar as caixas.
+O depósito era um labirinto de contêineres empilhados em quatro alturas, e a água tinha entrado só até o meio do primeiro nível, o que fazia daquele o lugar mais seco de Baía Cinzenta e o pior lugar do mundo. Lívia prendeu o bote entre os pilares da entrada de carga. Gabo permaneceu sentado, com a perna apoiada e a Caronte sobre a borda; não atravessaria o depósito a pé. Ela seguiria pelas passarelas para buscar as caixas.
 
 A lanterna tática dela varria o corredor entre as pilhas e não alcançava o fim. A dele estava presa no cano da *Caronte*, apontando para onde a escopeta apontava, que é como se anda quando se tem dois cartuchos e nenhuma vontade de descobrir o que há atrás da esquina. Dois cartuchos. Ele tinha checado três vezes na travessia. A quarta seria confissão.
 
-— Ali — disse Elena, baixinho. O feixe parou num contêiner marcado com uma cruz vermelha desbotada e um lacre da Alfândega. — Cruz vermelha. Suprimento médico apreendido.
+— Ali — disse Lívia, baixinho. O feixe parou num contêiner marcado com uma cruz vermelha desbotada e um lacre da Alfândega. — Cruz vermelha. Suprimento médico apreendido.
 
 — Quantos daqueles você está vendo?
 
@@ -30,7 +30,7 @@ Alguma coisa se moveu na água à frente. O movimento estava errado. Rápido dem
 
 Era humanoide. Pele cinza-lavada, sem pelo nenhum, esticada sobre uma caixa torácica larga demais. No pescoço, três fendas se abrindo e fechando com um estalo úmido a cada respiração. Os olhos eram inteiramente negros, sem esclera, e refletiam a lanterna como olho de peixe na feira.
 
-— O que é isso — sussurrou Elena.
+— O que é isso — sussurrou Lívia.
 
 A coisa sibilou. E foi aí, quando ela virou o rosto para a luz, que a noite deixou de ser uma noite de monstro.
 
@@ -43,21 +43,21 @@ Vestia restos de uma túnica de paciente. O cordão ainda tinha a etiqueta de pl
 
 — Gabo—
 
-— Eles não são bicho novo, Elena. — A voz saiu rouca. — A etiqueta parece usar o prefixo dos registros de pacientes da Aeterna. Pode ser alguém daquela ala. Não sei o que fizeram com essa pessoa.
+— Eles não são bicho novo, Lívia. — A voz saiu rouca. — A etiqueta parece usar o prefixo dos registros de pacientes da Aeterna. Pode ser alguém daquela ala. Não sei o que fizeram com essa pessoa.
 
-— E quando a água subiu... — Elena estava com a câmera na mão. Ele nem tinha visto ela sacar.
+— E quando a água subiu... — Lívia estava com a câmera na mão. Ele nem tinha visto ela sacar.
 
 — Essa pessoa sobreviveu na água.
 
-— Vou guardar a foto e o código — disse Elena. — Não sabemos ainda de onde veio.
+— Vou guardar a foto e o código — disse Lívia. — Não sabemos ainda de onde veio.
 
 O flash disparou. E, na fração de segundo em que o depósito inteiro ficou branco, Gabo lembrou do homem da Companhia de Águas tremendo no banco de trás do Cobalt, três dias antes, dizendo *aquilo foi operado*. A simulação de Val ligava a sequência das comportas ao caminho da água pelo complexo. O prefixo podia ser outra ligação; não provava de onde essas pessoas tinham saído, nem quem operara as comportas.
 
 ---
 
-Naquele momento Gabo teria dado o braço esquerdo para que a Elena Moretti fosse uma pessoa ligeiramente pior. O flash pintou o corredor inteiro de branco por um décimo de segundo, e no branco apareceram os outros. Três. Não: cinco. Agarrados na lateral dos contêineres a dois metros de altura, com os dedos enfiados nas nervuras da chapa, imóveis, na posição em que lagartixa espera mosquito. Eles estavam ali havia um tempo.
+Naquele momento Gabo teria dado o braço esquerdo para que a Lívia Moretti fosse uma pessoa ligeiramente pior. O flash pintou o corredor inteiro de branco por um décimo de segundo, e no branco apareceram os outros. Três. Não: cinco. Agarrados na lateral dos contêineres a dois metros de altura, com os dedos enfiados nas nervuras da chapa, imóveis, na posição em que lagartixa espera mosquito. Eles estavam ali havia um tempo.
 
-— Elena — disse Gabo, muito calmo. — Você fotografou.
+— Lívia — disse Gabo, muito calmo. — Você fotografou.
 
 — Eu tinha que fotografar.
 
@@ -77,11 +77,11 @@ A primeira saltou e Gabo não atirou. A criatura bateu na borda, e Gabo empurrou
 
 A segunda veio baixa, por dentro da água, e essa ele não viu chegando. Sentiu a mordida no antebraço esquerdo antes de entender que tinha alguma coisa encostada nele. Não foi uma dentada de cachorro, de fechar e soltar. Foi uma dentada de tubarão pequeno: fechou, e girou.
 
-O mundo ficou vermelho e branco por um segundo. Elena voltou ao ouvir o grito e atingiu o rosto da criatura com o gancho da amarra, permitindo que Gabo tirasse o braço. Ela soltou. Ele não olhou o braço, porque olhar o braço é como se perde tempo, e porque ele já sabia pela temperatura da manga o tamanho aproximado do problema.
+O mundo ficou vermelho e branco por um segundo. Lívia voltou ao ouvir o grito e atingiu o rosto da criatura com o gancho da amarra, permitindo que Gabo tirasse o braço. Ela soltou. Ele não olhou o braço, porque olhar o braço é como se perde tempo, e porque ele já sabia pela temperatura da manga o tamanho aproximado do problema.
 
 — **PEGA A CAIXA!**
 
-— Tem quatro! — gritou Elena, de algum lugar entre as pilhas. — Gabo, tem quatro caixas, tem insumos farmacêuticos, tem antibiótico, tem soro e material de suporte—
+— Tem quatro! — gritou Lívia, de algum lugar entre as pilhas. — Gabo, tem quatro caixas, tem insumos farmacêuticos, tem antibiótico, tem soro e material de suporte—
 
 — **QUAL É A MAIS PESADA?**
 
@@ -111,13 +111,13 @@ Porque monstro a gente atira. Monstro não fecha o círculo em volta do corpo do
 
 ---
 
-Gabo manteve o segundo cartucho. Elena voltou ao comando da porta de carga por onde tinham entrado. A corrente manual estava à vista desde a entrada. Puxou-a até a folha descer entre o bote e as criaturas.
+Gabo manteve o segundo cartucho. Lívia voltou ao comando da porta de carga por onde tinham entrado. A corrente manual estava à vista desde a entrada. Puxou-a até a folha descer entre o bote e as criaturas.
 
-Uma delas tentou passar o braço por baixo; Elena não conseguiu ver se o recolhera quando a chapa tocou a água. Gabo soltou a última amarra. Ela alcançou o motor com duas caixas protegidas na proa. Saíram antes de conferir o que tinham deixado junto da porta.
+Uma delas tentou passar o braço por baixo; Lívia não conseguiu ver se o recolhera quando a chapa tocou a água. Gabo soltou a última amarra. Ela alcançou o motor com duas caixas protegidas na proa. Saíram antes de conferir o que tinham deixado junto da porta.
 
 Passaram o portão do depósito rasgando a água. Gabo ficou deitado no fundo do bote, com o braço esquerdo apertado contra o peito, olhando o teto de zinco correr para trás. Sentia a manga colada na pele e o calor saindo dela num ritmo constante que não era bom.
 
-Elena olhou para o braço uma vez e não disse nada, e depois olhou para a frente e disse o que precisava ser dito, que é uma coisa que ela sempre soube fazer melhor que ele:
+Lívia olhou para o braço uma vez e não disse nada, e depois olhou para a frente e disse o que precisava ser dito, que é uma coisa que ela sempre soube fazer melhor que ele:
 
 — Duas caixas.
 
@@ -141,7 +141,7 @@ Atrás deles, na entrada do depósito, as coisas subiram nos contêineres para v
 
 Estavam olhando para o norte, para o outro lado da baía, onde uma luz fraca queimava sozinha no meio da água preta: um gerador a diesel no telhado de uma delegacia, aceso a noite inteira, mantendo trezentas e sete pessoas vivas e quentes. O único lugar iluminado em quinze quilômetros.
 
-— Elena. — Gabo tossiu, e o que subiu não era só água. — Acelera.
+— Lívia. — Gabo tossiu, e o que subiu não era só água. — Acelera.
 
 — Já está no máximo.
 

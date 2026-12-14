@@ -1,6 +1,6 @@
 ---
 image: /capitulo_105.jpg
-Personagens Presentes: Gabriel "Gabo" Moretti, Silas Vance ("O Jardineiro"), Roberto Miranda, Elena Moretti, Dante Moretti
+Personagens Presentes: Gabriel "Gabo" Moretti, Silas Vance ("O Jardineiro"), Roberto Miranda, Lívia Moretti, Dante Moretti
 Localização: "Zona de Exclusão Sul - O Núcleo do Berçário"
 ---
 # Capítulo 105: A Convergência
@@ -26,7 +26,7 @@ Silas Vance estava lá. Ele não parecia o monstro vegetal que as lendas do subs
 
 — Gabriel. E a intrépida Srta. Moretti. — Silas abriu os braços. — Vocês chegaram a tempo para o batizado.
 
-Elena levantou a escopeta, mas antes que pudesse mirar, algo enorme caiu do teto, pousando entre eles e Silas com um estrondo que fez a passarela tremer.
+Lívia levantou a escopeta, mas antes que pudesse mirar, algo enorme caiu do teto, pousando entre eles e Silas com um estrondo que fez a passarela tremer.
 
 Roberto Miranda. O lado esquerdo de seu corpo estava inchado, os músculos artificiais rasgando a pele sintética. O fluido quente danificara parte de seu rosto falso, deixando o crânio de metal à mostra em um sorriso permanente. Atrás dele, um cabo longo ainda o ligava à cadeira que se movera pela trilha do teto.
 
@@ -34,9 +34,9 @@ Roberto Miranda. O lado esquerdo de seu corpo estava inchado, os músculos artif
 
 — Cuidem dele! — ordenou Silas, virando as costas e digitando em um console holográfico que projetava luz azul sobre o vidro do Ventre. — A transferência começa em dois minutos.
 
-— Gabo, vai! — gritou Elena. — Eu seguro o Frankenstein!
+— Gabo, vai! — gritou Lívia. — Eu seguro o Frankenstein!
 
-Roberto avançou como um trem de carga. Elena rolou para o lado, disparando a escopeta à queima-roupa no joelho mecânico da criatura. O tiro explodiu em faíscas e fluido preto, mas Roberto apenas vacilou, girando o braço modificado em um arco mortal.
+Roberto avançou como um trem de carga. Lívia rolou para o lado, disparando a escopeta à queima-roupa no joelho mecânico da criatura. O tiro explodiu em faíscas e fluido preto, mas Roberto apenas vacilou, girando o braço modificado em um arco mortal.
 
 Gabo não olhou para trás. Ele correu — ou o mais próximo que suas pernas permitiam — em direção a Silas. O som rítmico de *clique-hiss, clique-hiss* de suas órteses marcava o tempo de sua fúria.
 
@@ -62,19 +62,19 @@ Gabo tateou o bolso. O cubo. Ele estava quente, vibrando contra sua coxa.
 
 — Não... — Gabo tentou puxá-lo, para jogá-lo longe, no abismo.
 
-Mas sua mão não obedeceu. O cubo estava *magnetizado* ou... vivo. Filamentos presos à borda do cubo tinham atravessado o forro e se enroscado no cabo do corrimão. Indicadores roxos correram até os receptores do Ventre. Elena apontou a conexão; Gabo tentou soltá-la, mas já não tinha força no ombro.
+Mas sua mão não obedeceu. O cubo estava *magnetizado* ou... vivo. Filamentos presos à borda do cubo tinham atravessado o forro e se enroscado no cabo do corrimão. Indicadores roxos correram até os receptores do Ventre. Lívia apontou a conexão; Gabo tentou soltá-la, mas já não tinha força no ombro.
 
 Atrás dele, um grito. Gabo olhou por cima do ombro.
 
-Elena estava encurralada contra o parapeito. Roberto a segurava pelo pescoço com sua garra mecânica, erguendo-a sobre o vazio.
+Lívia estava encurralada contra o parapeito. Roberto a segurava pelo pescoço com sua garra mecânica, erguendo-a sobre o vazio.
 
 — *Escolha, Gabo!* — riu Roberto. — *O pai ou ela? Você pode salvar o legado... ou quem ainda respira.*
 
-Gabo olhou para Silas, que observava o monitor de transferência atingir 80%. Depois olhou para Elena, debatendo-se, o rosto ficando roxo.
+Gabo olhou para Silas, que observava o monitor de transferência atingir 80%. Depois olhou para Lívia, debatendo-se, o rosto ficando roxo.
 
 O tempo parou. O som do mundo se reduziu ao *tump-tump* do coração de Gabo e ao zumbido elétrico do Ventre.
 
-Se ele parasse a máquina, Roberto mataria Elena. Se ele salvasse Elena, Dante renasceria — e com ele, talvez, o pesadelo da Aeterna.
+Se ele parasse a máquina, Roberto mataria Lívia. Se ele salvasse Lívia, Dante renasceria — e com ele, talvez, o pesadelo da Aeterna.
 
 "Foda-se o legado", pensou Gabo.
 
@@ -82,7 +82,7 @@ Ele abandonou Silas e se deixou cair pela rampa lateral, segurando o corrimão c
 
 O impacto jogou ambos contra o parapeito. O metal cedeu.
 
-Gabo, Elena e Roberto caíram na plataforma inferior, uma confusão de membros e metal. A garra de Roberto soltou Elena. Gabo montou sobre o ciborgue, usando o próprio peso das órteses para prender o peito da criatura.
+Gabo, Lívia e Roberto caíram na plataforma inferior, uma confusão de membros e metal. A garra de Roberto soltou Lívia. Gabo montou sobre o ciborgue, usando o próprio peso das órteses para prender o peito da criatura.
 
 — *Você é patético!* — cuspiu Roberto.
 
@@ -90,9 +90,9 @@ Gabo arrancou um tubo grosso do pescoço de Roberto. Fluido vital jorrou.
 
 — Eu sou humano — rosnou Gabo.
 
-Ele prendeu a ferramenta na junta exposta do pescoço. Elena puxou o cabo de alimentação da cadeira, ainda preso às costas de Roberto, e cortou a linha com a borda da ferramenta. Os olhos vermelhos se apagaram. Gabo manteve a pressão até parar o último movimento, enquanto Elena registrava o rosto destruído e o número do módulo. Não levariam aquela morte de volta como boato.
+Ele prendeu a ferramenta na junta exposta do pescoço. Lívia puxou o cabo de alimentação da cadeira, ainda preso às costas de Roberto, e cortou a linha com a borda da ferramenta. Os olhos vermelhos se apagaram. Gabo manteve a pressão até parar o último movimento, enquanto Lívia registrava o rosto destruído e o número do módulo. Não levariam aquela morte de volta como boato.
 
-— Gabo! A máquina! — gritou Elena, tossindo.
+— Gabo! A máquina! — gritou Lívia, tossindo.
 
 Gabo olhou para cima.
 
@@ -104,7 +104,7 @@ Um trovão silencioso sacudiu a caverna. A luz âmbar do Ventre tornou-se um bra
 
 O vidro explodiu.
 
-Fluido e estilhaços choveram sobre eles. Gabo cobriu Elena com seu corpo.
+Fluido e estilhaços choveram sobre eles. Gabo cobriu Lívia com seu corpo.
 
 Quando a poeira baixou, Silas estava de joelhos, chorando de êxtase.
 
@@ -118,7 +118,7 @@ Silas rastejou até ele.
 
 — Bem-vindo de volta, Comissário. Bem-vindo à carne.
 
-A figura olhou para Silas. Depois olhou para baixo, para Gabo e Elena.
+A figura olhou para Silas. Depois olhou para baixo, para Gabo e Lívia.
 
 Um sorriso lento, desprovido de qualquer calor humano, curvou os lábios de Dante.
 
@@ -128,8 +128,8 @@ Ele estendeu a mão para Silas. As raízes negras que permeavam a sala responder
 
 Silas gritou enquanto era drenado, sua biomassa sendo sugada para fortalecer o novo hospedeiro.
 
-— Gabo... — Elena sussurrou, agarrando o braço dele.
+— Gabo... — Lívia sussurrou, agarrando o braço dele.
 
-— A porta de manutenção — disse Gabo. — Elena, solta a trava quando eu passar.
+— A porta de manutenção — disse Gabo. — Lívia, solta a trava quando eu passar.
 
-Elena segurou a porta enquanto Gabo atravessava apoiado no corrimão. Ele puxou o pé de cabra da rampa e o cravou na trava; a folha fechou entre eles e o corpo recém-saído do tanque. Do outro lado, alguma coisa bateu uma vez. O metal começou a ceder.
+Lívia segurou a porta enquanto Gabo atravessava apoiado no corrimão. Ele puxou o pé de cabra da rampa e o cravou na trava; a folha fechou entre eles e o corpo recém-saído do tanque. Do outro lado, alguma coisa bateu uma vez. O metal começou a ceder.

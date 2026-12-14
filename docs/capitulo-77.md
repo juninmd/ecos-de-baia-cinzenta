@@ -1,6 +1,6 @@
 ---
 image: /capitulo_76.jpg
-Personagens Presentes: Gabriel "Gabo" Moretti, Elena Moretti, Beatriz "Bia" Vargas, Enzo e Sofia Rossi
+Personagens Presentes: Gabriel "Gabo" Moretti, Lívia Moretti, Beatriz "Bia" Vargas, Enzo e Sofia Rossi
 Participação em lembrança: Dante Moretti
 No presente, em cena separada: Aria e Valéria "Val" Cruz
 Localização: "Há 13 anos - Jardim Botânico de Baía Cinzenta"
@@ -14,7 +14,7 @@ Gabriel Moretti, aos 22 anos, estava parado no palco improvisado, vestindo um te
 
 Gabo ouviu na memória a voz do pai pedindo que respirasse. Não havia um homem de uniforme ao lado dele; era o jeito que encontrara de não olhar para a cadeira.
 
-Gabo tentou sorrir, mas o nervosismo o traía. Ele olhou para a congregação pequena: alguns colegas da delegacia, o casal Rossi com sua pizzaria recém-inaugurada, e Elena Moretti, que viera como amiga e testemunha de Bia. Enzo recolhia as caixas vazias da entrega; Sofia conferia as fatias para garantir que sobrasse uma para a equipe da cozinha. Ninguém da família de Bia. Eles haviam se oposto à união desde o início.
+Gabo tentou sorrir, mas o nervosismo o traía. Ele olhou para a congregação pequena: alguns colegas da delegacia, o casal Rossi com sua pizzaria recém-inaugurada, e Lívia Moretti, que viera como amiga e testemunha de Bia. Enzo recolhia as caixas vazias da entrega; Sofia conferia as fatias para garantir que sobrasse uma para a equipe da cozinha. Ninguém da família de Bia. Eles haviam se oposto à união desde o início.
 
 Três fileiras de cadeiras dobráveis ficaram vazias à esquerda, reservadas aos Vargas e nunca ocupadas. O zelador do Jardim empilhara as sobras contra a parede, e o plástico branco refletia a luz holográfica como dentes. O cheiro de terra úmida e adubo químico subia dos canteiros, e por baixo dele havia o perfume gasto do paletó emprestado, que lembrava as roupas guardadas do pai.
 
@@ -62,13 +62,13 @@ O beijo foi casto, apropriado para a ocasião, mas continha uma promessa de mais
 
 — Nada — mentiu ela, sorrindo através das lágrimas. — Só... feliz.
 
-A recepção foi simples: champanhe sintético e pizza do Rossi's. Elena ergueu uma taça e leu o brinde que Gabo escrevera usando uma frase antiga do pai.
+A recepção foi simples: champanhe sintético e pizza do Rossi's. Lívia ergueu uma taça e leu o brinde que Gabo escrevera usando uma frase antiga do pai.
 
 — Para meu filho e sua parceira. Que vocês encontrem a felicidade que esta cidade tenta roubar de todos nós.
 
-Elena dançou com Gabo e procurou Bia com o olhar; eram amigas desde os tempos difíceis no bairro.
+Lívia dançou com Gabo e procurou Bia com o olhar; eram amigas desde os tempos difíceis no bairro.
 
-— Cuide dela, Gabo — disse Elena, séria. — Ela merece alguém que a proteja desta cidade.
+— Cuide dela, Gabo — disse Lívia, séria. — Ela merece alguém que a proteja desta cidade.
 
 — Sempre — prometeu ele.
 

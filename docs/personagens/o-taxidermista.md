@@ -1,6 +1,10 @@
 <!-- markdownlint-disable MD041 -->
 
+<CharacterPortraits name="O Taxidermista" portrait="/personagens/taxidermista.png">
+
 ![O Taxidermista](/personagens/taxidermista.png)
+
+</CharacterPortraits>
 
 * **Status:** Alvo Prioritário #1 do Departamento.
 * **Nome Real:** Desconhecido (apelido policial: "O Relojoeiro").

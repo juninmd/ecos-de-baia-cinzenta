@@ -1,6 +1,6 @@
 ---
 image: /capitulo_54.jpg
-Personagens Presentes: Gabriel "Gabo" Moretti, Valéria "Val" Cruz, Marco Moretti, Elena Moretti, Dra. Nise, assistente androide
+Personagens Presentes: Gabriel "Gabo" Moretti, Valéria "Val" Cruz, Marco Moretti, Lívia Moretti, Dra. Nise, assistente androide
 Participação em imagem e lembrança: Dante Moretti
 Localização: "Cafeteria do Fim do Mundo, Distrito da Ferrugem → Porão da antiga Delegacia"
 ---
@@ -68,11 +68,11 @@ Gabo olhou para a chuva lá fora. Queria acreditar que Dante lutara dentro daque
 
 Horas depois, o esconderijo — o porão da antiga delegacia, agora convertida em base de operações da resistência — estava cheio.
 
-Elena estava lá, organizando mapas físicos sobre uma mesa de bilhar. Nise conferia a pele sob as faixas das órteses enquanto Val verificava os parâmetros pelo manual de manutenção. Valéria "Val" Cruz monitorava as frequências da polícia.
+Lívia estava lá, organizando mapas físicos sobre uma mesa de bilhar. Nise conferia a pele sob as faixas das órteses enquanto Val verificava os parâmetros pelo manual de manutenção. Valéria "Val" Cruz monitorava as frequências da polícia.
 
 — Estamos sozinhos nessa — disse Gabo, olhando para sua equipe heterogênea. — O Capitão Vilar foi afastado do comando e continua no prédio enquanto o plantão apura a negociação. A metade honesta da polícia foi demitida ou presa. Não podemos contar com reforços.
 
-— Melhor assim — disse Elena. — Menos gente para trair a gente.
+— Melhor assim — disse Lívia. — Menos gente para trair a gente.
 
 — Qual é o plano? — perguntou Val.
 
@@ -88,13 +88,13 @@ Marco Moretti. Disputava a prefeitura contra Augusto Vale, mas administrava a em
 
 O silêncio na sala foi pesado.
 
-— Seu irmão — disse Elena.
+— Seu irmão — disse Lívia.
 
 — Ele não é meu irmão — disse Gabo, a voz fria. — Suspeito que esteja ligado à operação que deixou minha mãe sem saída. Vou atrás das ordens, não tratar a suspeita como laudo. Se ele abriu aquelas comportas para esvaziar os bairros, pode querer reconstruir sobre os nossos ossos. Quero saber antes que abra outras.
 
 — Precisamos fechar as comportas — disse Val. — Mas o sistema é isolado. *Air-gapped*. Não dá pra hackear daqui.
 
-— Então vamos até lá — disse Gabo. — Val, preciso que você prepare os drones para criar uma distração cega. Elena, você vai vazar os documentos da Aeterna para a imprensa internacional assim que começarmos. Nise, preciso de estimulantes. Muitos.
+— Então vamos até lá — disse Gabo. — Val, preciso que você prepare os drones para criar uma distração cega. Lívia, você vai vazar os documentos da Aeterna para a imprensa internacional assim que começarmos. Nise, preciso de estimulantes. Muitos.
 
 — E você? — perguntou Val.
 

@@ -17,7 +17,7 @@ uma lógica que preserva seu orgulho.
 
 Em *Ecos*, o capítulo 1 planta a pasta Braga e a pressão por um culpado. Nos
 capítulos 231–232, Gabo executa Braga imobilizado apesar da alternativa de
-custódia. Ele pede publicação com seu nome; Val registra a alternativa e Elena
+custódia. Ele pede publicação com seu nome; Val registra a alternativa e Lívia
 contesta a justificativa. No 236, uma operadora reúne versões e objetos. Isso
 abre uma apuração, não prova publicação, julgamento ou punição. Semelhança de
 problema moral não demonstra influência direta.
@@ -37,12 +37,12 @@ como resolução. O resultado da apuração permanece fora do capítulo publicad
 
 ## Continuidade da responsabilidade por Éder
 
-No 35, Elena presencia a rendição e fotografa a cena; Val também testemunha.
-No 36, Elena pede registro e se dispõe a depor. No 39, publica um relato com
+No 35, Lívia presencia a rendição e fotografa a cena; Val também testemunha.
+No 36, Lívia pede registro e se dispõe a depor. No 39, publica um relato com
 testemunhas e estágio da apuração. No 86, Gabo agora reconhece essa publicação
 ao incluir Éder em sua lista, sem afirmar que ninguém anotou aqueles nomes.
 
-No 232, a conversa com Elena antecede a morte de Braga. A fala de Gabo foi
+No 232, a conversa com Lívia antecede a morte de Braga. A fala de Gabo foi
 ajustada para distinguir o que já fez e disse do assassinato que ainda pretende
 cometer. A publicação pedida não é uma sentença nem assegura que o crime futuro
 acontecerá; a escolha e seus efeitos são mostrados na sequência do capítulo.

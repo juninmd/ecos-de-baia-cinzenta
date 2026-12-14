@@ -78,7 +78,7 @@ Gabo tomou mais um gole.
 
 — Quanto tempo até tentarem tomar de volta? — perguntou ele.
 
-— Não sei. — Val virou o deck para ele. — Houve uma comunicação de suspensão da operação local da Aeterna. Não prova que o grupo inteiro acabou. Elena confirmou que entregou cópias dos documentos a jornalistas fora da cidade; ainda não temos confirmação de processo ou sentença. Anota isso em algum lugar.
+— Não sei. — Val virou o deck para ele. — Houve uma comunicação de suspensão da operação local da Aeterna. Não prova que o grupo inteiro acabou. Lívia confirmou que entregou cópias dos documentos a jornalistas fora da cidade; ainda não temos confirmação de processo ou sentença. Anota isso em algum lugar.
 
 — Eu anotei.
 
@@ -106,7 +106,7 @@ Gabo tomou o resto do café.
 
 Ele parou.
 
-— Tem uma menina de sete anos de casaco amarelo que a Elena tirou de dentro de um rio e que morreu bebendo água de chuva três dias depois. Não tem algoritmo nenhum que resolva isso. Nem para melhor, nem para pior: isso é do tipo de coisa que precisa de alguém que se importe com o nome.
+— Tem uma menina de sete anos de casaco amarelo que a Lívia tirou de dentro de um rio e que morreu bebendo água de chuva três dias depois. Não tem algoritmo nenhum que resolva isso. Nem para melhor, nem para pior: isso é do tipo de coisa que precisa de alguém que se importe com o nome.
 
 Ele olhou para o carro, lá embaixo.
 

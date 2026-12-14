@@ -27,7 +27,7 @@ automática não substitui a leitura desses desdobramentos.
 
 ## Publicação e ameaça: capítulos 226–230
 
-A rede de Elena recebe o arquivo e começa a preparar a tiragem. O índice
+A rede de Lívia recebe o arquivo e começa a preparar a tiragem. O índice
 atribui 47.311 admissões ao aval de Krell; a equipe abre 300 originais, sem
 autenticar as rubricas. No 227, Elara confronta a amostra com o registro
 físico, sem depender da memória para conferir milhares de números. No 228,
@@ -44,15 +44,15 @@ A ameaça de Braga, a custódia e o destino da publicação pedem leitura poster
 
 No 231, dois trabalhadores aceitam turnos e um abrigo admite receber Braga
 em dois dias se a estrada estiver aberta. No 232, Gabo recusa essa alternativa
-e mata o homem imobilizado; Elena e Val registram a escolha. A referência a
+e mata o homem imobilizado; Lívia e Val registram a escolha. A referência a
 Éder foi alinhada ao cenário do capítulo 35, na Avenida da Indústria.
 
 No 233, a leitura ocupa mais de um carretel; todos são identificados e
 guardados. O capítulo 233.5 já prepara a recusa de certificação retomada no
 236. No 234, a gravação da denúncia é distinta da leitura das transmissões
-de Arthur, o braço segue fraturado e a saída de Elena ocorre à noite.
+de Arthur, o braço segue fraturado e a saída de Lívia ocorre à noite.
 
-No 235, o alcance da recepção e os últimos momentos de Elena ficam restritos
+No 235, o alcance da recepção e os últimos momentos de Lívia ficam restritos
 ao que se observa ou se ouve. No 236, a inspeção da drenagem explica o retorno
 ao galpão sem garantir toda a linha; uma operadora reúne versões e objetos
 sobre Braga, sem antecipar a publicação. O tornozelo de Elias e o braço de

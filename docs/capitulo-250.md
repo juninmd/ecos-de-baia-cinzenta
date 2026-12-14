@@ -1,6 +1,6 @@
 ---
 Título: O Pai que Testemunha
-Data In-Game: Décimo primeiro dia após o enterro de Elena, tarde
+Data In-Game: Décimo primeiro dia após o enterro de Lívia, tarde
 Localização: Cine Arcádia, Setor 4
 Personagens Presentes: Gabo, Valéria, Dra. Elara Vance, Nina Duarte, Teresa Prado, Saulo Brito, Ísis Nogueira, Bio-Dante
 ---

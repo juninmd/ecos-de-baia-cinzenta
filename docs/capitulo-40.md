@@ -3,13 +3,13 @@ layout: doc
 title: "Capítulo 40: Dossiê Vance"
 description: "Sem rede, a verdade volta a ser feita de papel. E o homem que executou um rapaz rendido na semana passada precisa impedir uma multidão de linchar uma assassina."
 image: /capitulo_40.jpg
-Personagens Presentes: Gabriel "Gabo" Moretti, Dra. Elara Vance, Elena Moretti, Valéria "Val" Cruz, Capitão Jonas Vilar
+Personagens Presentes: Gabriel "Gabo" Moretti, Dra. Elara Vance, Lívia Moretti, Valéria "Val" Cruz, Capitão Jonas Vilar
 Localização: "Porão da Delegacia Central → Mansão dos Vance"
 ---
 
 # Capítulo 40: Dossiê Vance
 
-Na segunda semana após a queda, a busca pelos números de procedimento finalmente reuniu o material. Elena cruzou o registro clínico que tinham fotografado, cópias de apreensão e duas impressões de correspondência encontradas no arquivo. Conservou as folhas inteiras e anotou a origem de cada uma antes de preparar o resumo.
+Na segunda semana após a queda, a busca pelos números de procedimento finalmente reuniu o material. Lívia cruzou o registro clínico que tinham fotografado, cópias de apreensão e duas impressões de correspondência encontradas no arquivo. Conservou as folhas inteiras e anotou a origem de cada uma antes de preparar o resumo.
 
 Não havia internet para vazar documento.
 
@@ -25,9 +25,9 @@ Ela pesava seiscentos quilos, funcionava com um motor de indução que aceitava 
 
 O barulho era ensurdecedor, um bate-estaca ritmado que fazia o piso do porão vibrar, e o cheiro de tinta de impressão — solvente, óleo, alguma coisa quase de pão — grudou nas roupas de todo mundo e não saiu por uma semana.
 
-Saíram catorze mil folhas. Frente e verso, papel jornal ruim, tinta preta que borrava no polegar. O resumo do Dossiê Vance em nove parágrafos, porque a Elena brigou até conseguir cortar de vinte e dois para nove.
+Saíram catorze mil folhas. Frente e verso, papel jornal ruim, tinta preta que borrava no polegar. O resumo do Dossiê Vance em nove parágrafos, porque a Lívia brigou até conseguir cortar de vinte e dois para nove.
 
-Fotos dos experimentos, granuladas na retícula grossa. Em folha separada, Elena incluiu o relato de Éder, com as testemunhas e o estágio da apuração. Gabo não autorizava o que podia ser dito sobre ele.
+Fotos dos experimentos, granuladas na retícula grossa. Em folha separada, Lívia incluiu o relato de Éder, com as testemunhas e o estágio da apuração. Gabo não autorizava o que podia ser dito sobre ele.
 
 A planilha. Aquela que dizia, em três colunas, quanto custava manter um "sujeito de estudo" vivo, quanto rendia processá-lo, e a diferença.
 
@@ -125,7 +125,7 @@ A porta bateu.
 
 ---
 
-— Acabou, Gabo — disse Elena, tocando o ombro dele.
+— Acabou, Gabo — disse Lívia, tocando o ombro dele.
 
 — A Vance caiu. — Ele olhou o jardim destruído, as tochas apagando na chuva, as quatro mil pessoas se dispersando devagar e sem saber o que fazer com o resto do dia. — A Aeterna é maior que ela. Isso aqui não foi a queda de nada. Foi a demissão de uma diretora.
 

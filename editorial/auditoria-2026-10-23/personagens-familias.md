@@ -22,7 +22,7 @@ O [50](../../docs/capitulo-50.md) lhe dá trabalho de sobrevivência, cuidado e 
 
 ## Helena Moretti
 
-Viva na abertura; o Colar de Sol já pertence a Gabo antes do primeiro caso. O [50](../../docs/capitulo-50.md) organiza cerco, perda de energia/gelo e morte no dia 12, vista pela trajetória de Clara. A coerência é sustentada pela contabilidade do cuidado; não se confunde com o pingente recebido de Elena em 235. Melhoria: preservar detalhes de vida e decisões fora da função de mãe perdida; a pouca fala direta limita uma avaliação ampla de voz.
+Viva na abertura; o Colar de Sol já pertence a Gabo antes do primeiro caso. O [50](../../docs/capitulo-50.md) organiza cerco, perda de energia/gelo e morte no dia 12, vista pela trajetória de Clara. A coerência é sustentada pela contabilidade do cuidado; não se confunde com o pingente recebido de Lívia em 235. Melhoria: preservar detalhes de vida e decisões fora da função de mãe perdida; a pouca fala direta limita uma avaliação ampla de voz.
 
 ## Beatriz “Bia” Vargas
 

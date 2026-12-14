@@ -1,7 +1,7 @@
 ---
 image: /capitulo_248.jpg
 Título: A Pasta Dois-Zero-Zero-Dois
-Data In-Game: Nono dia após o enterro de Elena, tarde
+Data In-Game: Nono dia após o enterro de Lívia, tarde
 Localização: Cine Arcádia, Setor 4
 Personagens Presentes: Gabo, Valéria, Capitão Jonas Vilar, Ísis Nogueira, Nina Duarte, Teresa Prado, Saulo Brito
 ---

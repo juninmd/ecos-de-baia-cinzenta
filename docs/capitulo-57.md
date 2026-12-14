@@ -1,7 +1,7 @@
 ---
 layout: doc
 title: "Capítulo 57: O Preço do Amanhã"
-description: "Sete semanas de reparos e mudanças de refúgio levam ao dia noventa e cinco do Dilúvio. Elena sai com documentos. A data do protocolo anterior às comportas orienta a investigação, sem autenticar toda a hipótese."
+description: "Sete semanas de reparos e mudanças de refúgio levam ao dia noventa e cinco do Dilúvio. Lívia sai com documentos. A data do protocolo anterior às comportas orienta a investigação, sem autenticar toda a hipótese."
 image: /capitulo_57.jpg
 Personagens Presentes: Gabriel "Gabo" Moretti, Aria
 Localização: "Posto de gasolina abandonado, Zona Industrial"
@@ -10,7 +10,7 @@ Localização: "Posto de gasolina abandonado, Zona Industrial"
 # Capítulo 57: O Preço do Amanhã
 
 Dia 95 do Dilúvio.
-Sete semanas tinham passado desde a oferta de Isadora. Duas mudanças de refúgio, sessões de fisioterapia interrompidas por falta de transporte, baterias emprestadas para sustentar o que ainda respondia nas órteses. Gabo continuava dependendo de ajuda para as transferências; aprender a administrar a limitação não era curar a coluna. Elena usara o intervalo para reunir provas com outras fontes e preparar a saída. Agora levaria o que tinham conseguido manter fora dos servidores.
+Sete semanas tinham passado desde a oferta de Isadora. Duas mudanças de refúgio, sessões de fisioterapia interrompidas por falta de transporte, baterias emprestadas para sustentar o que ainda respondia nas órteses. Gabo continuava dependendo de ajuda para as transferências; aprender a administrar a limitação não era curar a coluna. Lívia usara o intervalo para reunir provas com outras fontes e preparar a saída. Agora levaria o que tinham conseguido manter fora dos servidores.
 
 A chuva tinha mudado.
 
@@ -24,7 +24,7 @@ Na outra mão, um papel amassado. Letra cursiva, inclinada para a direita, com o
 >
 > *Cuide de você. Sua mãe se foi durante o Dilúvio, mas a culpa não precisa te levar junto.*
 >
-> *E, por favor: tenta não morrer. — Elena.*
+> *E, por favor: tenta não morrer. — Lívia.*
 
 Ela tinha ido no comboio das quatro da manhã, misturada aos que vendiam tudo o que tinham por um lugar num caminhão de carga rumo às Terras Altas.
 

@@ -3,7 +3,7 @@ layout: doc
 title: "Capítulo 44: Água Negra"
 description: "O Dilúvio não foi só água. Gabo descobre que a enchente foi rota de entrega, e paga por isso com a menina do casaco amarelo."
 image: /cenas/capitulo_44/cena_1.jpg
-Personagens Presentes: Gabriel "Gabo" Moretti, Elena Moretti, Valéria "Val" Cruz, Dra. Nise, Clara Moretti, Capitão Jonas Vilar
+Personagens Presentes: Gabriel "Gabo" Moretti, Lívia Moretti, Valéria "Val" Cruz, Dra. Nise, Clara Moretti, Capitão Jonas Vilar
 Localização: "Delegacia Central do Setor 4, terceiro dia de chuva"
 ---
 
@@ -84,15 +84,15 @@ Gabo só ficou sabendo do nome ali, no terceiro dia, quando Clara escreveu com c
 
 Era a mesma menina. O casaco estava pendurado num prego atrás da porta, secando havia três dias, grande demais para ela então e grande demais para ela agora.
 
-Elena estava sentada no chão, ao lado do colchão, com as costas curvadas e a câmera analógica largada a um metro de distância, virada para baixo. Ela não fotografou nada. Ficou segurando a mão da criança com as duas mãos, como quem segura um passarinho, e falando baixo uma coisa que Gabo não ouviu e não quis ouvir.
+Lívia estava sentada no chão, ao lado do colchão, com as costas curvadas e a câmera analógica largada a um metro de distância, virada para baixo. Ela não fotografou nada. Ficou segurando a mão da criança com as duas mãos, como quem segura um passarinho, e falando baixo uma coisa que Gabo não ouviu e não quis ouvir.
 
 Duda morreu às quatro e dez da tarde, sem barulho, do jeito que as crianças fazem essas coisas.
 
 Gabo tinha visto duzentos corpos. Tinha carregado alguns. Tinha aprendido, aos vinte e seis anos, a olhar cadáver como quem olha uma peça de um problema, e essa foi a única coisa que a profissão lhe deu de graça. Não funcionou daquela vez.
 
-Porque ele estava lá quando a Elena pulou. Ele lembrava dos vinte segundos, e lembrava do que tinha passado pela cabeça dele durante os vinte segundos, e agora a conta chegava com uma clareza obscena: a Elena tinha entrado num rio para tirar aquela menina da água, e a água tinha ficado com ela assim mesmo. Tinha só levado três dias a mais para cobrar.
+Porque ele estava lá quando a Lívia pulou. Ele lembrava dos vinte segundos, e lembrava do que tinha passado pela cabeça dele durante os vinte segundos, e agora a conta chegava com uma clareza obscena: a Lívia tinha entrado num rio para tirar aquela menina da água, e a água tinha ficado com ela assim mesmo. Tinha só levado três dias a mais para cobrar.
 
-Elena não chorou. Ela soltou a mão da criança, se levantou, dobrou o casaco amarelo com um cuidado horrível de assistir e o colocou embaixo do braço.
+Lívia não chorou. Ela soltou a mão da criança, se levantou, dobrou o casaco amarelo com um cuidado horrível de assistir e o colocou embaixo do braço.
 
 — Você vai me arrumar o que a Nise pediu — ela disse.
 
@@ -126,17 +126,17 @@ Jonas endureceu o queixo e assentiu uma vez.
 
 — Tragam o que a Nise conseguir usar da requisição. Eu seguro as pontas.
 
-Gabo checou a *Caronte* no caminho para a escada. Dois cartuchos. Ele não disse isso para a Elena.
+Gabo checou a *Caronte* no caminho para a escada. Dois cartuchos. Ele não disse isso para a Lívia.
 
 ---
 
 O bote inflável confiscado estava amarrado na escadaria da entrada, e a escadaria da entrada era o cais agora.
 
-O motor de popa tossiu, engasgou, cuspiu fumaça azul e pegou. Elena sentou na proa com a lanterna e o casaco amarelo dobrado dentro da jaqueta, contra o corpo, porque de alguma forma aquilo ia junto.
+O motor de popa tossiu, engasgou, cuspiu fumaça azul e pegou. Lívia sentou na proa com a lanterna e o casaco amarelo dobrado dentro da jaqueta, contra o corpo, porque de alguma forma aquilo ia junto.
 
 Eles saíram para o que tinha sido a Avenida da Indústria. Placas de rua saindo da superfície como lápides mal enterradas. Um semáforo ainda funcionando debaixo d'água, piscando amarelo para ninguém, tingindo dois metros de líquido negro a cada segundo.
 
-— Gabo. — Elena não se virou. — Quando a gente descobrir quem operou aquelas comportas.
+— Gabo. — Lívia não se virou. — Quando a gente descobrir quem operou aquelas comportas.
 
 — Eu sei.
 

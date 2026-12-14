@@ -1,6 +1,6 @@
 ---
 image: /capitulo_107.jpg
-Personagens Presentes: Gabriel "Gabo" Moretti, Dante Moretti, Capitão Jonas Vilar, Elena Moretti, Dra. Nise, Inspetor Rangel
+Personagens Presentes: Gabriel "Gabo" Moretti, Dante Moretti, Capitão Jonas Vilar, Lívia Moretti, Dra. Nise, Inspetor Rangel
 Localização: "Delegacia da Biblioteca - Zona Neutra"
 ---
 # Capítulo 107: O Silêncio de Concreto
@@ -10,7 +10,7 @@ O Cobalt esperava onde Gabo o tinha deixado, duas quadras acima do bueiro. A via
 
 Dante Moretti não disse uma palavra. Ele apenas observava a cidade passando pela janela suja. Seus olhos, agora inseridos em um corpo biológico jovem e forte, capturavam cada detalhe: os prédios desmoronados, as fogueiras dos sem-teto, as barricadas da resistência. Não havia julgamento em seu olhar, apenas processamento.
 
-Ao lado dele, Elena segurava a escopeta no colo, o cano apontado para a porta. Ela não confiava nele. Gabo a via pelo retrovisor, a tensão em seus ombros. Ela sabia, assim como ele, que não estavam transportando um resgatado. Estavam transportando uma ogiva nuclear com consciência.
+Ao lado dele, Lívia segurava a escopeta no colo, o cano apontado para a porta. Ela não confiava nele. Gabo a via pelo retrovisor, a tensão em seus ombros. Ela sabia, assim como ele, que não estavam transportando um resgatado. Estavam transportando uma ogiva nuclear com consciência.
 
 Quando pararam em frente à antiga Biblioteca Municipal, agora convertida em Delegacia Central, a alvorada já havia dado lugar a uma manhã cinzenta e úmida.
 
@@ -18,7 +18,7 @@ Quando pararam em frente à antiga Biblioteca Municipal, agora convertida em Del
 
 Ele tentou sair do carro, mas a perna direita falhou. A velha órtese que ele improvisara com peças de sucata rangeu e travou, enviando uma pontada de dor pela espinha que fez a cicatriz em forma de raiz negra em seu braço — a marca da infecção Gênesis — latejar em simpatia. Ele praguejou, batendo no suporte de metal.
 
-Antes que Elena pudesse se mover, a porta traseira se abriu. Dante saiu. Ele caminhou até a porta do motorista e, com uma gentileza perturbadora, ofereceu a mão a Gabo.
+Antes que Lívia pudesse se mover, a porta traseira se abriu. Dante saiu. Ele caminhou até a porta do motorista e, com uma gentileza perturbadora, ofereceu a mão a Gabo.
 
 — A haste passiva do joelho está visivelmente desalinhada, Gabriel — disse Dante. — Posso medir antes que force outra vez.
 
@@ -43,7 +43,7 @@ O rádio no peito do guarda chiou. Uma estática alta, seguida por uma voz clara
 "Protocolo de Reconhecimento: Código Zero-Um. Acesso Concedido. Bem-vindo, Comissário."
 Os guardas recuaram, pálidos, olhando de Dante para o rádio.
 
-— O que foi isso? — sussurrou Elena.
+— O que foi isso? — sussurrou Lívia.
 
 Dante apenas sorriu, um leve repuxar nos lábios.
 
@@ -73,7 +73,7 @@ Vilar deu um passo à frente, o rosto vermelho de choque e raiva.
 
 — Dante? É você? Mas... você estava morto. Nós... o enterro...
 
-— A morte é uma ineficiência biológica que foi corrigida — cortou Dante. Ele caminhou em direção à sala do Comissário. — Convoque os líderes de setor. Rangel, quero os relatórios de todas as ocorrências das últimas 48 horas. Elena, preciso dos códigos de transmissão da antiga torre de rádio da Aeterna.
+— A morte é uma ineficiência biológica que foi corrigida — cortou Dante. Ele caminhou em direção à sala do Comissário. — Convoque os líderes de setor. Rangel, quero os relatórios de todas as ocorrências das últimas 48 horas. Lívia, preciso dos códigos de transmissão da antiga torre de rádio da Aeterna.
 
 — Ei! — Gabo mancou até ele, agarrando-o pelo braço. O músculo sob o macacão de Dante era duro como pedra. — Você não pode simplesmente entrar aqui e dar ordens. Vilar é o chefe de polícia. Você é... você é um fantasma em um corpo roubado.
 
@@ -91,7 +91,7 @@ Rangel soltou um grito quando sua máquina de escrever elétrica (que ele jurava
 
 Dante entrou no escritório do Comissário e a porta se fechou atrás dele.
 
-Gabo olhou para Elena, depois para Vilar. O medo nos olhos do velho Capitão era algo que Gabo nunca tinha visto, nem mesmo quando enfrentaram o Taxidermista.
+Gabo olhou para Lívia, depois para Vilar. O medo nos olhos do velho Capitão era algo que Gabo nunca tinha visto, nem mesmo quando enfrentaram o Taxidermista.
 
 — O que nós fizemos? — perguntou Vilar, a voz trêmula.
 

@@ -1,13 +1,13 @@
 ---
 image: /capitulo_52.jpg
-Personagens Presentes: Gabriel "Gabo" Moretti, Capitão Jonas Vilar, Roberto Miranda, Marco Moretti, Helena Moretti, Elena Moretti
+Personagens Presentes: Gabriel "Gabo" Moretti, Capitão Jonas Vilar, Roberto Miranda, Marco Moretti, Helena Moretti, Lívia Moretti
 Localização: "Beco atrás de clínica clandestina, Distrito da Névoa"
 ---
 # Capítulo 52: Mãos Limpas
 
 A chuva ácida de Baía Cinzenta tem o hábito de lavar as evidências, mas aquele corpo estava estranhamente imaculado.
 
-No quadragésimo quarto dia do Dilúvio, Elena ajudou Gabo a descer do Cobalt. Nise autorizara apenas deslocamentos assistidos com órteses e apoio depois da estabilização; aquilo não era alta. Suas botas tocaram a lama oleosa do beco atrás de uma clínica clandestina no Distrito da Névoa. Jonas Vilar já estava lá, segurando um guarda-chuva preto e fumando um charuto barato que lutava para permanecer aceso.
+No quadragésimo quarto dia do Dilúvio, Lívia ajudou Gabo a descer do Cobalt. Nise autorizara apenas deslocamentos assistidos com órteses e apoio depois da estabilização; aquilo não era alta. Suas botas tocaram a lama oleosa do beco atrás de uma clínica clandestina no Distrito da Névoa. Jonas Vilar já estava lá, segurando um guarda-chuva preto e fumando um charuto barato que lutava para permanecer aceso.
 
 — Você devia estar de repouso, Gabo — disse Vilar, sem olhar para ele. — Aquela queda na Torre quase te quebrou ao meio.
 
@@ -81,7 +81,7 @@ Gabo voltou para o carro. A chuva parecia mais fria agora. Ele não conseguia ti
 
 Ele guardou a moeda num saco plástico antes que Vilar pudesse reclamar da cadeia de custódia que os dois tinham acabado de perder. O metal ainda estava morno, e não era do corpo. Era de bolso. A temperatura podia vir do corpo, de um bolso ou do ambiente. Sem preservar o horário e comparar as condições, ele não podia saber quanto tempo alguém esperara ali.
 
-Elena ligou o motor do Cobalt.
+Lívia ligou o motor do Cobalt.
 
 — Val — disse ele para o painel.
 
@@ -111,7 +111,7 @@ Gabo ficou muito tempo sem respirar. O som da chuva sumiu, e o bater do limpador
 
 — Helena Moretti. Endereço registrado: Rua Vinte e Dois, 402, Setor 7. Óbito registrado pelo Sindicato dos Barqueiros no dia seguinte. Motivo relatado na ficha: coma diabético sem atendimento. A ficha do barqueiro não é um laudo médico.
 
-Gabo socou o painel com a mão livre. Elena segurou o volante quando ele tornou a golpear. Ele não gritou. A dor era grande demais para som. Era um buraco negro que engolia tudo.
+Gabo socou o painel com a mão livre. Lívia segurou o volante quando ele tornou a golpear. Ele não gritou. A dor era grande demais para som. Era um buraco negro que engolia tudo.
 
 Sua mãe estava morta. Ele sabia disso desde o porão, pelo rosto da Val, no dia em que acordou. O que ele não sabia era o nome do homem que tinha dito não — e um nome era uma coisa que ele podia usar.
 
@@ -123,7 +123,7 @@ Clara. Sua irmãzinha.
 
 - O contrato é de vinte e três mil, assinado quatro dias antes da sua mãe morrer, num coletor que subiu até o apartamento com o anel norte fechado, e a garantia não é imóvel, não é carro, não é nada que se possa penhorar. É a assinatura biológica dela. Gabo, se ela não pagou, esses homens não cobram em dinheiro.
 
-Gabo pediu a Elena que seguisse até o endereço registrado, sem esperar que a notícia melhorasse. Os pneus cantaram no asfalto molhado.
+Gabo pediu a Lívia que seguisse até o endereço registrado, sem esperar que a notícia melhorasse. Os pneus cantaram no asfalto molhado.
 
 — Me dê a localização desse Dourado. Agora.
 

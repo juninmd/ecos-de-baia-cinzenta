@@ -1,6 +1,10 @@
 <!-- markdownlint-disable MD041 -->
 
+<CharacterPortraits name="Valéria &quot;Val&quot; Cruz" portrait="/personagens/val.png">
+
 ![Valéria "Val" Cruz](/personagens/val.png)
+
+</CharacterPortraits>
 
 * **Idade:** 28 anos
 * **Altura:** 1,60 m
@@ -16,8 +20,8 @@
 * **Cargo / ocupação:** Ex-detetive da DPBC com especialidade em crimes cibernéticos e redes; depois, investigadora e analista de redes na resistência. Não é apresentada como perita oficial.
 * **Função:** Investigação criminal e análise de redes.
 
-* **Relação com Elena:** As duas trabalham de maneiras diferentes e nem sempre concordam. Elena socorre Valéria no capítulo 27; no 36, ambas contestam o tiro de Gabo. No 240, Val reconhece a ausência da jornalista como luto.
-* **Relação com Gabo:** Parceira e amiga, Valéria cuida dele sem aceitar que a proteção dê a qualquer um direito de decidir pelo outro. O vínculo não depende de uma disputa romântica com Elena.
+* **Relação com Lívia:** As duas trabalham de maneiras diferentes e nem sempre concordam. Lívia socorre Valéria no capítulo 27; no 36, ambas contestam o tiro de Gabo. No 240, Val reconhece a ausência da jornalista como luto.
+* **Relação com Gabo:** Parceira e amiga, Valéria cuida dele sem aceitar que a proteção dê a qualquer um direito de decidir pelo outro. O vínculo não depende de uma disputa romântica com Lívia.
 
 ### Linha do Tempo e Evolução Visual
 
@@ -29,7 +33,7 @@
 * **Capítulos 178-222:** Alterna afeto, sarcasmo e contenção; olhos prateados e LEDs azuis. Apoios mecânicos não curam a mão.
 * **Capítulos 223-226:** Mantém contenção estável; encontra módulo de restauração compatível, sem garantia de resultado. Pede uma ordem para transferir a decisão; Gabo recusa. A escolha sobre a própria mente continua dela. Plano de sacrifício 226 é revisto ao encontrar uma peça que possa ficar na comporta.
 * **Capítulo 227:** Leva o módulo sem utilizá-lo. Sua decisão não fica condicionada a prazo dado por Gabo.
-* **Capítulos 228-240:** Conserva autonomia, memória e critérios morais; exige registro da alternativa recusada por Gabo 235. Reconhece a espera por Elena como luto 240; isso não constitui reparo clínico nem restauração completa.
+* **Capítulos 228-240:** Conserva autonomia, memória e critérios morais; exige registro da alternativa recusada por Gabo 235. Reconhece a espera por Lívia como luto 240; isso não constitui reparo clínico nem restauração completa.
 * **Capítulo 253:** Abre a caixa do módulo de restauração e o usa na mão esquerda, por decisão própria; Nise avisa que pode devolver só a dor. O nervo volta como dor, do pulso ao ombro. Ela fecha os dedos sobre a camisa de Vilar morto, com força e sem destreza.
 * **Capítulo 256:** Sente o frio do portão da viúva com a mão esquerda. Fica de costas para a casa, como testemunha do lado de fora.
 * **Atualidade (após 256):** Mão esquerda com sensibilidade de frio e dor desde 253; destreza fina e força não declaradas.

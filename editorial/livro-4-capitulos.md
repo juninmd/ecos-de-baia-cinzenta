@@ -1,11 +1,11 @@
 # Livro 4 — beats, estado de entrada e de saída
 
 > Complementa `plano-livro-4-contraditorio.md`. Quem escreve segue os beats, pode inventar texturas, não pode contradizer estados de saída nem fatos de elenco.
-> Dias contados a partir do enterro de Elena (dia 0 = 7.ª tarde na Velha Baía). Mês: dezembro de 2056.
+> Dias contados a partir do enterro de Lívia (dia 0 = 7.ª tarde na Velha Baía). Mês: dezembro de 2056.
 
 ## Elenco e fatos fixos
 
-- **Gabo** — 35. Braço direito fraturado na tipoia (armação removida). Mão esquerda enfaixada. Joelho com órtese. Ouvido esquerdo ruim. Leva no pescoço o Colar de Sol e o pingente de Elena. Não fuma.
+- **Gabo** — 35. Braço direito fraturado na tipoia (armação removida). Mão esquerda enfaixada. Joelho com órtese. Ouvido esquerdo ruim. Leva no pescoço o Colar de Sol e o pingente de Lívia. Não fuma.
 - **Valéria "Val" Cruz** — 28. Bob assimétrico, LEDs azuis, olhos prateados. Mão esquerda sem sensibilidade (luva atuada dá preensão grosseira). Tem o módulo de restauração, ainda lacrado, e o disco da coronha (cópia de trabalho + original lacrado).
 - **Elias** — 38. Drenagem. Tornozelo ruim. Opera rádio e mapa de rotas. Podia ter ido embora e ficou.
 - **Dra. Elara Vance** — 66, aparência 45, cadeira de rodas. Audita e lê as fitas de Arthur.
@@ -15,7 +15,7 @@
 - **Dra. Nise** — medicina legal; atende com o que tem.
 - **Bio-Dante** — cópia em biohost de aparência rejuvenescida (quarenta e poucos; consulte docs/personagens/bio-dante.md). Foi deixado vivo no chão da operação (caps. 120-121) sem resgate confirmado; cap. 126 deixa aberto quem chegou até ele. Afeto limitado, projeto autoritário. Não sabe o que ninguém lhe contou. Está a bordo do iate de Krell (plantio em 231: pulso 902.4).
 - **Viktor Krell** — 50. Poder estrutural, não onisciência.
-- **Elena Moretti** — morta, enterrada ao lado de Duarte atrás do galpão. Jaqueta verde-oliva; o pingente de latão com Gabo.
+- **Lívia Moretti** — morta, enterrada ao lado de Duarte atrás do galpão. Jaqueta verde-oliva; o pingente de latão com Gabo.
 
 ### Elenco novo (veja os dossiês em `docs/personagens/`)
 
@@ -37,17 +37,17 @@
 
 ## 231 — O Número que Falta (inserido no Livro 3, entre "O Grupo de Controle" e "O Homem no Portão")
 
-Entrada: dia 3 dos sete dias na Velha Baía; Elena viva, imprimindo; o 001 aparece duas vezes e o 002 falta.
-Beats: Val lê o rastro de lápis nas capas de caixa com luz rasante. Elias acha, no livro-caixa da drenagem do prédio do Arquivo, a baixa "Pasta E-002 retirada para Residência Executiva — V.K. 2049". Resto de aba de ficha: "…OGUEIRA, R. / CONSENT.: SIM / ASS." com letra de professora. Elara: em 001 ninguém assinou; em 002 os pais assinaram. Isso muda o que o 002 vale para Krell: escudo. Val registra um pulso periódico no receptor (902.4), o mesmo número que Gabo viu na tela dela no cap. 124; nenhum dos dois diz de quem é. Gabo pede a Elena que não publique nada sobre o 002 antes de a lupa aguentar; Elena aceita ("Só publico o que a lupa aguenta").
+Entrada: dia 3 dos sete dias na Velha Baía; Lívia viva, imprimindo; o 001 aparece duas vezes e o 002 falta.
+Beats: Val lê o rastro de lápis nas capas de caixa com luz rasante. Elias acha, no livro-caixa da drenagem do prédio do Arquivo, a baixa "Pasta E-002 retirada para Residência Executiva — V.K. 2049". Resto de aba de ficha: "…OGUEIRA, R. / CONSENT.: SIM / ASS." com letra de professora. Elara: em 001 ninguém assinou; em 002 os pais assinaram. Isso muda o que o 002 vale para Krell: escudo. Val registra um pulso periódico no receptor (902.4), o mesmo número que Gabo viu na tela dela no cap. 124; nenhum dos dois diz de quem é. Gabo pede a Lívia que não publique nada sobre o 002 antes de a lupa aguentar; Lívia aceita ("Só publico o que a lupa aguenta").
 Saída: noite; a lacuna da pasta no estante "arrumada para sair": quem tirou guardou, não destruiu. D5: imagem do vazio com contorno de poeira + o pulso que Val anota num papel e dobra.
 Plantio: 902.4, E-002, Nogueira, consentimento assinado.
 
 ## 241 — A Chave do Bolso
 
-Entrada: dia 1. Gabo voltou à prensa. Val guardou a jaqueta de Elena antes do enterro.
+Entrada: dia 1. Gabo voltou à prensa. Val guardou a jaqueta de Lívia antes do enterro.
 Beats: Val entrega a jaqueta; Gabo não consegue tocar; Clara chega com o caminhão de Setor 9 e assume o volante. Agência dos Correios de Setor 9, caixa 217. Três envelopes: carta pessoal a Gabo ("Eu te amei quando você era insuportável. Isso não é perdão."); a **Carta de Fé Pública** (nove artigos; o primeiro réu é "quem matou Braga, porque eu o amo e, se o tribunal não puder com ele, não pode com ninguém"; sugere Tê Prado para presidir; impede Marco e Clara de integrar a Mesa; indica "a perita I. Nogueira, que me escreveu"); chave de um depósito de papel. Clara e Gabo discutem quem é o filho que ficou.
 Saída: Gabo assina a Carta com o polegar esquerdo, na ponta que escapa da atadura. D5: mancha de tinta no polegar, "ninguém mandou refazer".
-Plantio: Nogueira escreveu a Elena.
+Plantio: Nogueira escreveu a Lívia.
 
 ## 242 — A Perita
 
@@ -77,7 +77,7 @@ Saída: Tê lê "concedido, com condições". Vilar: "Se ele entra, entra por es
 ## 246 — Inventário de Culpas
 
 Entrada: dia 6.
-Beats: Nise reexamina o braço (consolida; nervo ainda duvidoso). Gabo escreve o relato no caderno. Cemitério: Nina e Gabo diante de Duarte e Elena. Ela quer os **oito nomes** que faltam do caderninho. Gabo: "Não vou pedir perdão." Nina: "Ótimo. Eu não vim vender." Val e Elias começam a decifrar a cifra de turnos.
+Beats: Nise reexamina o braço (consolida; nervo ainda duvidoso). Gabo escreve o relato no caderno. Cemitério: Nina e Gabo diante de Duarte e Lívia. Ela quer os **oito nomes** que faltam do caderninho. Gabo: "Não vou pedir perdão." Nina: "Ótimo. Eu não vim vender." Val e Elias começam a decifrar a cifra de turnos.
 Saída: primeira entrada decifrada: iniciais e data de um escrivão do fórum do caso 2042. D5: "A.T., 14 de março."
 Plantio: a lista de Braga liga ao caso 2042 (ver revisão de plantio).
 

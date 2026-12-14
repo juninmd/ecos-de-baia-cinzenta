@@ -31,7 +31,7 @@ e aplicar um único calendário, com tempo transcorrido, a todas as referências
 de Gabo e Bia oito anos antes; o desaparecimento é situado quinze anos antes de
 T0. Gabo tem 22, Bia 21; o dossiê dá 29 a Bia ao morrer e a cronologia situa essa
 morte cinco anos antes do começo. A ficha a chama ex-namorada.
-**Impacto:** casamento, diferença de idade, morte e relação com Elena ficam incertos.
+**Impacto:** casamento, diferença de idade, morte e relação com Lívia ficam incertos.
 **Proposta:** conferir todo o flashback e seus retornos; distinguir compromisso,
 casamento e memória. Não explicar presença física de Dante como simbolismo sem
 que a narração realmente estabeleça isso. A ficha proposta de Bia não apaga a união.
@@ -117,12 +117,12 @@ não inventar empréstimo retroativo, parentesco ou ressurreição para acomodá
 
 - **Agência:** "cada fuga foi uma soltura" em 228 ameaça anular o esforço anterior.
   Distinguir controle parcial da Aeterna, resistência real e ponto de ruptura.
-- **Autonomia feminina:** ciúme recíproco nas fichas de Elena/Valéria e sucessão de
+- **Autonomia feminina:** ciúme recíproco nas fichas de Lívia/Valéria e sucessão de
   perdas de mulheres podem fazer suas vidas parecerem combustível de Gabo.
   Priorizar conflitos de trabalho e escolhas com beneficiários além dele.
 - **Voz:** Elara, Bio-Dante, Valéria e Aria podem soar como o mesmo cálculo frio.
   Diferenciar o que cada um observa, o que teme e o que tenta obter da conversa.
-- **Competência:** Elena dominar transmissão em 234 é plausibilidade a plantar,
+- **Competência:** Lívia dominar transmissão em 234 é plausibilidade a plantar,
   não consequência automática de ser jornalista. Nise, Clara e Vasco têm limites.
 - **Presença:** Veronica e o Arquiteto têm ficha, mas buscas nominais não demonstram
   atuação própria. As fichas condicionais preservam essa incerteza.

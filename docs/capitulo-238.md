@@ -2,7 +2,7 @@
 Título: O Fio Cortado
 Data In-Game: Sexta noite na Velha Baía
 Localização: Galpão de Impressão e Subestação Orla Norte, Velha Baía
-Personagens Presentes: Gabo, Valéria, Elena, Dra. Elara Vance, Elias
+Personagens Presentes: Gabo, Valéria, Lívia, Dra. Elara Vance, Elias
 ---
 
 # Capítulo 238: O Fio Cortado
@@ -29,19 +29,19 @@ Olhei para as quatro toneladas de papel empilhadas.
 
 — Podem incendiar o perímetro — corrigiu a doutora. — Papel, prensas, pessoas. Não sabemos quem ativou o circuito nem se Krell enviou Braga. Se o disjuntor da Orla Norte fechar, o plano prevê a descarga na drenagem.
 
-Elena estava encostada na rotativa. A jaqueta de campo verde-oliva estava manchada de tinta fresca até os cotovelos. Ela não olhou para o osciloscópio. Olhou para o relógio de pulso analógico, aquele com a pulseira de couro gasta que ela usava desde o jornal da faculdade.
+Lívia estava encostada na rotativa. A jaqueta de campo verde-oliva estava manchada de tinta fresca até os cotovelos. Ela não olhou para o osciloscópio. Olhou para o relógio de pulso analógico, aquele com a pulseira de couro gasta que ela usava desde o jornal da faculdade.
 
 — A subestação tem a antena principal de difusão costeira — ela disse. A voz dela saiu muito calma, com aquele peso específico de quando ela encontrava um erro em relatório policial. — A torre de rádio analógica que ligava os faróis da baía ao continente antes da cúpula existir.
 
 — A antena está desativada há trinta anos — falei.
 
-— A antena está desativada, Gabriel, mas o cabo coaxial primário desce até o transmissor de emergência da sala de comando — Elena deu dois passos na minha direção. O cheiro de chuva ácida e café velho veio com ela. — Se alguém alcançar o quadro de transferência, pode isolar a linha de purga e alimentar o transmissor costeiro de onda curta. Cem mil watts de potência bruta.
+— A antena está desativada, Gabriel, mas o cabo coaxial primário desce até o transmissor de emergência da sala de comando — Lívia deu dois passos na minha direção. O cheiro de chuva ácida e café velho veio com ela. — Se alguém alcançar o quadro de transferência, pode isolar a linha de purga e alimentar o transmissor costeiro de onda curta. Cem mil watts de potência bruta.
 
 Elias levantou a cabeça do canto do galpão, onde limpava as graxas da prensa.
 
 — Isso cobriria a costa inteira — ele murmurou.
 
-— Talvez alcance parte da costa, se a antena ainda funcionar — disse Elena, conferindo o gravador. — Os assentamentos que ouvirem podem retransmitir. A gravação que preparei com a doutora explica o índice, a amostra e onde consultar as cópias. Não impede ninguém de mentir sobre ela; torna mais difícil recolher todas as provas.
+— Talvez alcance parte da costa, se a antena ainda funcionar — disse Lívia, conferindo o gravador. — Os assentamentos que ouvirem podem retransmitir. A gravação que preparei com a doutora explica o índice, a amostra e onde consultar as cópias. Não impede ninguém de mentir sobre ela; torna mais difícil recolher todas as provas.
 
 — Você não vai — eu disse. A palavra saiu seca, com gosto de bile na língua.
 
@@ -53,7 +53,7 @@ Ela parou diante de mim. Os olhos verdes acinzentados tinham aquela frieza corta
 
 — Eu mantive uma gráfica clandestina fora da cúpula nestes meses enquanto você dormia com a escopeta na mão — ela disse, e tocou de leve no meu peito, exatamente onde a carcaça de titânio do meu colete terminava. O toque foi leve, mas ardeu mais que o osso fraturado. — Você passou a vida inteira achando que proteger alguém significa morrer no lugar dela. Mas a verdade não precisa de um mártir quebrado, Gabriel. A verdade precisa de uma manchete que chegue antes da queima de arquivo.
 
-— Elena, por favor.
+— Lívia, por favor.
 
 — Me dá a *Caronte*.
 
@@ -67,11 +67,11 @@ Valéria deu um passo à frente.
 
 — Não temos o mapa atualizado dos sentinelas nem confirmação de uma saída. Eu não consigo calcular sua chance de voltar.
 
-Elena olhou para Valéria.
+Lívia olhou para Valéria.
 
 — Guarda o cálculo para o Gabriel, Valéria. Ele sempre gostou de perder contra a banca.
 
-Antes de sair, Elena encaixou um pequeno disco na cavidade da coronha. — Tem cópias dos registros que separamos no galpão — disse. — Se eu perder a bolsa, pelo menos ficam em outro lugar. Ela virou as costas. Não houve despedida solene, nem beijo de romance barato. Ela ajustou a gola da jaqueta verde-oliva, verificou o estojo de microcassetes no bolso interno e saiu pela porta metálica do galpão para a chuva gelada da noite.
+Antes de sair, Lívia encaixou um pequeno disco na cavidade da coronha. — Tem cópias dos registros que separamos no galpão — disse. — Se eu perder a bolsa, pelo menos ficam em outro lugar. Ela virou as costas. Não houve despedida solene, nem beijo de romance barato. Ela ajustou a gola da jaqueta verde-oliva, verificou o estojo de microcassetes no bolso interno e saiu pela porta metálica do galpão para a chuva gelada da noite.
 
 ---
 
@@ -93,13 +93,13 @@ Elias correu para o jipe. Eu fui atrás dele e tropecei na rampa. Segurei a pare
 
 — Ela saiu antes de termos transporte. Ir sem um caminho não tornaria a decisão menos perigosa. — Val abriu a porta do passageiro. — Ainda podemos alcançá-la ou tirar gente de lá. Escolha onde sentar; preciso levar o rádio e o equipamento de resgate.
 
-Sentei. Elias pôs uma bolsa de primeiros socorros e máscaras com filtros no banco traseiro. Enquanto ele conferia o combustível, Val tentou chamar Elena. O rádio devolveu estática, depois uma voz de outro assentamento perguntando se a frequência estava livre. Ela pediu que mantivessem escuta e retransmitissem qualquer mensagem da jornalista.
+Sentei. Elias pôs uma bolsa de primeiros socorros e máscaras com filtros no banco traseiro. Enquanto ele conferia o combustível, Val tentou chamar Lívia. O rádio devolveu estática, depois uma voz de outro assentamento perguntando se a frequência estava livre. Ela pediu que mantivessem escuta e retransmitissem qualquer mensagem da jornalista.
 
 A doutora apareceu na entrada do galpão, empurrando a própria cadeira pelo piso irregular.
 
 — Inspetor. — Ela me entregou uma folha dobrada. — O desenho do quadro de transferência. É antigo. Não sei o que foi substituído desde então.
 
-— A Elena tem uma cópia?
+— A Lívia tem uma cópia?
 
 — Tem. Eu dei a ela antes de vocês discutirem a escopeta.
 
@@ -113,11 +113,11 @@ Elara segurou a folha que ficara com ela. — Vou com os registros. Os outros es
 
 O jipe saiu com o motor tossindo fumaça. Pelo espelho, vi a porta do galpão aberta, as pessoas entrando e saindo, as caixas passando de mão em mão. Não sabíamos se a linha ia descarregar; também não íamos apostar a vida delas em silêncio.
 
-Val girou o seletor do rádio. Elias dirigia com as duas mãos tensas no volante. Na primeira curva, o receptor estalou e uma voz apareceu por baixo da interferência. Era a gravação que Elena preparara com a doutora: nomes, datas, o alcance do índice e o tamanho da amostra. Alguém pedira que repetisse a frequência.
+Val girou o seletor do rádio. Elias dirigia com as duas mãos tensas no volante. Na primeira curva, o receptor estalou e uma voz apareceu por baixo da interferência. Era a gravação que Lívia preparara com a doutora: nomes, datas, o alcance do índice e o tamanho da amostra. Alguém pedira que repetisse a frequência.
 
 — Pegaram o sinal — disse Elias.
 
-— Pelo menos uma estação — respondeu Val. Ela anotou o horário e chamou de novo. — Elena, aqui é Valéria. Estamos a caminho. Diga onde você está.
+— Pelo menos uma estação — respondeu Val. Ela anotou o horário e chamou de novo. — Lívia, aqui é Valéria. Estamos a caminho. Diga onde você está.
 
 Não houve resposta. A gravação continuou por alguns segundos, engasgou e voltou. Depois outra voz confirmou a recepção e prometeu passar o trecho adiante. Era uma pessoa, numa estação que eu não conhecia, fazendo uma escolha que Krell não podia recolher com a mão.
 
@@ -125,4 +125,4 @@ Apertei o rádio contra a perna para Val ajustar a antena. A dor no braço vinha
 
 — Isso é da subestação? — perguntei.
 
-— Pode ser. Ainda não dá para ver — disse ela. E tornou a chamar Elena.
+— Pode ser. Ainda não dá para ver — disse ela. E tornou a chamar Lívia.

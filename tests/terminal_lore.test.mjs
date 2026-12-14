@@ -15,7 +15,7 @@ test('arquivos restritos ficam negados até o capítulo liberado (sem spoiler)',
 
 test('personagens só lista quem o leitor já conheceu e no estado daquele capítulo', () => {
   const cedo = text(runCommand('personagens', { chapter: 10 }))
-  assert.doesNotMatch(cedo, /ELENA|BIO-DANTE|PRADO/)
+  assert.doesNotMatch(cedo, /LÍVIA|BIO-DANTE|PRADO/)
   assert.match(cedo, /VILAR, CAPITÃO \[ATIVO\]/)
   const fim = text(runCommand('personagens', { chapter: 256 }))
   assert.match(fim, /VILAR, CAPITÃO \[FALECIDO\]/)

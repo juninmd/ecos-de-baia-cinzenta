@@ -131,6 +131,6 @@ Ele pegou sua bengala e se dirigiu à porta.
 
 Gabo parou na porta, a silhueta recortada contra a chuva que começava a cair lá fora.
 
-— A única pessoa que conhece o subsolo melhor que os ratos. Elena.
+— A única pessoa que conhece o subsolo melhor que os ratos. Lívia.
 
 Do lado de fora, a chuva batia no quarteirão como se cobrasse alguma coisa. Gabo abriu o guarda-chuva furado, olhou o próprio reflexo na poça — bengala, sobretudo e dívida — e atravessou a rua sem esperar resposta.

@@ -1,6 +1,10 @@
 <!-- markdownlint-disable MD041 -->
 
+<CharacterPortraits name="Dante Moretti" portrait="/personagens/dante.jpg">
+
 ![Dante Moretti](/personagens/dante.jpg)
+
+</CharacterPortraits>
 
 * **Idade:** 52 anos na captura de 2041;67 teria em 2056. Corpo original morto 27, sepultado 41. O biohost de 105/106 é uma cópia rejuvenescida, aparentando cerca de 40–43 anos.
 * **Altura:** 1,83 m

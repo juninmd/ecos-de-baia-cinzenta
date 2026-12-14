@@ -15,7 +15,7 @@ O primeiro artigo foi lido sem enfeite:
 
 — "Art. 1º. O primeiro réu é quem matou Braga, porque eu o amo e, se o tribunal não puder com ele, não pode com ninguém."
 
-Ninguém se mexeu na plateia. Nina, na primeira fila, não tirou os olhos de mim. Não precisava. Era a frase que Elena tinha deixado escrita para quem a pegasse primeiro, e quem a pegava primeiro era eu.
+Ninguém se mexeu na plateia. Nina, na primeira fila, não tirou os olhos de mim. Não precisava. Era a frase que Lívia tinha deixado escrita para quem a pegasse primeiro, e quem a pegava primeiro era eu.
 
 O sétimo artigo foi o último que Tê leu com pausa. Ela baixou o papel, olhou a sala e leu de novo, mais devagar.
 
@@ -91,7 +91,7 @@ A Mesa levou onze horas para decidir. Tê leu a decisão no fim da noite, no mes
 
 — A porta é do Setor 4 — disse Vilar, da porta. Ele tirou o charuto da boca, e pela primeira vez na noite olhou para o portão lá fora, onde as sentinelas da Aeterna não estavam, mas onde a rua escura parecia cheia delas. — Se ele entra, entra por esta porta, e a porta é minha.
 
-Elias levou o jipe até o galpão de impressão depois da meia-noite. A chuva tinha voltado, fina, e a rotativa de Elena já batia no seu ritmo surdo, *tchunc-tchunc-tchunc*, do lado de dentro do galpão, com o cheiro de tinta e óleo de máquina atravessando a porta fechada.
+Elias levou o jipe até o galpão de impressão depois da meia-noite. A chuva tinha voltado, fina, e a rotativa de Lívia já batia no seu ritmo surdo, *tchunc-tchunc-tchunc*, do lado de dentro do galpão, com o cheiro de tinta e óleo de máquina atravessando a porta fechada.
 
 Tê estava no cabeçote com as mãos pretas no volante da prensa. Não olhou para mim quando entrei. Puxou a primeira folha do caderno ainda quente e a estendeu sobre a mesa de expedição, de frente para a luz.
 

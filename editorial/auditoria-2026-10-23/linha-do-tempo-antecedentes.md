@@ -21,7 +21,7 @@ Atualizada após as correções de 23/10/2026. Spoilers. Ordem dos acontecimento
 | 2043 | Noivado/casamento lembrado de Gabo e Bia. | [75.5](../../docs/capitulo-75.5.md): Dante já está ausente. Não confundir memória/simulação com participação presencial. |
 | 2050–2051 | Bia descobre a fraude policial; ruptura anterior à morte. | [75.5](../../docs/capitulo-75.5.md), [230](../../docs/capitulo-230.md): descoberta posterior ao caso, não contemporânea de 2042. |
 | 2051 | Miranda mata Bia. | [1](../../docs/capitulo-1.md), [109](../../docs/capitulo-109.md): Gabo sabe mais do que consegue provar; versões posteriores não ressuscitam Bia. |
-| Antes da abertura | Gabo e Elena se separam. | [Dossiê](../../docs/personagens/elena-moretti.md): ela é ex-esposa; data exata não estabelecida aqui. |
+| Antes da abertura | Gabo e Lívia se separam. | [Dossiê](../../docs/personagens/livia-moretti.md): ela é ex-esposa; data exata não estabelecida aqui. |
 | Abertura da série | Corpo com lentes e fotografia de Gabo/Dante. | [1](../../docs/capitulo-1.md). O presente é 2056; o intervalo 7/8 foi fixado em três semanas, compatível com as comportas em 19/03/2056. |
 
 ## Cuidado com datas e identidades
