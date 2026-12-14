@@ -42,6 +42,7 @@ As ocupações refletem a fase indicada; atividades sob coerção ou informais n
 | O Arquiteto | Dirigente do Sindicato criminoso. |
 | O Gamemaster | Sistema de IA de vigilância, controle e comunicação. |
 | O Taxidermista | Artista e taxidermista clandestino. |
+| Oficial Silva | Oficial de patrulha da DPBC. |
 | Operativo Aeterna Sec | Agente de segurança privada e operações táticas. |
 | Padre Miguel | Padre e organizador de abrigo e apoio comunitário. |
 | Prefeito Augusto Vale | Prefeito; anteriormente, líder sindical. |

@@ -80,6 +80,10 @@ Atualizado após o capítulo 240. [Cargos e ocupações](/cargos_personagens.md)
 
 <!--@include: ./personagens/inspetor-rangel.md -->
 
+## Oficial Silva
+
+<!--@include: ./personagens/oficial-silva.md -->
+
 ## Dra. Nise
 
 <!--@include: ./personagens/dra-nise.md -->
