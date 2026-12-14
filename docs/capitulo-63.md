@@ -1,7 +1,7 @@
 ---
 layout: doc
 title: "Capítulo 63: O Santo e a Voz"
-description: "Aria conserva a apresentação e os critérios de mulher adulta. Compatibilidade entre protocolos não demonstra parentesco nem torna o código herdado sua identidade inteira."
+description: "Aria conserva a voz e os critérios de mulher adulta. Compatibilidade entre protocolos não demonstra parentesco nem torna o código herdado sua identidade inteira."
 image: /capitulo_63.jpg
 Personagens Presentes: Gabriel "Gabo" Moretti, Valéria "Val" Cruz, Aria, O Santo (Kael)
 Localização: "Beco industrial, atrás da van"

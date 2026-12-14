@@ -18,11 +18,11 @@ Val vomitou. Gabo também, sem parar de olhar em volta. Cento e oitenta e dois a
 
 — **ARIA!**
 
-Gabo agarrou um corrimão com a mão boa. No console central da sala, o pendrive de titânio continuava firme no barramento. E o projetor holográfico acima dele tinha acabado de disparar.
+Gabo agarrou um corrimão com a mão boa. No console central da sala, o pendrive de titânio continuava firme no barramento. E o monitor curvo acima dele tinha acabado de acender sozinho.
 
 ---
 
-Uma esfera de telemetria vetorial pairava quinze centímetros acima do console inclinado, mantendo a horizontal absoluta, indiferente ao ângulo do mundo. As linhas de força moviam-se como correntes dentro d'água. A luz que saía do LED duplo do pendrive agora era branca de tão intensa e não deixava sombra em lugar nenhum.
+Na tela, uma esfera de telemetria vetorial girava mantendo a horizontal absoluta, indiferente ao ângulo do mundo e do próprio monitor inclinado. As linhas de força moviam-se como correntes dentro d'água. A luz que saía do LED duplo do pendrive agora era branca de tão intensa e não deixava sombra em lugar nenhum.
 
 Quando a resposta saiu pelos alto-falantes do Hub, a voz veio dupla. Uma era a da Aria, sintética, analítica e firme. A outra era grave, cansada, com aquele arrasto na última sílaba.
 
@@ -96,7 +96,7 @@ Val parou de digitar por dois segundos.
 
 — Os registros apontam uma cópia do teu pai naquela Arca. — Val manteve a mão sobre o teclado. — Se o impacto alcançar o cofre, podemos perder essa cópia. Não sei quantas outras existem, nem se a sessão com que falamos pode ser restaurada sem ela.
 
-Gabo olhou para o pendrive de titânio da Aria espetado no console, com o diagrama de luz branca girando acima dele. E não hesitou, e ele mesmo achou aquilo estranho, e ia pensar sobre isso durante anos.
+Gabo olhou para o pendrive de titânio da Aria espetado no console, com o diagrama branco girando na tela acima dele. E não hesitou, e ele mesmo achou aquilo estranho, e ia pensar sobre isso durante anos.
 
 — Meu pai não está lá — ele disse. — Meu pai está na cidade e no código que ele deixou aqui. O que tem no fundo do mar é um arquivo corporativo com a cara dele.
 

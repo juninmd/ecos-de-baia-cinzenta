@@ -17,7 +17,7 @@ Homens, mulheres, crianças. Alguns se repetiam em janelas diferentes. Um homem 
 
 — Desliga o som — pediu Elena.
 
-Valéria encostou o deck na bancada. Ligou o adaptador à tomada do terminal e o leitor de manutenção à porta de serviço. O aparelho voltou a receber energia; a bateria continuava perto do fim. Aria permaneceu no módulo conectado, sem projeção.
+Valéria encostou o deck na bancada. Ligou o adaptador à tomada do terminal e o leitor de manutenção à porta de serviço. O aparelho voltou a receber energia; a bateria continuava perto do fim. Aria permaneceu no módulo conectado, só voz e LED.
 
 — O acesso do Miranda ainda responde — disse Val. — Aqui. Não vou prometer a próxima porta.
 
