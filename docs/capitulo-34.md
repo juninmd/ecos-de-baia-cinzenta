@@ -57,7 +57,7 @@ Lívia ajudou na passagem da cadeira para o banco do passageiro. Foram precisos 
 
 Quando o motor pegou, a vibração chegou pelo assento antes do som. Cheiro de óleo quente, faróis amarelos, o ventilador tossindo pó. Val entrou atrás e fechou os olhos diante do primeiro sopro de ar.
 
-Lívia ligou o deck ao alimentador do carro. A bateria começou a receber carga. Lívia deixou o telefone no segundo cabo enquanto abriam o porta-malas. Depois Val reconectou o módulo de Aria e aguardou a sequência de partida. Não abriu o projetor; precisavam conservar energia. A câmera do deck ficou voltada para a rua, oferecendo a Aria um recorte da saída.
+Lívia ligou o deck ao alimentador do carro. A bateria começou a receber carga. Lívia deixou o telefone no segundo cabo enquanto abriam o porta-malas. Depois Val reconectou o módulo de Aria e aguardou a sequência de partida. Não acendeu a tela do deck; precisavam conservar energia. A câmera do deck ficou voltada para a rua, oferecendo a Aria um recorte da saída.
 
 — *Perdi o intervalo depois da suspensão* — disse a voz adulta. — *Onde estamos?*
 
