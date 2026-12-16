@@ -86,6 +86,9 @@ def test_links_in_file(file_path):
             if not exists and not target_in_docs.suffix:
                  if check_exists(target_in_docs / "index.md"):
                      exists = True
+                 # VitePress clean URLs omit the .md extension (/capitulo-1 -> capitulo-1.md)
+                 if not exists and check_exists(target_in_docs.with_suffix(".md")):
+                     exists = True
 
             assert exists, f"Broken absolute link in {file_path}: {link} -> Checked {target_in_docs} and {target_in_public}"
 
