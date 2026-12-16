@@ -1,0 +1,1 @@
+const e={securityLevel:"loose",startOnLoad:!1,theme:"dark",themeVariables:{primaryColor:"#151b24",primaryTextColor:"#e8e6e3",lineColor:"#ffb547",fontFamily:'"Big Shoulders Display", sans-serif'}};export{e as default};
