@@ -49,7 +49,7 @@ function show(c, e) {
           <li v-for="(c, i) in bars" :key="c.n" :style="{ '--h': `${c.h}%`, '--c': `var(--sd-book-${c.b + 1})`, '--i': i }"
             :class="{ read: c.n <= read, here: c.n === read && read > 1, dim: book >= 0 && c.b !== book }">
             <a :href="withBase(`/capitulo-${c.n}`)" :aria-label="`Capítulo ${c.n}: ${c.title}, ${status(c.n)}`"
-              @pointerenter="show(c, $event)" @focus="show(c, $event)" @blur="tip = null" />
+              @pointerenter="show(c, $event)" @focus="show(c, $event)" @blur="tip = null"><span class="sr-only">Capítulo {{ c.n }}: {{ c.title }}</span></a>
           </li>
         </ol>
         <div class="river-books" aria-hidden="true">

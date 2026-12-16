@@ -70,6 +70,8 @@
 .river-tip { position: absolute; z-index: 5; width: 230px; padding: 10px 12px; border-radius: 10px; pointer-events: none; transform: translate(-50%, -110%); background: var(--sd-paper); color: var(--sd-ink); line-height: 1.3; }
 .river-tip strong { display: block; font: 800 20px var(--sd-display); text-transform: uppercase; }
 .river-tip small { font: 11px var(--sd-mono); opacity: .7; }
+/* Anchor text for crawlers/screen readers inside the chapter bars. */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* Continuar */
 .resume-card { display: grid; grid-template-columns: 220px 1fr auto; align-items: center; gap: 24px; overflow: hidden; margin-top: 32px; border-radius: 18px; border: 1px solid var(--sd-line); background: var(--sd-asphalt); padding-right: 24px; }

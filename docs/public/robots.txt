@@ -1,0 +1,7 @@
+# Ecos de Baía Cinzenta
+# Raw Markdown chapter mirrors (capitulo-N.md) duplicate the HTML pages;
+# keep crawlers on the canonical HTML version.
+User-agent: *
+Disallow: /*.md$
+
+Sitemap: https://juninmd.github.io/ecos-de-baia-cinzenta/sitemap.xml

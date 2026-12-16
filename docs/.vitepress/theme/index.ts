@@ -4,6 +4,7 @@ import Layout from './Layout.vue'
 import CharacterPortraits from './components/CharacterPortraits.vue'
 import HomeHero from './components/HomeHero.vue'
 import ChapterRiver from './components/ChapterRiver.vue'
+import ChapterIndex from './components/ChapterIndex.vue'
 import ResumeCard from './components/ResumeCard.vue'
 import CastDossier from './components/CastDossier.vue'
 import '@fontsource-variable/big-shoulders-display'
@@ -28,6 +29,7 @@ export default {
     app.component('CharacterPortraits', CharacterPortraits)
     app.component('HomeHero', HomeHero)
     app.component('ChapterRiver', ChapterRiver)
+    app.component('ChapterIndex', ChapterIndex)
     app.component('ResumeCard', ResumeCard)
     app.component('CastDossier', CastDossier)
   },

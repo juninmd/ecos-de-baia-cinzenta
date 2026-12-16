@@ -1,6 +1,8 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import sidebar from './navigation/sidebar'
-import { socialMeta } from './social-meta.mjs'
+import { deriveDescription, sitemapItems, socialMeta } from './social-meta.mjs'
 import { prefixCoverPath } from './cover-path.mjs'
 import { chapterImages } from './chapter-gallery.mjs'
 import { stripDiagramHints } from './preload-hints.mjs'
@@ -26,7 +28,22 @@ export default withMermaid(defineConfig({
     'auditoria_tiques.md',
   ],
   buildEnd: ({ outDir }) => stripDiagramHints(outDir),
-  transformPageData: (pageData) => {
+  // Sitemap for search engines: canonical URLs (no .html), backstage pages out.
+  sitemap: {
+    hostname: 'https://juninmd.github.io',
+    transformItems: sitemapItems,
+  },
+  transformPageData: (pageData, { siteConfig }) => {
+    // Pages without a frontmatter description get a unique one from their
+    // first prose paragraphs instead of the shared site description.
+    if (!pageData.frontmatter.description) {
+      const source = readFileSync(join(siteConfig.srcDir, pageData.relativePath), 'utf8')
+      const description = deriveDescription(source)
+      if (description) {
+        pageData.description = description
+        pageData.frontmatter.description = description
+      }
+    }
     const image = pageData.frontmatter.image
     if (typeof image === 'string') pageData.frontmatter.image = prefixCoverPath(image, base)
     // Carrossel do cabeçalho: capa + cenas aprovadas (só quando há mais de uma imagem).
@@ -81,6 +98,7 @@ export default withMermaid(defineConfig({
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Ler Agora', link: '/capitulo-1' },
+      { text: 'Capítulos', link: '/capitulos' },
       { text: 'Cronologia', link: '/cronologia' },
       { text: 'Personagens', link: '/personagens' },
       { text: 'Sobre o Autor', link: '/sobre-o-autor' }
