@@ -5,6 +5,6 @@ description: Índice completo dos capítulos de Ecos de Baía Cinzenta, o noir c
 
 # Todos os Capítulos
 
-A obra completa, em ordem. Comece pelo [Capítulo 1: Olhos de Vidro](/capitulo-1) ou pule direto para qualquer ponto da investigação de Gabriel Moretti.
+A obra completa, em ordem. Comece pelo [Capítulo 1: Olhos de Vidro](/capitulo-1.md) ou pule direto para qualquer ponto da investigação de Gabriel Moretti.
 
 <ChapterIndex />
