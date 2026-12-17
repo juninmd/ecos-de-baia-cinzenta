@@ -25,9 +25,9 @@ Este projeto está configurado como **PWA (Progressive Web App)** e pode ser com
 ## 🤖 App Android Nativo (Capacitor)
 
 ### Pré-requisitos
-- Android Studio instalado
-- Java JDK 17+
-- Node.js e pnpm
+- Android Studio Otter (2025.2.1) ou mais novo (Capacitor 8)
+- Java JDK 21+
+- Node.js 22+ e pnpm
 
 ### Setup inicial
 

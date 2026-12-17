@@ -7,7 +7,7 @@ Ecos de Baía Cinzenta: cyberpunk noir novel in 256 chapters (pt-BR), published 
 - Site: VitePress on Node, pnpm 10.30.3 (`packageManager`). Docker: `node:22-alpine` build, `nginx-unprivileged` serve.
 - Tooling: Python >=3.11 (CI runs 3.12), managed with uv (`pyproject.toml`, `uv.lock`). `requirements-dev.txt` is the pip-compatible list.
 - Tests: `node --test` (`tests/*.test.mjs`, `scripts/*.test.mjs`) and pytest (`tests/`).
-- Mobile: Capacitor, with a pnpm patch for `@capacitor/cli` 6.2.2 (`patches/`).
+- Mobile: Capacitor 8 (`@capacitor/cli` 8 needs Node >= 22; no local patches).
 
 ## Commands
 
