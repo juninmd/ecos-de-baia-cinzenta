@@ -3,8 +3,7 @@
 import { ref, shallowRef, computed } from 'vue'
 import { attachMarkers, clearHighlight, collectSegments, highlight } from '../lib/narration-dom.mjs'
 import { speakable } from '../lib/sentences.mjs'
-
-const CONTINUOUS_KEY = 'tts_continuous'
+import { CONTINUOUS_KEY } from '../lib/reader-storage.mjs'
 const PREFS_KEY = 'sodio:narration'
 
 const supported = ref(false)

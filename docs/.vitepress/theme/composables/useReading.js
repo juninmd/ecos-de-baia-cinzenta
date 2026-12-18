@@ -1,12 +1,10 @@
 // Estado da leitura da página aberta: progresso de rolagem, dock visível, parágrafo em foco,
 // tempo de leitura e o capítulo mais avançado já aberto (trava de spoiler do site inteiro).
 import { ref } from 'vue'
-import { POSITION_KEY, normalizePosition, positionToRestore } from '../lib/reading-position.mjs'
+import { normalizePosition, positionToRestore } from '../lib/reading-position.mjs'
+import { FURTHEST_KEY, POSITION_KEY, forgetReaderStorage } from '../lib/reader-storage.mjs'
 
-export const FURTHEST_KEY = 'lazaro:furthest-chapter'
-// Chaves de leitura dos outros composables, apagadas por "Esquecer meus dados" (#568).
-const READER_DATA_KEYS = [FURTHEST_KEY, POSITION_KEY, 'sodio:reader', 'sodio:narration']
-export { POSITION_KEY }
+export { FURTHEST_KEY, POSITION_KEY }
 const WORDS_PER_MINUTE = 200
 
 const progress = ref(0)
@@ -35,9 +33,7 @@ function savePosition(force = false) {
 }
 
 export function forgetReadingData() {
-  for (const key of READER_DATA_KEYS) {
-    try { localStorage.removeItem(key) } catch { /* sem storage */ }
-  }
+  forgetReaderStorage()
   furthest.value = 1
   progress.value = 0
   currentChapter = null

@@ -16,6 +16,7 @@ __pycache__/
 !docs/public/personagens/*.png
 !docs/public/cenarios/*.png
 !docs/public/icons/*.png
+!docs/evidence/*.png
 __pycache__/
 tests/__pycache__/
 

@@ -10,21 +10,23 @@ const props = defineProps({ chapter: Number })
 const route = useRoute()
 const card = ref(null)
 let hideTimer = 0
+let cast = []
 
 function decorate() {
   if (!props.chapter) return
-  const cast = castAt(props.chapter)
+  cast = castAt(props.chapter)
   const seen = new Set()
+  let pattern = aliasPattern(cast)
   document.querySelectorAll('.vp-doc p').forEach((p) => {
     const queue = textNodes(p)
     while (queue.length) {
       const node = queue.shift()
-      if (node.parentElement.closest('a, .cast-ref')) continue
-      const pattern = aliasPattern(cast.filter((c) => !c.alias.every((a) => seen.has(a))))
-      const m = pattern && pattern.exec(node.data)
+      if (!pattern || node.parentElement.closest('a, .cast-ref')) continue
+      const m = pattern.exec(node.data)
       if (!m) continue
       const person = cast.find((c) => c.alias.includes(m[1]))
       person.alias.forEach((a) => seen.add(a))
+      pattern = aliasPattern(cast.filter((c) => !c.alias.every((a) => seen.has(a))))
       const name = node.splitText(m.index)
       queue.unshift(name.splitText(m[1].length)) // o resto do trecho ainda pode citar outro nome
       const span = document.createElement('span')
@@ -41,7 +43,7 @@ function show(e) {
   const el = e.target.closest?.('.cast-ref')
   if (!el) return
   clearTimeout(hideTimer)
-  const person = castAt(props.chapter).find((c) => c.key === el.dataset.cast)
+  const person = cast.find((c) => c.key === el.dataset.cast)
   const r = el.getBoundingClientRect()
   card.value = { ...person, x: Math.min(Math.max(r.left + r.width / 2, 130), window.innerWidth - 130), y: r.top }
 }
@@ -59,6 +61,7 @@ onMounted(() => {
   window.addEventListener('scroll', dismiss, { passive: true })
 })
 onUnmounted(() => {
+  clearTimeout(hideTimer)
   document.removeEventListener('pointerover', show)
   document.removeEventListener('pointerout', hide)
   document.removeEventListener('focusin', show)
