@@ -44,19 +44,26 @@ O livro está disponível como **Progressive Web App (PWA)** e pode ser instalad
 *   **Instalação rápida:** Acesse o site no Chrome/Edge mobile → Menu → "Adicionar à tela inicial"
 *   **Funciona offline:** Service Worker mantém cache para leitura sem internet
 *   **Atualizações automáticas:** Novo conteúdo aparece automaticamente quando publicado
-*   **App nativo:** Pode ser compilado como APK Android via Capacitor
+*   **Retomada e preferências:** Salva a posição de leitura por capítulo, oferece "Continuar de onde parou" e ajusta tamanho, entrelinha, papel e fonte (serifa ou condensada)
+*   **Modo foco e dossiê sem spoiler:** Oculta a moldura do site durante a leitura e libera personagens conforme o capítulo mais avançado já aberto
+*   **App nativo:** Pode ser compilado como APK Android via Capacitor (`pnpm android:sync`, `pnpm android:build`)
 
 📖 **[Ver guia completo de instalação](ANDROID.md)**
 
 ## 💻 Terminal do Sistema
 
-Pressione **`Ctrl + K`** ou clique no botão flutuante `_>` para acessar o **Terminal Lázaro**, uma interface CLI que permite explorar segredos do universo, verificar status de personagens e acessar arquivos confidenciais.
+Pressione **`Ctrl + K`**, a **tecla crase** ou clique no botão flutuante `>_` para acessar o **Terminal Lázaro**, uma interface CLI que busca capítulos, personagens e páginas e permite explorar segredos do universo, verificar status de personagens e acessar arquivos confidenciais. A mesma trava de spoiler do site limita o terminal e a busca ao capítulo mais avançado já lido (mais o próximo).
 
 Comandos disponíveis:
-- `status`: Exibe o status do sistema.
-- `personagens`: Lista o dossiê dos envolvidos.
-- `genesis`: [ACESSO RESTRITO]
-- `bercario`: [ACESSO RESTRITO - PERIGO BIOLÓGICO]
+- `help`: Lista os comandos.
+- `status`: Exibe o status do sistema e o livro atual.
+- `personagens`: Lista o dossiê dos envolvidos já apresentados.
+- `ir <número>`: Abre um capítulo já lido ou o próximo.
+- `genesis`: [ACESSO RESTRITO - a partir do cap. 106]
+- `bercario`: [ACESSO RESTRITO - a partir do cap. 106]
+- `dante`: [ACESSO RESTRITO - a partir do cap. 106]
+- `mesa`: [ACESSO RESTRITO - a partir do cap. 245]
+- `clear` / `exit`: Limpa a tela / fecha o terminal.
 
 ## 🏙️ O Universo
 
@@ -73,8 +80,9 @@ Para mais detalhes sobre as regras do mundo, consulte a [Constituição do Unive
 Este projeto utiliza Node.js e VitePress.
 
 ### Pré-requisitos
-*   Node.js 22 (versão usada no deploy do GitHub Pages)
-*   pnpm (o projeto usa `pnpm-lock.yaml`; ative com `corepack enable`)
+*   Node.js 22+ (versão usada no deploy do GitHub Pages e exigida pelo Capacitor 8)
+*   pnpm 10 (o projeto usa `pnpm-lock.yaml`; ative com `corepack enable`)
+*   Python 3.11+ e [uv](https://docs.astral.sh/uv/) para os testes Python (a CI roda Python 3.12)
 
 ### Instalação
 
@@ -84,9 +92,11 @@ Este projeto utiliza Node.js e VitePress.
     cd ecos-de-baia-cinzenta
     ```
 
-2.  Instale as dependências:
+2.  Instale as dependências Node e Python:
     ```bash
-    pnpm install
+    pnpm install --frozen-lockfile
+    uv venv
+    uv pip install -r requirements-dev.txt
     ```
 
 3.  Inicie o servidor de desenvolvimento:
@@ -102,11 +112,21 @@ Para gerar os arquivos estáticos para deploy:
 ```bash
 pnpm docs:build
 ```
-Os arquivos serão gerados na pasta `docs/.vitepress/dist`.
+Os arquivos serão gerados na pasta `docs/.vitepress/dist` (o build roda `tsc` no Service Worker antes do VitePress).
+
+### Testes do site
+
+```bash
+pnpm test        # metadata de dependências + pytest via uv
+pnpm test:docs   # testes Node do tema e do terminal
+pnpm test:sw     # compila e testa o cache do Service Worker
+```
+
+Para rodar a suíte Node inteira: `node --test tests/*.test.mjs`.
 
 ## 🎬 Video Generation
 
-Este projeto inclui um pipeline automatizado de geração de vídeos cinematográficos para cada capítulo usando ferramentas 100% open source.
+Este projeto inclui um pipeline de geração de vídeos cinematográficos sob demanda para cada capítulo usando ferramentas 100% open source.
 
 ### Stack Tecnológico
 - **gTTS + pydub**: Narração em PT-BR
@@ -120,7 +140,7 @@ Não há workflow automático a cada novo capítulo. Os vídeos são gerados sob
 ### Teste Local
 
 #### Pré-requisitos
-- Python 3.12+
+- Python 3.11+ (a CI roda Python 3.12)
 - ffmpeg (para encoding de vídeo)
 
 #### Setup
@@ -128,57 +148,60 @@ Não há workflow automático a cada novo capítulo. Os vídeos são gerados sob
 # Instalar uv (gerenciador de pacotes Python)
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
-# Instalar dependências
+# Criar o ambiente virtual e instalar dependências
+uv venv
 uv pip install -r requirements-dev.txt
 uv pip install -r requirements-art.txt
 
 # Configurar ambiente
-python scripts/setup_assets.py
+uv run --no-sync python scripts/setup_assets.py
 ```
 
 #### Gerar Vídeo
 ```bash
 # Gerar vídeo para um capítulo específico
-python -m scripts.video_gen.main --chapter 1 --mode auto
+uv run --no-sync python -m scripts.video_gen.main --chapter 1 --mode auto
 
 # Forçar text-to-video (Wan2.2)
-python -m scripts.video_gen.main --chapter 1 --mode text2video
+uv run --no-sync python -m scripts.video_gen.main --chapter 1 --mode text2video
 
 # Gerar vídeo curto da imagem de capa (image2video)
-python -m scripts.video_gen.main --chapter 1 --mode image2video
+uv run --no-sync python -m scripts.video_gen.main --chapter 1 --mode image2video
 
 # Processar todos os capítulos
-python -m scripts.video_gen.main --all --mode auto
+uv run --no-sync python -m scripts.video_gen.main --all --mode auto
 
 # Output: docs/public/videos/capitulo_*.mp4
 ```
 
 #### Testes
 ```bash
-# Executar a suíte Python completa
-pytest -q
+# Executar a suíte Python completa no ambiente do uv
+uv run --no-sync python -m pytest tests/ -q
 ```
 
 ### Consistência visual dos personagens
-Quando a consistência visual cair entre capítulos, priorize estes fluxos:
-- **SDXL img2img com referência do personagem** (`scripts/local_art_gen.py`): usa foto base + prompt para preservar traços.
-- **LoRA/DreamBooth por personagem principal**: melhora identidade em cenas novas.
-- **IP-Adapter/ControlNet Reference** no Automatic1111/ComfyUI: preserva rosto e silhueta com mais controle.
-- **Pós-processo de face swap leve** (apenas ajuste fino), mantendo iluminação original.
+A Regra Zero (fisionomia e vestuário canônicos) é detalhada no `AGENTS.md`. Em resumo, o fluxo atual usa:
+- **Retrato de referência como âncora obrigatória** (`docs/personagens.md` é a fonte da verdade; retratos ficam em `docs/public/personagens/`).
+- **Qwen-Image-Edit-2511** (`scripts/gerar_cenas_qwen_edit.py` e `scripts/local_art_gen.py`): edita a cena a partir do retrato canônico, preservando rosto e vestuário; cenas de ambiente usam **ZavyChromaXL v8**.
+- **Homologação antes de publicar** (`scripts/homologar_cenas.py`): mede qualidade, descarta cenas reprovadas em `regerar.txt` e documenta o resultado em `docs/qualidade_imagens.md`.
 
 ## 📂 Estrutura do Projeto
 
-*   `docs/`: Contém todos os arquivos Markdown (capítulos e lore).
-*   `docs/.vitepress/`: Configurações do tema e do site.
-*   `docs/public/`: Imagens e ativos estáticos.
-*   `scripts/`: Tooling de geração de arte/vídeo, Telegram diário e manifesto de cenas.
-*   `tests/`: Testes Python e Node do site/tooling (`pytest -q`, `pnpm test`).
+*   `docs/`: Capítulos (`capitulo-N.md`), lore e dossiês de personagens (`docs/personagens/`).
+*   `docs/.vitepress/`: Configuração do site, navegação (`navigation/`), tema Sódio e componentes Vue (`theme/`), além dos módulos puros de busca, elenco, narração e preferências (`theme/lib/`).
+*   `docs/public/`: Imagens, capas, cenas, vozes, ícones e o Service Worker gerado; `docs/public/capitulo-N.md` são symlinks relativos para os capítulos fonte.
+*   `scripts/`: Tooling de geração de arte, vídeo e vozes (`art_gen/`, `video_gen/`, `daily_telegram/`), homologação de cenas e gate de qualidade de capítulos.
+*   `tests/`: Testes Python (`pytest`) e Node (`node --test`).
 *   `editorial/`: Dossiês editoriais e auditorias (fora do site publicado).
+*   `docs/evidence/`: Capturas de validação versionadas nos PRs.
+*   `pyproject.toml`, `uv.lock`, `requirements-*.txt`: Dependências Python (uv) e listas compatíveis com pip para a CI.
+*   `.github/workflows/`: CI (`validate`, `github-pages`, `docker-pr`, `security`, `sast`) e automações de conteúdo/entrega (`daily-telegram`, `arte-cenas`, `send-full-story`, `deploy`, `release-drafter`).
 *   `.agents/`: Instruções/contexto para agentes de código.
 
 ## 🤝 Contribuindo
 
-1. Crie uma branch a partir de `master`, rode `pnpm install`, `pnpm test` e `pytest -q`.
+1. Crie uma branch a partir de `master`, rode `pnpm install --frozen-lockfile`, `pnpm test`, `pnpm test:docs` e `pnpm test:sw`.
 2. Abra o PR com resumo, testes executados e confirmação de que nenhum segredo vai no diff.
 3. Fluxo de agente (PR diário de capítulo) e revisão humana: ver `AGENTS.md`; política de segurança em `SECURITY.md`.
 
