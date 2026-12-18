@@ -1,5 +1,6 @@
 # Existing dependencies
 google-genai>=2.0.0
+python-dotenv>=1.2.4
 pillow>=10.3.0
 requests
 ollama>=0.4.7
