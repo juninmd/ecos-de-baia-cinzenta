@@ -196,7 +196,7 @@ A Regra Zero (fisionomia e vestuário canônicos) é detalhada no `AGENTS.md`. E
 *   `editorial/`: Dossiês editoriais e auditorias (fora do site publicado).
 *   `docs/evidence/`: Capturas de validação versionadas nos PRs.
 *   `pyproject.toml`, `uv.lock`, `requirements-*.txt`: Dependências Python (uv) e listas compatíveis com pip para a CI.
-*   `.github/workflows/`: CI (`validate`, `github-pages`, `docker-pr`, `security`, `sast`) e automações de conteúdo/entrega (`daily-telegram`, `arte-cenas`, `send-full-story`, `deploy`, `release-drafter`).
+*   `.github/workflows/`: CI (`validate`, `github-pages`, `docker-pr`, `security`, `sast`, `comments-scan`) e automações de conteúdo/entrega (`daily-telegram`, `arte-cenas`, `send-full-story`, `deploy`, `release-drafter`). Os quatro guardrails de segurança/validação usam os reusable workflows de `juninmd/base-actions@main`; todos os jobs têm `permissions` explícito, `timeout-minutes` e actions de terceiros fixadas por SHA.
 *   `.agents/`: Instruções/contexto para agentes de código.
 
 ## 🤝 Contribuindo

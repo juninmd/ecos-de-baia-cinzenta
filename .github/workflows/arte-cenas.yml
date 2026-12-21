@@ -35,6 +35,9 @@ on:
         type: choice
         options: [auto, pollinations, gemini]
 
+permissions:
+  contents: read
+
 concurrency:
   group: arte-cenas
   cancel-in-progress: false

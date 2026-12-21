@@ -9,6 +9,9 @@ on:
     branches: [master]
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 # Um deploy por vez, sem cancelar o que já está publicando.
 concurrency:
   group: github-pages-${{ github.event.pull_request.number || 'deploy' }}

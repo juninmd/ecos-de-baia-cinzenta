@@ -1,0 +1,31 @@
+name: Comments Scan
+
+# Varre segredos fora do git (issues, PRs, reviews e comentarios) com o
+# reusable central do juninmd/base-actions. Sem cron proprio: os eventos
+# cobrem o texto novo e o workflow_dispatch permite varredura manual.
+
+on:
+  issue_comment:
+    types: [created, edited]
+  issues:
+    types: [opened, edited]
+  pull_request_review:
+    types: [submitted, edited]
+  pull_request_review_comment:
+    types: [created, edited]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: comments-scan-${{ github.event.issue.number || github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  comments:
+    permissions:
+      contents: read
+      issues: read
+      pull-requests: read
+    uses: juninmd/base-actions/.github/workflows/reusable-comments-scan.yml@main
