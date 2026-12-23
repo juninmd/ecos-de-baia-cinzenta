@@ -1,6 +1,6 @@
 # Heavy ML dependencies for Art Generation
 diffusers
-transformers
+transformers>=5.25.0
 accelerate
 torch
 typer<0.30.0
