@@ -15,7 +15,7 @@ def quota_exhausted(space: str) -> bool:
     return space in _exhausted
 
 
-def _note_failure(space: str, exc: BaseException) -> None:
+def _note_failure(space: str, exc: Exception) -> None:
     if "quota" in str(exc).lower():
         _exhausted.add(space)
         print(f"🚫 Cota gratuita do ZeroGPU esgotada em {space}; usando fallback no resto do capítulo.")
@@ -63,7 +63,8 @@ def edit_with_identity(
         shutil.copy(origem, output_path)
         print(f"✅ Cena com identidade travada: {output_path.name}")
         return output_path
-    except BaseException as exc:  # Space grátis: fila, quota ou app error
+    except Exception as exc:  # Space grátis: fila, quota ou app error
+        # Exception (não BaseException): Ctrl+C e SystemExit encerram o run.
         print(f"⚠ Kontext indisponível ({type(exc).__name__}): {str(exc)[:120]}")
         _note_failure(KONTEXT_SPACE, exc)
         return None
@@ -102,7 +103,7 @@ def image_to_video(
         shutil.copy(origem, output_path)
         print(f"✅ Clipe animado: {output_path.name}")
         return output_path
-    except BaseException as exc:
+    except Exception as exc:  # Space grátis: fila, quota ou app error
         print(f"⚠ LTX indisponível ({type(exc).__name__}): {str(exc)[:120]}")
         _note_failure(LTX_SPACE, exc)
         return None
