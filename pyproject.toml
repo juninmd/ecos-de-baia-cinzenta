@@ -20,7 +20,8 @@ dependencies = [
 [project.optional-dependencies]
 art = [
     "diffusers",
-    "transformers",
+    # CVE-2026-145808 (serve model-pin bypass): correção em 5.25.0.
+    "transformers>=5.25.0",
     "accelerate",
     "torch",
 ]
@@ -49,4 +50,10 @@ constraint-dependencies = [
     "anyio>=4.14.2,<5",
     "certifi>=2026.10.19",
     "idna>=3.15,<4",
+]
+# gtts 2.5.4 (última versão) limita click<8.2 só pelo gtts-cli, que o projeto
+# não usa; transformers>=5.25 (CVE-2026-145808) puxa huggingface-hub 2.x, que
+# exige click>=8.4.2. Sem o override o extra `art` não resolve junto com gtts.
+override-dependencies = [
+    "click>=8.4.2,<9",
 ]
