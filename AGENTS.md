@@ -30,6 +30,7 @@ Lint: none configured in the repo (no linter config at the root). Typecheck: onl
 
 - `docs/`: VitePress site and source. `capitulo-N.md` is the official chapter source; `personagens/` is the character canon; `.vitepress/` holds theme and navigation.
 - `docs/public/`: static assets. `personagens/` (portraits), `cenas/capitulo_N/` (committed scene art), `vozes/` (voice audio), `videos/`. `public/capitulo-N.md` are symlinks.
+  Commit full-size originals: `docs:build` shrinks the published copies (`.vitepress/lean-images.mjs`, same URLs) and leaves `cenas/capitulo_N/<subfolder>/` drafts out of the site.
 - `editorial/`: revision notes and audits. Working records, not product source.
 - `scripts/`: `art_gen/` (portraits, continuity, fidelity), `daily_telegram/` (voices, cache, animation), quality and homologation scripts.
 - `tests/`: pytest and node tests.
