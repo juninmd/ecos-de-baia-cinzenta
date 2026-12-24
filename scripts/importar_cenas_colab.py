@@ -1,7 +1,7 @@
 """Traz para o repositório o zip que o Colab gerou, sem apagar nada.
 
 Regra do projeto: imagem existente nunca é sobrescrita. A única exceção são as cenas
-listadas em `docs/public/cenas/regerar.txt` (violaram a fisionomia canônica) — e, mesmo
+listadas em `scripts/data/regerar.txt` (violaram a fisionomia canônica) — e, mesmo
 nessas, a antiga é copiada para a pasta `substituidas/` antes de sair do lugar.
 
 Uso: python -m scripts.importar_cenas_colab <caminho-do-cenas_geradas.zip>
