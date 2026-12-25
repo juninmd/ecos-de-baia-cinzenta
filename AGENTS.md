@@ -64,7 +64,7 @@ Lint: none configured in the repo (no linter config at the root). Typecheck: onl
 - Follow the Plan -> Act -> Validate cycle for every task.
 - Consult `GEMINI.md` for project-specific instructions.
 - To plan, write or review chapters, use the [escrita-investigativa skill](.agents/skills/escrita-investigativa/SKILL.md).
-- Chapter source: `docs/capitulo-N.md`. The mirror `docs/public/capitulo-N.md` must be a relative symlink to `../capitulo-N.md`. Migration is complete (238 mirrors are links). Edit only the source; never replace a link with a copy.
+- Chapter source: `docs/capitulo-N.md`. The mirror `docs/public/capitulo-N.md` must be a relative symlink to `../capitulo-N.md`. All mirrors are links. Edit only the source; never replace a link with a copy.
 
 ### Visual Consistency Rules (mandatory)
 
@@ -144,7 +144,7 @@ Lint: none configured in the repo (no linter config at the root). Typecheck: onl
     1.100 palavras e faziam o livro inteiro repetir o mesmo trio de planos.
 11. **Nenhuma imagem entra sem homologação.** `python scripts/homologar_cenas.py --realimentar`
     mede resolução, nitidez, contraste, arquivo chapado, texto queimado e cena repetida, escreve
-    `docs/qualidade_imagens.md` e devolve as reprovadas para `docs/public/cenas/regerar.txt`.
+    `docs/qualidade_imagens.md` e devolve as reprovadas para `scripts/data/regerar.txt`.
     Amplie a imagem final e rastreie cada mão até o ombro e cada pé até o quadril. Reprove membros soltos, duplicados ou de origem ambígua e revise a pose. A fidelidade de rosto é auditada com visão (`--visao N`). O ciclo completo está em
     `docs/pipeline_imagens.md`.
 12. **Bases de Referência Oficiais e Benchmark Gabo (OBRIGATÓRIO).** Gabo, Bio-Dante, Enzo e
@@ -201,4 +201,6 @@ Writing rules the scale enforces:
 - Generated files, regenerate instead of editing: `docs/qualidade_capitulos.md` (`scripts/quality_gate.py`), `docs/qualidade_imagens.md` (`scripts/homologar_cenas.py`).
 - `pnpm-lock.yaml` is the only lockfile (`package-lock.json` and `yarn.lock` are gitignored). Never hand-edit it.
 - `android/`, `.capacitor/` and `docs/.vitepress/dist` are generated and gitignored.
-- `.github/copilot-instructions.md` is outdated: `pnpm test` runs node tests, not pytest. This file and `package.json` are the source of truth.
+- `pnpm test` runs the Node metadata check and then pytest through `uv run --no-sync` (needs the Python env above). With `CI` set it skips pytest, which runs in its own CI step.
+- `.github/copilot-instructions.md` has older paths (e.g. `config.js`). When it disagrees, this file and `package.json` win.
+- `tests/chapter_cover_build.test.mjs` reads `docs/.vitepress/dist`: run `pnpm docs:build` with `VITEPRESS_BASE=/ecos-de-baia-cinzenta/` first.
