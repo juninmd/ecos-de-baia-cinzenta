@@ -1,10 +1,11 @@
 import argparse
 import os
 import sys
+import time
 from pathlib import Path
 
 from scripts.daily_telegram import art, chapter, state, video
-from scripts.daily_telegram.telegram import TelegramClient, TelegramError
+from scripts.daily_telegram.telegram import TelegramClient, TelegramError, split_text
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 OUTPUT_DIR = REPO_ROOT / ".daily_telegram_out"
@@ -20,6 +21,8 @@ def parse_args(argv=None):
     parser.add_argument("--no-ai-motion", action="store_true",
                         help="No modo animado, usa só Ken Burns (sem LTX)")
     parser.add_argument("--dry-run", action="store_true", help="Não envia nada ao Telegram")
+    parser.add_argument("--force", action="store_true",
+                        help="Reenvia tudo, mesmo o que já saiu hoje")
     parser.add_argument("--state-file", type=Path, default=state.DEFAULT_STATE_FILE)
     return parser.parse_args(argv)
 
@@ -56,20 +59,37 @@ def main(argv=None) -> int:
     dados = chapter.load_chapter(numero)
     print(f"📖 Capítulo {numero}: {dados['titulo']} ({len(dados['texto'])} chars)")
 
+    entrega = state.Delivery(numero, args.state_file, force=args.force)
+    partes = split_text(dados["texto"])
+    textos = [f"text:{i}/{len(partes)}" for i in range(1, len(partes) + 1)]
+    esperado = ["photo", *textos] + ([] if args.no_video else ["video"])
+    if all(entrega.done(etapa) for etapa in esperado):
+        print(f"✅ Capítulo {numero} já entregue hoje; nada foi reenviado (use --force para repetir).")
+        return 0
+    if entrega.steps:
+        print(f"↪ Retomando: {len(entrega.steps)} etapa(s) já chegaram hoje.")
+
+    def enviar(etapa: str, envio) -> None:
+        if entrega.done(etapa):
+            return
+        envio()
+        if not args.dry_run:
+            entrega.mark(etapa)
+
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     client = TelegramClient(token, chat_id, dry_run=args.dry_run)
     legenda = f"📖 Capítulo {numero} — {dados['titulo']}"
 
     try:
         imagem = resolve_art(dados, numero)
-        if imagem:
-            client.send_photo(imagem, legenda)
-        else:
-            client.send_message(legenda)
+        enviar("photo", lambda: client.send_photo(imagem, legenda) if imagem else client.send_message(legenda))
 
-        client.send_chapter_text(dados["texto"])
+        for etapa, parte in zip(textos, partes):
+            if not entrega.done(etapa):
+                enviar(etapa, lambda: client.send_message(parte))
+                time.sleep(1)
 
-        if not args.no_video and imagem:
+        if not args.no_video and imagem and not entrega.done("video"):
             destino = OUTPUT_DIR / f"capitulo_{numero}.mp4"
             if args.animated:
                 arquivo = video.build_animated_video(
@@ -94,7 +114,7 @@ def main(argv=None) -> int:
                     temp_dir=OUTPUT_DIR / "tmp",
                 )
             if arquivo:
-                client.send_video(arquivo, f"🎬 {legenda}")
+                enviar("video", lambda: client.send_video(arquivo, f"🎬 {legenda}"))
 
     except TelegramError as exc:
         print(f"❌ {exc}", file=sys.stderr)

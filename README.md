@@ -1,18 +1,25 @@
 # Ecos de Baía Cinzenta
 
-<img width="1365" height="768" alt="Baía Cinzenta sob a chuva ácida — arte conceitual do projeto" src="https://github.com/user-attachments/assets/9a99341a-9473-49bc-a1d8-75641ec84085" />
-
 > *Um thriller noir cyberpunk sobre memórias roubadas, chuva ácida e a busca pela verdade em uma cidade que nunca dorme.*
 
-🔴 **[ACESSE O LIVRO ONLINE AQUI](https://juninmd.github.io/ecos-de-baia-cinzenta/)** 🔴
+**[Ler agora, de graça, no navegador](https://juninmd.github.io/ecos-de-baia-cinzenta/)** · 256 capítulos em 4 livros · funciona no celular e offline
 
-![Baía Cinzenta](docs/public/cidade.jpg)
+[![Página inicial do livro: Gabo Moretti examina uma vítima no beco, sob a chuva](docs/screenshots/home.jpg)](https://juninmd.github.io/ecos-de-baia-cinzenta/)
+
+| Capítulo com cenas e narração | Elenco sem spoiler | Terminal Lázaro |
+| --- | --- | --- |
+| ![Capítulo 1 com carrossel de cenas, tempo de leitura e barra de leitura](docs/screenshots/capitulo.jpg) | ![Elenco: só aparecem os personagens que o leitor já conheceu](docs/screenshots/personagens.jpg) | ![Terminal com a lista de comandos](docs/screenshots/terminal.jpg) |
+
+<details>
+<summary>No celular</summary>
+
+![Página inicial e leitura do capítulo 1 no celular](docs/screenshots/celular.jpg)
+
+</details>
 
 ## 📖 Sobre o Projeto
 
-**Ecos de Baía Cinzenta** é um livro interativo sendo desenvolvido como um site estático usando [VitePress](https://vitepress.dev/). A narrativa combina elementos clássicos de *Film Noir* com a estética e temáticas *Cyberpunk*.
-
-Você pode ler a versão mais recente online em: **[juninmd.github.io/ecos-de-baia-cinzenta](https://juninmd.github.io/ecos-de-baia-cinzenta/)**
+**Ecos de Baía Cinzenta** é um livro interativo publicado como site estático com [VitePress](https://vitepress.dev/). A narrativa combina elementos clássicos de *Film Noir* com a estética e temáticas *Cyberpunk*.
 
 A história acompanha **Gabriel "Gabo" Moretti**, um detetive da Divisão de Casos Esquecidos, em uma investigação que começa no noir policial e escala para uma guerra pela alma de Baía Cinzenta — entre megacorporações, colapso tecnológico, cultos biológicos e uma nova ordem autoritária.
 
@@ -122,7 +129,7 @@ pnpm test:docs   # testes Node do tema e do terminal
 pnpm test:sw     # compila e testa o cache do Service Worker
 ```
 
-Para rodar a suíte Node inteira: `node --test tests/*.test.mjs`.
+Para rodar a suíte Node inteira: `node --test tests/*.test.mjs` (depois de `pnpm docs:build`, porque um dos testes confere o site gerado).
 
 ## 🎬 Video Generation
 
@@ -194,6 +201,7 @@ A Regra Zero (fisionomia e vestuário canônicos) é detalhada no `AGENTS.md`. E
 *   `scripts/`: Tooling de geração de arte, vídeo e vozes (`art_gen/`, `video_gen/`, `daily_telegram/`), homologação de cenas e gate de qualidade de capítulos.
 *   `tests/`: Testes Python (`pytest`) e Node (`node --test`).
 *   `editorial/`: Dossiês editoriais e auditorias (fora do site publicado).
+*   `docs/screenshots/`: Prints deste README, tirados do site real.
 *   `docs/evidence/`: Capturas de validação versionadas nos PRs.
 *   `pyproject.toml`, `uv.lock`, `requirements-*.txt`: Dependências Python (uv) e listas compatíveis com pip para a CI.
 *   `.github/workflows/`: CI (`validate`, `github-pages`, `docker-pr`, `security`, `sast`, `comments-scan`) e automações de conteúdo/entrega (`daily-telegram`, `arte-cenas`, `send-full-story`, `deploy`, `release-drafter`). Os quatro guardrails de segurança/validação usam os reusable workflows de `juninmd/base-actions@main`; todos os jobs têm `permissions` explícito, `timeout-minutes` e actions de terceiros fixadas por SHA.

@@ -1,17 +1,17 @@
 import assert from 'node:assert/strict'
-import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import test from 'node:test'
-import { chapterImages } from '../docs/.vitepress/chapter-gallery.mjs'
+import { fileURLToPath } from 'node:url'
+import { chapterImages, REJECTED_SCENES_FILE } from '../docs/.vitepress/chapter-gallery.mjs'
 
-function fixture(files, regerar) {
+function fixture(files) {
   const root = mkdtempSync(join(tmpdir(), 'gallery-'))
   for (const f of files) {
     mkdirSync(join(root, 'cenas', ...f.split('/').slice(0, -1)), { recursive: true })
     writeFileSync(join(root, 'cenas', f), 'x')
   }
-  if (regerar) writeFileSync(join(root, 'cenas', 'regerar.txt'), regerar)
   return root
 }
 
@@ -24,10 +24,22 @@ test('capa vem primeiro e as cenas seguem em ordem numérica (cena_10 depois de 
 test('subpastas comparativas, arquivos alheios e cenas reprovadas ficam de fora', () => {
   const publicDir = fixture(
     ['capitulo_13/cena_1.jpg', 'capitulo_13/cena_5.jpg', 'capitulo_13/local/cena_2.jpg', 'capitulo_13/qwen_edit/cena_3.jpg', 'capitulo_13/notas.txt'],
-    '# reprovadas\ndocs/public/cenas/capitulo_13/cena_5.jpg\n',
   )
-  const got = chapterImages({ publicDir, relativePath: 'capitulo-13.md', cover: '/capitulo_13.jpg' })
+  const rejectedFile = join(publicDir, 'regerar.txt')
+  writeFileSync(rejectedFile, '# reprovadas\ndocs/public/cenas/capitulo_13/cena_5.jpg\n')
+  const got = chapterImages({ publicDir, relativePath: 'capitulo-13.md', cover: '/capitulo_13.jpg', rejectedFile })
   assert.deepEqual(got, ['/capitulo_13.jpg', '/cenas/capitulo_13/cena_1.jpg'])
+})
+
+test('a galeria do site respeita a lista de reprovadas que a homologação escreve', () => {
+  assert.ok(existsSync(REJECTED_SCENES_FILE), REJECTED_SCENES_FILE)
+  const publicDir = fileURLToPath(new URL('../docs/public', import.meta.url))
+  const rejected = readFileSync(REJECTED_SCENES_FILE, 'utf-8').split(/\r?\n/).filter((l) => l.startsWith('docs/public/cenas/'))
+  for (const line of rejected) {
+    const url = line.replace('docs/public', '')
+    const chapter = /capitulo_(\d+)/.exec(url)[1]
+    assert.ok(!chapterImages({ publicDir, relativePath: `capitulo-${chapter}.md` }).includes(url), `${url} foi reprovada e está no site`)
+  }
 })
 
 test('capítulo sem pasta de cenas devolve só a capa; sem nada devolve vazio', () => {

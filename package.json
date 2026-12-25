@@ -10,6 +10,7 @@
     "docs:dev": "npm run build:sw && vitepress dev docs",
     "docs:build": "npm run build:sw && vitepress build docs",
     "docs:preview": "vitepress preview docs",
+    "test:images": "node --test tests/lean_images.test.mjs",
     "icons:generate": "python scripts/generate_icons.py",
     "android:init": "pnpm install @capacitor/core @capacitor/cli @capacitor/android && pnpm exec cap init",
     "android:add": "pnpm exec cap add android",
@@ -18,7 +19,7 @@
     "android:build": "pnpm android:sync && cd android && ./gradlew assembleDebug",
     "android:run": "pnpm android:sync && pnpm exec cap run android",
     "deps:verify": "node --test scripts/check_dependency_metadata.test.mjs && node scripts/check_dependency_metadata.mjs",
-    "test:docs": "node --test tests/command_history.test.mjs tests/preload_hints.test.mjs tests/sodio_theme.test.mjs tests/terminal_lore.test.mjs"
+    "test:docs": "node --test tests/chapter_gallery.test.mjs tests/command_history.test.mjs tests/preload_hints.test.mjs tests/sodio_theme.test.mjs tests/terminal_lore.test.mjs"
   },
   "repository": {
     "type": "git",
@@ -43,6 +44,7 @@
     "@fontsource-variable/newsreader": "5.3.1",
     "@types/node": "26.6.12",
     "mermaid": "11.17.2",
+    "sharp": "0.35.6",
     "typescript": "7.0.2",
     "vitepress": "1.6.4",
     "vitepress-plugin-mermaid": "2.0.17"
