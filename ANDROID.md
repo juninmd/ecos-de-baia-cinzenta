@@ -1,104 +1,77 @@
-# 📱 App Android - Ecos de Baía Cinzenta
+# 📱 Celular: PWA e app Android
 
-Este projeto está configurado como **PWA (Progressive Web App)** e pode ser compilado como **app Android nativo**.
+O site já funciona como **PWA** (instala pelo navegador). O app Android nativo é opcional e abre o mesmo site dentro de um WebView, com o Capacitor.
 
-## 🌐 PWA (Progressive Web App)
+| | PWA | App Android |
+| --- | --- | --- |
+| Instalar | Navegador → menu → "Adicionar à tela inicial" | APK de teste ou Google Play |
+| Novo capítulo | Aparece depois da publicação do site | Igual: o app abre o site publicado |
+| Sem internet | Lê o que já foi aberto antes | Depende do cache do WebView; a primeira abertura pede internet |
+| Precisa de | Nada | Android Studio e JDK 21 |
 
-### O que foi implementado?
-- ✅ **Manifest.json**: Permite instalação como app no smartphone
-- ✅ **Service Worker**: Cache offline e atualizações em segundo plano
-- ✅ **Ícones**: Múltiplos tamanhos para Android/iOS
-- ✅ **Offline Page**: Página exibida quando sem conexão
+## Instalar o PWA
 
-### Como instalar (navegador)?
-1. Acesse https://juninmd.github.io/ecos-de-baia-cinzenta/ no Chrome/Edge mobile
-2. Toque no menu (⋮) → "Adicionar à tela inicial"
-3. O app será instalado como PWA
+1. Abra <https://juninmd.github.io/ecos-de-baia-cinzenta/> no Chrome ou no Edge do celular.
+2. Menu (⋮) → "Adicionar à tela inicial".
 
-### Atualizações em tempo real
-- O Service Worker busca atualizações automaticamente
-- Quando novo conteúdo é publicado no GitHub Pages, o app atualiza em background
-- Usuário recebe novo conteúdo na próxima navegação
+A opção não aparece? O site precisa estar em HTTPS (ou em `localhost`) e o service worker, registrado: veja o console do navegador.
 
----
-
-## 🤖 App Android Nativo (Capacitor)
-
-### Pré-requisitos
-- Android Studio Otter (2025.2.1) ou mais novo (Capacitor 8)
-- Java JDK 21+
-- Node.js 22+ e pnpm
-
-### Setup inicial
+### Testar no computador
 
 ```bash
-# 1. Instalar dependências do Capacitor
+pnpm docs:build
+pnpm docs:preview          # http://localhost:4173
+uv run --no-sync python -m pytest tests/test_pwa.py   # manifest, ícones, service worker e página offline
+```
+
+Pelo IP da rede (`http://192.168.1.X:4173`) o site abre no celular, mas não instala nem funciona offline: o navegador só libera isso em HTTPS ou `localhost`.
+
+### Trocar os ícones do PWA
+
+`pnpm icons:generate` regrava os 8 tamanhos em `docs/public/icons/` a partir da imagem na variável `source`, no fim de `scripts/generate_icons.py`. Aponte-a para um PNG quadrado de pelo menos 512 px: a imagem padrão (`cidade.jpg`) não é quadrada e sai achatada.
+
+## App Android
+
+Pré-requisitos: Node 22+, pnpm, JDK 21 e Android Studio com o SDK 36.
+
+```bash
 pnpm install
+pnpm docs:build            # o Capacitor copia docs/.vitepress/dist
+pnpm android:add           # só na primeira vez: cria a pasta android/ (fora do git)
 
-# 2. Gerar ícones do app
-pnpm icons:generate
-
-# 3. Adicionar plataforma Android (primeira vez)
-pnpm android:add
+pnpm android:build         # APK de teste em android/app/build/outputs/apk/debug/app-debug.apk
+pnpm android:run           # instala no celular ligado por USB, com depuração ativada
+pnpm android:open          # abre no Android Studio
 ```
 
-### Build do app
+O ícone do app nasce com o padrão do Capacitor. Para trocar, use no Android Studio: `app` → New → Image Asset.
 
-```bash
-# Sincronizar código web com projeto Android
-pnpm android:sync
+### De onde vem o conteúdo
 
-# Abrir no Android Studio
-pnpm android:open
+`server.url`, em `capacitor.config.json`, aponta para o site publicado. Por isso capítulo novo aparece sem gerar outro APK.
 
-# Build APK direto (sem Android Studio)
-pnpm android:build
-```
+- **Desenvolver com o servidor local:** rode `pnpm docs:dev --host`, troque `url` por `http://SEU_IP:5173` e `cleartext` por `true`. Não faça commit dessa troca.
+- **Levar o livro dentro do APK:** apague o bloco `server` e rode `pnpm android:build`. O app abre sem internet desde a primeira vez, mas cada capítulo novo exige outro APK.
 
-O APK será gerado em: `android/app/build/outputs/apk/debug/app-debug.apk`
+A documentação do Capacitor diz que `server.url` é feito para desenvolvimento, não para produção. Antes de publicar na Play Store, prefira a segunda opção.
 
-### Testar no dispositivo
+### Publicar na Google Play
 
-```bash
-# Conecte celular via USB com depuração ativada
-pnpm android:run
-```
+1. Crie a chave uma vez e guarde fora do repositório. Se você a perder, não consegue mais assinar atualizações com ela.
 
----
+   ```bash
+   keytool -genkey -v -keystore ~/baia-cinzenta.keystore -alias baia-cinzenta -keyalg RSA -keysize 2048 -validity 10000
+   ```
 
-## 🔄 Como funciona a atualização em tempo real?
+2. Aumente `versionCode` em `android/app/build.gradle` e gere o pacote assinado (AAB). As senhas vêm do ambiente, nunca de um arquivo do projeto:
 
-### Arquitetura Híbrida
-```
-GitHub Push → GitHub Pages → Atualiza site web
-                                    ↓
-                          App busca do servidor web
-```
+   ```bash
+   pnpm android:sync
+   pnpm exec cap build android --androidreleasetype AAB \
+     --keystorepath ~/baia-cinzenta.keystore --keystorealias baia-cinzenta \
+     --keystorepass "$KEYSTORE_PASS" --keystorealiaspass "$KEY_PASS"
+   ```
 
-O app **não empacota** o conteúdo HTML:
-- Ele carrega o site do GitHub Pages em um WebView otimizado
-- Quando a publicação no GitHub Pages termina, o app pode carregar o novo conteúdo
-- O aplicativo remoto recebe o conteúdo publicado sem republicação na Google Play Store; a atualização depende do cache e do carregamento.
+3. Envie o `.aab` em <https://play.google.com/console>.
 
-### Configuração (capacitor.config.json)
-```json
-{
-  "server": {
-    "url": "https://juninmd.github.io/ecos-de-baia-cinzenta/"
-  }
-}
-```
-
-Para development local, mude para:
-```json
-{
-  "server": {
-    "url": "http://192.168.1.X:5173",  // Seu IP local
-    "cleartext": true
-  }
-}
-```
-
----
-
-Para publicação, ícones e solução de problemas, consulte [ANDROID-PUBLICACAO.md](ANDROID-PUBLICACAO.md).
+Não há workflow que gere o APK: hoje o build do app é só local.
