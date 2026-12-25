@@ -51,7 +51,7 @@ Coleção de stills 35mm em formato **1344×756 (16:9)** gerados com âncora fis
 
 Gerenciar com `python3 -m scripts.art_gen.gallery_queue status` / `next --limit 4`:
 - `marco_ch252_seal_table` · `rangel_ch112_typewriter_flight` · `vasco_ch177_workshop_welder` · `isis_ch242_loupe_signatures` · `nina_ch249_mesa_accusation` · `te_ch245_reading_charter` · `braga_ch234_dock_ratchet` · `enzo_sofia_ch130_pizzeria` · `taxidermista_ch48_clocktower`.
-- **Aria:** apenas em pixel art dentro de telas (`aria_pixel.png`), nunca como corpo físico ou holograma ([aria.md](../../personagens/aria.md)).
+- **Aria:** apenas em pixel art dentro de telas (`aria_pixel.png`), nunca como corpo físico ou holograma ([aria.md](../../../personagens/aria.md)).
 - **Continuidade:** todas as mãos, braços, olhos, acessórios e fases temporais foram auditados contra `docs/personagens/*.md`.
 - **Descartes de auditoria:** 3 gerações intermediárias de Valéria foram descartadas por inversão esquerda/direita da luva/órtese da mão esquerda e substituídas pelas versões finais com enquadramento voltado à esquerda.
 
