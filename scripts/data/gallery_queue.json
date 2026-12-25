@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "model": "gemini-nano-banana-3",
+  "aspect_ratio": "16:9",
+  "shots": [
+    {
+      "id": "gabo_ch01_alley_rain",
+      "batch": 1,
+      "priority": 1,
+      "character": "gabo",
+      "phase": "Cap. 1",
+      "anchor": "docs/public/personagens/gabo.jpg",
+      "output": "gabo/gabo_ch01_alley_rain.jpg",
+      "status": "done"
+    },
+    {
+      "id": "gabo_ch02_phonebooth_flood",
+      "batch": 1,
+      "priority": 2,
+      "character": "gabo",
+      "phase": "Cap. 2",
+      "anchor": "docs/public/personagens/gabo.jpg",
+      "output": "gabo/gabo_ch02_phonebooth_flood.jpg",
+      "status": "done"
+    },
+    {
+      "id": "gabo_ch08_cobalt_interior",
+      "batch": 1,
+      "priority": 3,
+      "character": "gabo",
+      "phase": "Cap. 8",
+      "anchor": "docs/public/personagens/gabo.jpg",
+      "output": "gabo/gabo_ch08_cobalt_interior.jpg",
+      "status": "done"
+    },
+    {
+      "id": "gabo_ch100_exoskeleton_corridor",
+      "batch": 1,
+      "priority": 4,
+      "character": "gabo",
+      "phase": "Cap. 99-108",
+      "anchor": "docs/public/personagens/gabo.jpg",
+      "output": "gabo/gabo_ch100_exoskeleton_corridor.jpg",
+      "status": "done"
+    },
+    {
+      "id": "gabo_ch180_industrial_arm_frame",
+      "batch": 1,
+      "priority": 5,
+      "character": "gabo",
+      "phase": "Cap. 177-226",
+      "anchor": "docs/public/personagens/gabo.jpg",
+      "output": "gabo/gabo_ch180_industrial_arm_frame.jpg",
+      "status": "done"
+    },
+    {
+      "id": "gabo_ch256_eight_doors_sling",
+      "batch": 1,
+      "priority": 6,
+      "character": "gabo",
+      "phase": "Cap. 255-256",
+      "anchor": "docs/public/personagens/gabo.jpg",
+      "output": "gabo/gabo_ch256_eight_doors_sling.jpg",
+      "status": "done"
+    },
+    {
+      "id": "val_ch05_rooftop_rain",
+      "batch": 1,
+      "priority": 7,
+      "character": "valeria",
+      "phase": "Cap. 3-29",
+      "anchor": "docs/public/personagens/val.png",
+      "output": "valeria/val_ch05_rooftop_rain.jpg",
+      "status": "done"
+    },
+    {
+      "id": "val_ch100_deck_left_arm",
+      "batch": 1,
+      "priority": 8,
+      "character": "valeria",
+      "phase": "Cap. 97-176",
+      "anchor": "docs/public/personagens/val.png",
+      "output": "valeria/val_ch100_deck_left_arm.jpg",
+      "status": "done"
+    },
+    {
+      "id": "val_ch256_gate_left_arm",
+      "batch": 1,
+      "priority": 9,
+      "character": "valeria",
+      "phase": "Cap. 256",
+      "anchor": "docs/public/personagens/val.png",
+      "output": "valeria/val_ch256_gate_left_arm.jpg",
+      "status": "done"
+    },
+    {
+      "id": "livia_ch106_field_camera",
+      "batch": 1,
+      "priority": 10,
+      "character": "livia",
+      "phase": "Cap. 106+",
+      "anchor": "docs/public/personagens/livia_2.png",
+      "output": "livia/livia_ch106_field_camera.jpg",
+      "status": "done"
+    },
+    {
+      "id": "livia_ch228_printing_press",
+      "batch": 1,
+      "priority": 11,
+      "character": "livia",
+      "phase": "Cap. 228",
+      "anchor": "docs/public/personagens/livia_2.png",
+      "output": "livia/livia_ch228_printing_press.jpg",
+      "status": "done"
+    },
+    {
+      "id": "livia_ch20_newsroom_tape",
+      "batch": 2,
+      "priority": 1,
+      "character": "livia",
+      "phase": "Cap. 1-105",
+      "anchor": "docs/public/personagens/livia.png",
+      "output": "livia/livia_ch20_newsroom_tape.jpg",
+      "status": "pending",
+      "prompt": "New cinematic 35mm film still photograph, medium side-angle shot in a cramped rainy downtown newsroom office late at night, NOT a frontal portrait. Keep the exact face, light brown shoulder-length hair tied half-up in a messy bun, grey-green direct eyes, olive-green field jacket with sleeves pushed up, and the small black feather tattoo on her inner LEFT forearm of the woman in the reference photo. Completely different pose and action: leaning over a cluttered wooden desk lit by a green banker's lamp, writing hurried notes with a pen in a spiral paper notebook while listening to a small vintage microcassette tape recorder sitting beside an old silver 35mm SLR film camera and scattered black-and-white contact sheets. Rain streaks down the tall office window overlooking blurred neon city lights. Organic 35mm film grain, gritty investigative noir film still. NO text, NO watermark."
+    },
+    {
+      "id": "clara_ch253_seals_guard",
+      "batch": 2,
+      "priority": 2,
+      "character": "clara",
+      "phase": "Cap. 253",
+      "anchor": "docs/public/personagens/clara.png",
+      "output": "clara/clara_ch253_seals_guard.jpg",
+      "status": "pending",
+      "prompt": "New cinematic 35mm film still photograph, medium three-quarter shot inside a shadowed dimly lit old community cinema lobby at night, NOT a frontal portrait. Keep the exact face, dark brown hair in a thick side braid, small vertical scar through her left eyebrow, warm determined brown eyes, dark charcoal work shirt, and weathered beige canvas utility apron with pockets full of bandages and vials of the young woman in the reference photo. Completely different pose and action: sitting upright on a wooden crate beside stacked cardboard archive boxes tied with twine and stamped with red wax seals, keeping vigilant watch over the sealed records while holding an old scuffed shortwave radio tightly in her right hand. Warm dusty tungsten bulb casts dramatic shadows across faded velvet seats and peeling theater walls behind her. Organic 35mm film grain, grounded realistic drama cinema. NO text, NO watermark."
+    },
+    {
+      "id": "bio_dante_ch250_testimony",
+      "batch": 2,
+      "priority": 3,
+      "character": "bio_dante",
+      "phase": "Cap. 250",
+      "anchor": "docs/public/personagens/bio_dante.png",
+      "output": "bio_dante/bio_dante_ch250_testimony.jpg",
+      "status": "pending",
+      "prompt": "New cinematic 35mm film still photograph, low-angle three-quarter medium shot in a decaying grand old cinema auditorium, NOT a frontal portrait. Keep the exact face, slicked-back dark hair with subtle silver temples, flawless synthetic pale skin, cold grey eyes with faint blue luminescent iris ring, and tailored high-collar charcoal corporate coat of the man in the reference photo. Completely different pose and action: standing rigidly upright in the center aisle beside an old wooden witness chair facing off-camera, hands clasped behind his back, unnaturally still military posture as dusty shafts of cold daylight cut through the dark theater from a high cracked transom window. Organic 35mm film grain, stark neo-noir cinematography. NO text, NO watermark."
+    },
+    {
+      "id": "vilar_ch252_fire_door",
+      "batch": 2,
+      "priority": 4,
+      "character": "vilar",
+      "phase": "Cap. 252",
+      "anchor": "docs/public/personagens/jonas.jpg",
+      "output": "vilar/vilar_ch252_fire_door.jpg",
+      "status": "pending",
+      "prompt": "New cinematic 35mm film still photograph, dramatic side-angle shot with the man FACING RIGHT so his empty LEFT sleeve is unmistakable, NOT a frontal portrait. Keep the exact face, grizzled grey military crew-cut hair, dark exhausted eyes, jagged chin scar, and worn buttoned police uniform of the 55-year-old man in the reference photo. Phase canon (post-Ch. 89): his LEFT arm is amputated below the shoulder, the empty left uniform sleeve neatly pinned flat against his chest. Completely different pose and action: bracing his broad back and shoulder firmly against a heavy rusted metal fire-exit push-bar door inside a dark smoke-hazed cinema corridor, gripping an old battered .38 revolver tightly in his RIGHT hand, teeth clenched as sparks and harsh red emergency exit light pierce the gloom. Organic 35mm film grain, gritty noir action thriller. NO text, NO watermark."
+    },
+    {
+      "id": "elara_ch245_wheelchair_defense",
+      "batch": 2,
+      "priority": 5,
+      "character": "elara",
+      "phase": "Cap. 245-251",
+      "anchor": "docs/public/personagens/elara.png",
+      "output": "elara/elara_ch245_wheelchair_defense.jpg",
+      "status": "pending",
+      "prompt": "New cinematic 35mm film still photograph, wide-medium three-quarter shot inside a worn vintage community theater, NOT a frontal portrait. Keep the exact face, silver hair, cold ice-blue eyes, flawless pale skin, and minimalist white high-collar tailored coat of the woman in the reference photo. Phase canon (post-Ch. 225): she is seated calmly in a sleek dark steel wheelchair positioned near the edge of a scratched wooden stage, holding a thick manila paper archive folder flat across her lap with both hands, staring steadily off-frame with unblinking composure. Faded red theater curtains and warm dusty footlights behind her contrast with her stark white attire. Organic 35mm film grain, prestige political noir cinema. NO text, NO watermark."
+    },
+    {
+      "id": "krell_ch251_mesa_cane",
+      "batch": 2,
+      "priority": 6,
+      "character": "krell",
+      "phase": "Cap. 251",
+      "anchor": "docs/public/personagens/krell.jpg",
+      "output": "krell/krell_ch251_mesa_cane.jpg",
+      "status": "pending",
+      "prompt": "New cinematic 35mm film still photograph, wide eye-level dramatic shot emphasizing scale inside a grand decaying cinema hall, NOT a frontal portrait. Keep the exact face, short stature (1.35m man with dwarfism), slicked-back platinum blonde hair, cold calculating cybernetic blue eyes, bespoke tailored charcoal three-piece suit, and black titanium cane of the man in the reference photo. Completely different pose and action: standing calmly alone in the wide center aisle far from blurred seated onlookers, leaning one hand lightly on the silver handle of his black titanium cane, head tilted slightly upward with icy composure as cool bluish overhead projector beam hits his shoulders and dust drifts in the air. Organic 35mm film grain, realistic neo-noir cinematography. NO text, NO watermark."
+    },
+    {
+      "id": "elias_ch224_elevator_choice",
+      "batch": 2,
+      "priority": 7,
+      "character": "elias",
+      "phase": "Cap. 224",
+      "anchor": "docs/public/personagens/elias.png",
+      "output": "elias/elias_ch224_elevator_choice.jpg",
+      "status": "pending",
+      "prompt": "New cinematic 35mm film still photograph, tight medium side-angle shot inside a grimy subterranean freight elevator, NOT a frontal portrait. Keep the exact gaunt face, ashen sunless skin, tangled sweaty brown hair plastered to forehead, wide terrified brown eyes, and filthy grease-stained maintenance coveralls with cracked ID badge of the 38-year-old man in the reference photo. Completely different pose and action: wearing a worn canvas backpack, trembling right hand hovering inches above the battered illuminated DOWN button on the rusty steel control panel while the dim amber shaft light catches sweat on his face and grease on his knuckles. Deep claustrophobic shadows, damp concrete walls visible through the mesh gate. Organic 35mm film grain, raw survival thriller cinema. NO text, NO watermark."
+    },
+    {
+      "id": "marco_ch252_seal_table",
+      "batch": 2,
+      "priority": 8,
+      "character": "marco",
+      "phase": "Cap. 252",
+      "anchor": "docs/public/personagens/marco.png",
+      "output": "marco/marco_ch252_seal_table.jpg",
+      "status": "pending",
+      "prompt": "New cinematic 35mm film still photograph, medium high-angle shot looking down slightly over a scarred wooden table, NOT a frontal portrait. Keep the exact face, slicked-back dark brown hair, cold unreadable brown eyes, subtle faint linear scars along his cheeks, and immaculate charcoal tailored Italian suit of the man in the reference photo. Completely different pose and action: leaning forward slightly to press a heavy brass municipal wax seal firmly onto an open paper document beside an uncapped fountain pen and a small red wax candle, utterly composed despite distant dust drifting from the ceiling under a single harsh overhead tungsten bulb. Organic 35mm film grain, grounded noir drama cinema. NO text, NO watermark."
+    },
+    {
+      "id": "rangel_ch112_typewriter_flight",
+      "batch": 3,
+      "priority": 1,
+      "character": "rangel",
+      "phase": "Cap. 112",
+      "anchor": "docs/public/personagens/rangel.png",
+      "output": "rangel/rangel_ch112_typewriter_flight.jpg",
+      "status": "pending",
+      "prompt": "New cinematic 35mm film still photograph, medium tracking shot from the side in a rainy dark downtown alleyway at night, NOT a frontal portrait. Keep the exact heavy-set balding face, big belly, thinning damp grey hair, tired bagged brown eyes, wooden toothpick in the corner of his mouth, sweat-soaked wrinkled short-sleeved dress shirt, wide suspenders, and loose tie of the 45-year-old man in the reference photo. Completely different pose and action: hurrying awkwardly through glistening rain puddles while hugging a heavy vintage green Olivetti manual typewriter tightly against his chest with both ink-stained hands, glancing nervously back over his shoulder toward distant flashing blue police strobe lights reflecting off wet brick walls. Organic 35mm film grain, gritty noir cinema. NO text, NO watermark."
+    },
+    {
+      "id": "vasco_ch177_workshop_welder",
+      "batch": 3,
+      "priority": 2,
+      "character": "vasco",
+      "phase": "Cap. 177",
+      "anchor": "docs/public/personagens/vasco.png",
+      "output": "vasco/vasco_ch177_workshop_welder.jpg",
+      "status": "pending",
+      "prompt": "New cinematic 35mm film still photograph, medium three-quarter shot inside a cramped cluttered underground cybernetics garage, NOT a frontal portrait. Keep the exact squat stocky build, shaved sides dark greasy hair, cheap ceramic plate replacing the left half of his face with visible weld seam, one bloodshot brown eye and one glowing bionic lens, metal teeth, unlit chewed cigar clamped in his mouth, stained rubber butcher apron over dirty tank top, and crude industrial mechanical prosthetic arms of the 47-year-old man in the reference photo. Completely different pose and action: hunched over a scarred metal workbench clamping heavy steel arm-brace struts into a vise, sparks drifting softly from a grinding tool in the dim cluttered workshop hung with dangling salvaged cables and amber work lamps. Organic 35mm film grain, raw gritty cyberpunk noir. NO text, NO watermark."
+    },
+    {
+      "id": "isis_ch242_loupe_signatures",
+      "batch": 3,
+      "priority": 3,
+      "character": "isis",
+      "phase": "Cap. 242",
+      "anchor": "docs/public/personagens/isis.png",
+      "output": "isis/isis_ch242_loupe_signatures.jpg",
+      "status": "pending",
+      "prompt": "New cinematic 35mm film still photograph, medium close side-angle shot at a long wooden archive table at night, NOT a frontal portrait. Keep the exact face of the tall slim 35-year-old Black Brazilian woman, short voluminous natural black hair with a distinct white streak at the temple, thin round glasses, grey wool coat buttoned to the neck over a crisp white shirt, and calm exact expression of the woman in the reference photo. Completely different pose and action: bent slightly forward examining stacks of yellowed handwritten archive ledgers lined up neatly under a small bright pool of desk lamp light, holding a metal 20x magnifying loupe close to the paper with her right hand while checking an entry with a steel ruler in her left hand. Deep shadowed room behind her, dust motes in the warm beam. Organic 35mm film grain, sharp investigative noir cinema. NO text, NO watermark."
+    },
+    {
+      "id": "nina_ch249_mesa_accusation",
+      "batch": 3,
+      "priority": 4,
+      "character": "nina",
+      "phase": "Cap. 249",
+      "anchor": "docs/public/personagens/nina.png",
+      "output": "nina/nina_ch249_mesa_accusation.jpg",
+      "status": "pending",
+      "prompt": "New cinematic 35mm film still photograph, medium low-angle shot inside a crowded dimly lit decaying old cinema auditorium, NOT a frontal portrait. Keep the exact gaunt serious face, dark braids tied with a bright orange woven strap ribbon, unblinking black eyes, faint ash dust on her cheek, and oversized worn brown canvas jacket of the 19-year-old Brazilian woman in the reference photo. Completely different pose and action: standing straight and motionless in front of wooden seating rows, gripping a small dog-eared paper notebook tightly in both hands against her waist, staring steadily off-frame toward the accused with quiet fierce resolve. Warm tungsten overhead beam illuminates her shoulders against dark blurred silhouettes in the background. Organic 35mm film grain, intense realistic drama cinema. NO text, NO watermark."
+    },
+    {
+      "id": "te_ch245_reading_charter",
+      "batch": 3,
+      "priority": 5,
+      "character": "tere_prado",
+      "phase": "Cap. 245",
+      "anchor": "docs/public/personagens/te.png",
+      "output": "tere_prado/te_ch245_reading_charter.jpg",
+      "status": "pending",
+      "prompt": "New cinematic 35mm film still photograph, medium three-quarter shot beside a battered wooden podium in an old community theater, NOT a frontal portrait. Keep the exact stocky 52-year-old Brazilian woman's face, short grey hair under a blue headscarf tied at the nape, reading glasses pushed up on her forehead, worn leather printer apron over rolled-up shirt sleeves, and ink-black hands of the woman in the reference photo. Completely different pose and action: standing solidly upright holding a freshly printed broadsheet paper charter out with both ink-stained hands as she reads aloud carefully, pencil tucked behind her ear, warm tungsten overhead light reflecting off faded wood panels and vintage theater curtains. Organic 35mm film grain, grounded realistic drama cinema. NO text, NO watermark."
+    },
+    {
+      "id": "braga_ch234_dock_ratchet",
+      "batch": 3,
+      "priority": 6,
+      "character": "braga",
+      "phase": "Cap. 234",
+      "anchor": "docs/public/personagens/braga.png",
+      "output": "braga/braga_ch234_dock_ratchet.jpg",
+      "status": "pending",
+      "prompt": "New cinematic 35mm film still photograph, wide-medium low-angle shot on a rain-soaked flooded industrial harbor dock at night, NOT a frontal portrait. Keep the exact towering gaunt 57-year-old dockworker's face, huge wasted shoulders, shaved grey head with a wide scar across the crown, small unblinking brown eyes, swollen damaged knuckles, and faded navy coveralls with crumpled port ID badge of the man in the reference photo. Completely different pose and action: standing completely still beside rusty mooring bollards in cold coastal mist, a coiled heavy steel cargo ratchet strap hanging calmly from his scarred hands, distant sodium crane lamps glowing amber across dark oily water behind him. Organic 35mm film grain, ominous grounded noir thriller. NO text, NO watermark."
+    },
+    {
+      "id": "enzo_sofia_ch130_pizzeria",
+      "batch": 3,
+      "priority": 7,
+      "character": "enzo_sofia",
+      "phase": "Parte XIII",
+      "anchor": "docs/public/personagens/enzo_sofia.png",
+      "output": "enzo_sofia/enzo_sofia_ch130_pizzeria.jpg",
+      "status": "pending",
+      "prompt": "New cinematic 35mm film still photograph, warm medium-wide interior shot inside a small humble neighborhood brick-oven pizzeria at night during a city blackout, NOT a frontal portrait. Keep the exact faces, stout builds, greying hair under caps/bandanas, kind weathered brown eyes, and tomato-sauce-stained aprons of the older Italian-Brazilian couple (62-year-old man and 59-year-old woman) in the reference photo. Completely different pose and action: working side by side near the glowing fiery opening of a rustic brick wood-fired pizza oven — the man sliding a wooden peel into the flames while the woman hands a hot parchment-wrapped box across the worn wooden counter toward the dim rain-streaked doorway. Rich warm firelight contrasts with cold blue blackout night outside the window. Organic 35mm film grain, heartfelt gritty noir cinema. NO text, NO watermark."
+    },
+    {
+      "id": "taxidermista_ch48_clocktower",
+      "batch": 3,
+      "priority": 8,
+      "character": "taxidermista",
+      "phase": "Cap. 48",
+      "anchor": "docs/public/personagens/taxidermista.png",
+      "output": "taxidermista/taxidermista_ch48_clocktower.jpg",
+      "status": "pending",
+      "prompt": "New cinematic 35mm film still photograph, eerie high-angle wide-medium shot inside a cavernous flooded antique clocktower at night, NOT a frontal portrait. Keep the exact slender 55-year-old man's face, long greasy grey hair tied in a ponytail, jeweler magnifying loupe glasses, heavy stained leather apron over worn Victorian dark attire, and stained long fingers of the man in the reference photo. Completely different pose and action: standing calmly on a wet iron catwalk high above giant turning brass clockwork gears and rising dark floodwater, looking coldly downward toward the abyss with both hands resting on the iron railing, pale moonlight streaming through a shattered giant clock face behind him illuminating drifting dust and mist. Organic 35mm film grain, gothic cyberpunk noir thriller. NO text, NO watermark."
+    }
+  ]
+}
