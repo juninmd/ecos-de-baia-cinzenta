@@ -7,7 +7,7 @@ Custo: **R$ 0,00** — tudo roda em serviços gratuitos.
 
 | Etapa | Serviço | Custo |
 |---|---|---|
-| Agendamento diário | GitHub Actions (`cron`) | grátis (repo público = minutos ilimitados) |
+| Execução | GitHub Actions (`workflow_dispatch`) | grátis (repo público = minutos ilimitados) |
 | Capa do capítulo | arte já commitada em `docs/public/capitulo_N.jpg`, senão [Pollinations](https://pollinations.ai) | grátis |
 | **Cenas com personagens consistentes** | Space `black-forest-labs/FLUX.1-Kontext-Dev` usando os retratos de `docs/public/personagens/` como âncora de identidade | grátis (ZeroGPU) |
 | **Movimento real das cenas** | Space `Lightricks/ltx-video-distilled` (image-to-video) | grátis (ZeroGPU) |
@@ -30,9 +30,15 @@ O capítulo é quebrado em 4 cenas. Para cada cena:
 Cada etapa degrada sozinha: Kontext falhou → gera sem referência; LTX falhou → Ken Burns por
 ffmpeg. O vídeo sempre sai.
 
-O estado (`.daily_telegram_state.json`) guarda o último capítulo enviado e é commitado de volta
-com `[skip ci]`, então o pipeline retoma exatamente de onde parou. Ao chegar no último capítulo,
-recomeça do primeiro.
+## Reexecutar sem repetir
+
+O capítulo do dia sai da data (UTC), sem depender de estado. O arquivo `.daily_telegram_state.json`
+guarda o que já chegou hoje ao canal: foto, cada mensagem de texto e vídeo. No GitHub Actions ele
+fica no cache, com uma chave por dia; nada é commitado.
+
+- Falhou no meio: rode o workflow de novo no mesmo dia. Só sai o que faltou.
+- Já entregou tudo: rodar de novo não envia nada.
+- Quer mesmo repetir: marque *Reenviar mesmo o que já saiu hoje* (ou `--force`).
 
 ## Setup (uma vez)
 
@@ -42,7 +48,8 @@ recomeça do primeiro.
 3. **Cadastrar os secrets** no repositório (Settings → Secrets and variables → Actions):
    - `TELEGRAM_BOT_TOKEN`
    - `TELEGRAM_CHAT_ID`
-4. Pronto. O workflow `Daily Telegram Chapter` roda todo dia às **08:00 BRT** (11:00 UTC).
+4. Pronto. O workflow `Daily Telegram Chapter` não tem agendamento próprio (`schedule`) neste repositório:
+   ele roda quando alguém ou algum agendador externo o dispara.
 
 Para disparar manualmente: aba Actions → *Daily Telegram Chapter* → *Run workflow*
 (dá para escolher um capítulo específico, pular o vídeo ou rodar em modo `dry-run`).

@@ -22,6 +22,11 @@ on:
         required: false
         default: false
         type: boolean
+      force:
+        description: "Reenviar mesmo o que já saiu hoje"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -47,6 +52,20 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements-ci.txt
 
+      # O que já chegou ao canal hoje. Sem isto, reexecutar no mesmo dia repetia
+      # a foto e todas as mensagens (#572). O cache é imutável: uma chave por
+      # execução, e a restauração pega a mais recente do dia (UTC, como a fila).
+      - name: Delivery day
+        id: day
+        run: echo "utc=$(date -u +%F)" >> "$GITHUB_OUTPUT"
+
+      - name: Restore today's delivery
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .daily_telegram_state.json
+          key: daily-telegram-${{ steps.day.outputs.utc }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: daily-telegram-${{ steps.day.outputs.utc }}-
+
       # Inputs do workflow_dispatch são texto não confiável: entram por env,
       # nunca interpolados no shell (#558). capítulo é validado como número e
       # os argumentos são um array Bash executado no mesmo passo.
@@ -59,6 +78,7 @@ jobs:
           IN_SKIP_VIDEO: ${{ inputs.skip_video }}
           IN_DRY_RUN: ${{ inputs.dry_run }}
           IN_SIMPLE_VIDEO: ${{ inputs.simple_video }}
+          IN_FORCE: ${{ inputs.force }}
         run: |
           args=()
           if [ -n "$IN_CHAPTER" ]; then
@@ -69,10 +89,19 @@ jobs:
           fi
           if [ "$IN_SKIP_VIDEO" = "true" ]; then args+=(--no-video); fi
           if [ "$IN_DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          if [ "$IN_FORCE" = "true" ]; then args+=(--force); fi
           if [ "$IN_SIMPLE_VIDEO" != "true" ]; then args+=(--animated --scenes 4); fi
           python -m scripts.daily_telegram.main "${args[@]}"
 
-      # Não existe passo de persistência: o capítulo do dia é derivado da data
+      # Também depois de falha: é quando a próxima execução precisa retomar.
+      - name: Save today's delivery
+        if: always() && inputs.dry_run != true
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .daily_telegram_state.json
+          key: daily-telegram-${{ steps.day.outputs.utc }}-${{ github.run_id }}-${{ github.run_attempt }}
+
+      # O progresso não vai para o git: o capítulo do dia é derivado da data
       # em scripts/daily_telegram/state.py. A versão anterior commitava o
       # progresso e dava `git push` no master, que é protegido — o push falhava
       # com GH006 em todo run desde 27/07 e a fila reenviava o mesmo capítulo.
