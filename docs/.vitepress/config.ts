@@ -6,6 +6,7 @@ import { deriveDescription, sitemapItems, socialMeta } from './social-meta.mjs'
 import { prefixCoverPath } from './cover-path.mjs'
 import { chapterImages } from './chapter-gallery.mjs'
 import { stripDiagramHints } from './preload-hints.mjs'
+import { leanImages } from './lean-images.mjs'
 ﻿import { defineConfig } from 'vitepress'
 import { withMermaid } from 'vitepress-plugin-mermaid'
 
@@ -27,7 +28,10 @@ export default withMermaid(defineConfig({
     'auditoria_repeticao.md',
     'auditoria_tiques.md',
   ],
-  buildEnd: ({ outDir }) => stripDiagramHints(outDir),
+  buildEnd: async ({ outDir }) => {
+    await stripDiagramHints(outDir)
+    await leanImages(outDir)
+  },
   // Sitemap for search engines: canonical URLs (no .html), backstage pages out.
   sitemap: {
     hostname: 'https://juninmd.github.io',
