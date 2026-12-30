@@ -74,6 +74,12 @@ body.reader-mode-active .vp-doc p.in-focus, body.reader-mode-active .vp-doc p.ac
 @keyframes sd-rise { from { opacity: 0; transform: translateY(18px); } }
 @keyframes sd-fade { from { opacity: 0; } }
 @keyframes sd-kenburns { from { transform: scale(1.02); } to { transform: scale(1.12) translate(-1.5%, 1%); } }
+.chapter-meta span { transition: border-color .2s ease, color .2s ease, transform .2s var(--sd-ease); }
+.chapter-meta span:hover { border-color: var(--sd-sodium); color: var(--sd-paper); transform: translateY(-1px); }
+@media (prefers-reduced-motion: reduce) {
+  .vp-doc h1, .chapter-cover, .vp-doc p.active-reading::before { animation: none; }
+  .tts-marker:hover, .chapter-meta span:hover { transform: none; }
+}
 @media (max-width: 640px) {
   .vp-doc { padding-inline: 1.15rem; }
   .vp-doc p.active-reading::before { left: -10px; }

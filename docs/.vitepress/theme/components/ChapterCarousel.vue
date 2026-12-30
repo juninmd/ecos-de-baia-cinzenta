@@ -69,90 +69,49 @@ const onKey = (e) => {
 
 <style scoped>
 .chapter-carousel { position: relative; }
-
 .carousel-track {
-  display: flex;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scrollbar-width: none;
-  overscroll-behavior-x: contain;
-  background: #07070b;
+  display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+  overscroll-behavior-x: contain; background: #07070b;
 }
 .carousel-track::-webkit-scrollbar { display: none; }
 .carousel-track:focus-visible { outline: 3px solid var(--sd-sodium); outline-offset: -3px; }
-
 .carousel-slide { flex: 0 0 100%; margin: 0; scroll-snap-align: center; scroll-snap-stop: always; }
 .carousel-slide img { width: 100%; background: #07070b; user-select: none; }
 
 .carousel-btn {
-  position: absolute;
-  top: 50%;
-  z-index: 2;
-  width: 44px;
-  height: 44px;
-  margin-top: -22px;
-  border-radius: 50%;
-  border: 1px solid rgba(255, 181, 71, 0.6);
-  background: rgba(6, 8, 12, 0.7);
-  color: #fff;
-  font-size: 1.7rem;
-  line-height: 1;
-  cursor: pointer;
-  backdrop-filter: blur(4px);
-  transition: background 0.2s ease, transform 0.2s ease;
+  position: absolute; top: 50%; z-index: 2; width: 44px; height: 44px; margin-top: -22px;
+  border-radius: 50%; border: 1px solid rgba(255, 181, 71, 0.6); background: rgba(6, 8, 12, 0.7);
+  color: #fff; font-size: 1.7rem; line-height: 1; cursor: pointer; backdrop-filter: blur(4px);
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s var(--sd-ease);
 }
 .carousel-btn.prev { left: 12px; }
 .carousel-btn.next { right: 12px; }
 .carousel-btn:hover { background: var(--sd-sodium); color: var(--sd-ink); transform: scale(1.08); }
+.carousel-btn:active { transform: scale(0.94); }
 .carousel-btn:focus-visible { outline: 3px solid var(--sd-sodium); outline-offset: 2px; }
 
 .carousel-footer {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 10px;
-  z-index: 2;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  pointer-events: none;
+  position: absolute; left: 0; right: 0; bottom: 10px; z-index: 2;
+  display: flex; align-items: center; justify-content: center; gap: 14px; pointer-events: none;
 }
 /* Canto superior: a arte costuma trazer legenda queimada na base. */
 .carousel-count {
-  position: absolute;
-  top: 10px;
-  right: 12px;
-  z-index: 2;
-  pointer-events: none;
-  padding: 2px 10px;
-  border-radius: 999px;
-  background: rgba(6, 8, 12, 0.7);
-  color: #fff;
-  font-family: var(--vp-font-family-mono);
-  font-size: 0.8rem;
+  position: absolute; top: 10px; right: 12px; z-index: 2; pointer-events: none;
+  padding: 2px 10px; border-radius: 999px; background: rgba(6, 8, 12, 0.7);
+  color: #fff; font-family: var(--vp-font-family-mono); font-size: 0.8rem;
 }
 .carousel-dots { display: flex; gap: 2px; pointer-events: auto; }
-.carousel-dot {
-  width: 24px;
-  height: 24px;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  cursor: pointer;
-  position: relative;
-}
+.carousel-dot { width: 24px; height: 24px; padding: 0; border: 0; background: transparent; cursor: pointer; position: relative; }
 .carousel-dot::after {
-  content: "";
-  position: absolute;
-  inset: 8px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.45);
-  transition: background 0.2s ease, transform 0.2s ease;
+  content: ""; position: absolute; inset: 8px; border-radius: 50%; background: rgba(255, 255, 255, 0.45);
+  transition: background 0.2s ease, transform 0.2s var(--sd-ease);
 }
 .carousel-dot[aria-current="true"]::after { background: var(--sd-sodium); transform: scale(1.35); }
 .carousel-dot:focus-visible { outline: 2px solid var(--sd-sodium); border-radius: 50%; }
 
+@media (prefers-reduced-motion: reduce) {
+  .carousel-btn:hover, .carousel-btn:active, .carousel-dot[aria-current="true"]::after { transform: none; }
+}
 @media (max-width: 640px) {
   .carousel-btn { width: 40px; height: 40px; margin-top: -20px; }
   .carousel-btn.prev { left: 6px; }

@@ -64,7 +64,7 @@ watch(() => page.value.relativePath, () => { exitFocus(); refresh() })
 </script>
 
 <template>
-  <div class="reading-progress-bar" :style="{ width: `${progress * 100}%` }" aria-hidden="true" />
+  <div class="reading-progress-bar" :style="{ transform: `scaleX(${progress})` }" aria-hidden="true" />
   <Layout>
     <template #doc-before>
       <ChapterCarousel v-if="gallery.length > 1" :key="page.relativePath" :images="gallery" :title="page.title" />

@@ -1,6 +1,6 @@
 <script setup>
-// Chuva em canvas: gotas que desviam do cursor e acendem em sódio perto dele. Pausa fora da tela
-// e não roda com prefers-reduced-motion.
+// Chuva em canvas: gotas que desviam do cursor e acendem em sódio perto dele.
+// Pausa o loop RAF fora da tela e respeita prefers-reduced-motion em tempo real.
 import { onMounted, onUnmounted, ref } from 'vue'
 
 const canvas = ref(null)
@@ -8,24 +8,37 @@ let stop = () => {}
 
 onMounted(() => {
   const cv = canvas.value
-  if (!cv || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+  if (!cv) return
   const ctx = cv.getContext('2d')
+  if (!ctx) return
+  const motion = matchMedia('(prefers-reduced-motion: reduce)')
   const dpr = Math.min(window.devicePixelRatio || 1, 2)
   const host = cv.parentElement
-  let W = 0, H = 0, drops = [], mx = -1e4, my = -1e4, visible = true, raf = 0
+  let W = 0, H = 0, drops = [], mx = -1e4, my = -1e4, visible = true, raf = 0, rect = null
 
   const size = () => {
+    rect = cv.getBoundingClientRect()
     W = cv.width = cv.offsetWidth * dpr
     H = cv.height = cv.offsetHeight * dpr
     drops = Array.from({ length: Math.round((W * H) / 9000 / dpr) }, () => ({
-      x: Math.random() * W, y: Math.random() * H, l: (8 + Math.random() * 18) * dpr, v: (9 + Math.random() * 12) * dpr, o: 0.12 + Math.random() * 0.4,
+      x: Math.random() * W, y: Math.random() * H,
+      l: (8 + Math.random() * 18) * dpr, v: (9 + Math.random() * 12) * dpr,
+      o: 0.12 + Math.random() * 0.4,
     }))
   }
-  const move = (e) => { const r = cv.getBoundingClientRect(); mx = (e.clientX - r.left) * dpr; my = (e.clientY - r.top) * dpr }
+  const updateRect = () => { rect = cv.getBoundingClientRect() }
+  const move = (e) => {
+    if (!rect) updateRect()
+    mx = (e.clientX - rect.left) * dpr
+    my = (e.clientY - rect.top) * dpr
+  }
   const leave = () => { mx = my = -1e4 }
+  const pause = () => { if (raf) { cancelAnimationFrame(raf); raf = 0 } }
+  const start = () => { if (!raf && visible && !motion.matches) raf = requestAnimationFrame(draw) }
+
   const draw = () => {
-    raf = requestAnimationFrame(draw)
-    if (!visible) return
+    raf = 0
+    if (!visible || motion.matches) return
     ctx.clearRect(0, 0, W, H)
     ctx.lineCap = 'round'
     const R = 140 * dpr
@@ -41,19 +54,30 @@ onMounted(() => {
       ctx.lineWidth = (lit ? 1.6 : 1) * dpr
       ctx.beginPath(); ctx.moveTo(d.x, d.y); ctx.lineTo(d.x - 1.2 * dpr, d.y - d.l); ctx.stroke()
     }
+    raf = requestAnimationFrame(draw)
   }
-  const io = new IntersectionObserver(([e]) => { visible = e.isIntersecting })
+
+  const onMotion = () => { if (motion.matches) { pause(); ctx.clearRect(0, 0, W, H) } else start() }
+  const io = new IntersectionObserver(([e]) => {
+    visible = e.isIntersecting
+    if (visible) { updateRect(); start() } else pause()
+  })
+
   size()
   io.observe(cv)
-  window.addEventListener('resize', size)
-  host.addEventListener('pointermove', move)
-  host.addEventListener('pointerleave', leave)
-  draw()
+  window.addEventListener('resize', size, { passive: true })
+  window.addEventListener('scroll', updateRect, { passive: true })
+  host.addEventListener('pointermove', move, { passive: true })
+  host.addEventListener('pointerleave', leave, { passive: true })
+  motion.addEventListener?.('change', onMotion)
+  start()
   stop = () => {
-    cancelAnimationFrame(raf); io.disconnect()
+    pause(); io.disconnect()
     window.removeEventListener('resize', size)
+    window.removeEventListener('scroll', updateRect)
     host.removeEventListener('pointermove', move)
     host.removeEventListener('pointerleave', leave)
+    motion.removeEventListener?.('change', onMotion)
   }
 })
 onUnmounted(() => stop())

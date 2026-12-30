@@ -83,10 +83,16 @@
 .next-card .nc-bar i { display: block; height: 100%; background: var(--sd-sodium); transition: width 1s linear; }
 .next-card button { justify-self: start; font: 12px var(--sd-mono); color: var(--sd-fog); text-decoration: underline; }
 
-.sd-pop-enter-active, .sd-pop-leave-active { transition: opacity .25s, transform .3s var(--sd-ease); }
+.reader-dock button:active:not(:disabled) { transform: translateY(0) scale(.92); }
+.dp-stepper button:active:not(:disabled), .dp-seg button:active, .dp-stop:active, .dp-forget:active { transform: scale(.96); }
+.sd-pop-enter-active, .sd-pop-leave-active { transition: opacity .25s ease, transform .3s var(--sd-ease); }
 .sd-pop-enter-from, .sd-pop-leave-to { opacity: 0; transform: translateY(10px) scale(.98); }
 @keyframes sd-eq { 0%, 100% { height: 30%; } 50% { height: 100%; } }
 @keyframes sd-wave { 50% { height: 100%; } }
+@media (prefers-reduced-motion: reduce) {
+  .reader-dock .eq i, .np-wave i { animation: none; height: 60%; }
+  .reader-dock button:hover:not(:disabled), .reader-dock button:active:not(:disabled) { transform: none; }
+}
 @media (max-width: 560px) {
   .reader-dock button, .dock-ring, .dock-ring svg { width: 38px; height: 38px; }
   .reader-dock button::after { display: none; }
