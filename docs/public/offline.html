@@ -2,88 +2,123 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Offline - Ecos de Baía Cinzenta</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#06080c">
+  <title>Sem Conexão · Ecos de Baía Cinzenta</title>
   <style>
+    :root {
+      color-scheme: dark;
+      --sd-ink: #06080c;
+      --sd-asphalt: #0d1117;
+      --sd-line: #232c39;
+      --sd-fog: #8d98a9;
+      --sd-paper: #ebe6da;
+      --sd-sodium: #ffb547;
+      --sd-ease: cubic-bezier(.2, .8, .2, 1);
+    }
+    * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 0;
-      background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 100%);
-      color: #e0e0e0;
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
+      min-height: 100svh;
+      padding: 24px max(20px, env(safe-area-inset-right)) 24px max(20px, env(safe-area-inset-left));
+      background: radial-gradient(circle at 50% 0%, #151b24 0%, var(--sd-ink) 62%);
+      color: var(--sd-paper);
+      font-family: Georgia, serif;
+      display: grid;
+      place-items: center;
       text-align: center;
-    }
-    .container {
-      max-width: 600px;
-      padding: 2rem;
-    }
-    h1 {
-      font-size: 2.5rem;
-      margin-bottom: 1rem;
-      color: #00d4ff;
-      text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
-    }
-    p {
-      font-size: 1.2rem;
-      line-height: 1.6;
-      margin-bottom: 2rem;
     }
     .rain {
       position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
+      inset: 0;
       pointer-events: none;
-      z-index: -1;
-    }
-    .rain::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
       background: repeating-linear-gradient(
+        100deg,
         transparent,
-        transparent 2px,
-        rgba(255, 255, 255, 0.03) 3px,
-        transparent 4px
+        transparent 18px,
+        rgba(134, 183, 216, 0.04) 19px,
+        transparent 20px
       );
-      animation: rain 0.3s linear infinite;
+      opacity: .7;
     }
-    @keyframes rain {
-      0% { transform: translateY(0); }
-      100% { transform: translateY(10px); }
+    @media (prefers-reduced-motion: no-preference) {
+      .rain { animation: sd-rain 1.2s linear infinite; }
+      .card { animation: sd-rise .6s var(--sd-ease) both; }
+    }
+    @keyframes sd-rain {
+      from { transform: translateY(-20px); }
+      to { transform: translateY(20px); }
+    }
+    @keyframes sd-rise {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .card {
+      position: relative;
+      width: min(460px, 100%);
+      padding: 36px 28px;
+      border-radius: 18px;
+      border: 1px solid var(--sd-line);
+      background: color-mix(in oklab, var(--sd-asphalt) 88%, transparent);
+      box-shadow: 0 28px 64px -20px rgba(0, 0, 0, .7);
+    }
+    .eyebrow {
+      margin: 0 0 10px;
+      font: 600 11px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--sd-sodium);
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(1.85rem, 5vw, 2.5rem);
+      line-height: 1.05;
+      letter-spacing: .01em;
+    }
+    p {
+      margin: 0 0 24px;
+      color: var(--sd-fog);
+      font-size: 1.05rem;
+      line-height: 1.65;
+    }
+    .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    button, a {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 22px;
+      border-radius: 99px;
+      border: 1px solid var(--sd-line);
+      font: 600 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform .2s var(--sd-ease), background .2s, border-color .2s;
     }
     button {
-      background: #00d4ff;
-      color: #0a0a0f;
-      border: none;
-      padding: 1rem 2rem;
-      font-size: 1.1rem;
-      font-weight: bold;
-      cursor: pointer;
-      border-radius: 4px;
-      transition: all 0.3s ease;
+      background: var(--sd-sodium);
+      border-color: var(--sd-sodium);
+      color: var(--sd-ink);
     }
-    button:hover {
-      background: #00b8e6;
-      box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
-    }
+    a { background: transparent; color: var(--sd-paper); }
+    button:hover, a:hover { transform: translateY(-2px); }
+    button:active, a:active { transform: translateY(0) scale(.97); }
+    a:hover { border-color: var(--sd-sodium); color: var(--sd-sodium); }
+    button:focus-visible, a:focus-visible { outline: 2px solid var(--sd-sodium); outline-offset: 3px; }
   </style>
 </head>
 <body>
-  <div class="rain"></div>
-  <div class="container">
-    <h1>🌧️ Sem Conexão</h1>
-    <p>A chuva em Baía Cinzenta cortou sua conexão com o mundo digital.</p>
-    <p>Você precisa estar online para acessar novos capítulos.</p>
-    <button onclick="window.location.reload()">Tentar Reconectar</button>
-  </div>
+  <div class="rain" aria-hidden="true"></div>
+  <main class="card">
+    <p class="eyebrow">Sinal interrompido</p>
+    <h1>Sem conexão em Baía Cinzenta</h1>
+    <p>A chuva cortou o acesso à rede. Capítulos que você já abriu podem continuar disponíveis no cache local.</p>
+    <div class="actions">
+      <button type="button" onclick="window.location.reload()">Reconectar</button>
+      <a href="./capitulo-1.html">Abrir Cap. 1</a>
+    </div>
+  </main>
 </body>
 </html>

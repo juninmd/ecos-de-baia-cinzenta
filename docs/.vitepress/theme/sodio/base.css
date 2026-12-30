@@ -11,30 +11,42 @@ body { background: var(--sd-ink); color: var(--sd-paper); }
 .VPNavBarTitle .title { font-family: var(--sd-display); font-weight: 900; text-transform: uppercase; letter-spacing: .06em; font-size: 20px; }
 .VPNavBarMenuLink, .VPNavBarMenuGroup .text, .VPNavScreenMenuLink {
   font-family: var(--sd-mono) !important; font-size: 12px !important; text-transform: uppercase; letter-spacing: .12em; color: var(--sd-fog) !important;
+  transition: color .2s ease;
 }
 .VPNavBarMenuLink:hover, .VPNavBarMenuLink.active { color: var(--sd-sodium) !important; }
+@media (min-width: 768px) and (max-width: 1080px) {
+  .VPNavBarTitle .title { font-size: 16px; letter-spacing: .04em; }
+  .VPNavBarMenuLink, .VPNavBarMenuGroup .text {
+    font-size: 10.5px !important; letter-spacing: .03em !important; padding-inline: 6px !important;
+  }
+}
 
 /* Barra lateral: livros como capítulos de um arquivo policial */
 .VPSidebar { border-right: 1px solid var(--sd-line); }
 .VPSidebarItem.level-0 > .item > .text { font-family: var(--sd-display); font-weight: 800; font-size: 18px; text-transform: uppercase; letter-spacing: .04em; }
 .VPSidebarItem.level-1 > .item > .text { font-family: var(--sd-mono); font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--sd-fog); }
-.VPSidebarItem .link .text { transition: color .2s, transform .2s var(--sd-ease); }
+.VPSidebarItem .link .text { transition: color .2s ease, transform .2s var(--sd-ease); }
 .VPSidebarItem .link:hover .text { color: var(--sd-sodium); transform: translateX(3px); }
 .VPSidebarItem.is-active > .item > .link > .text { color: var(--sd-sodium); font-weight: 600; }
 .VPSidebarItem.is-active > .item > .indicator { background: var(--sd-sodium); }
 
 /* Botões e links */
-.VPButton { font-family: var(--sd-mono); text-transform: uppercase; letter-spacing: .1em; font-size: 13px !important; border-radius: 99px !important; transition: transform .25s var(--sd-ease), background .25s; }
+.VPButton {
+  font-family: var(--sd-mono); text-transform: uppercase; letter-spacing: .1em; font-size: 13px !important;
+  border-radius: 99px !important; transition: transform .2s var(--sd-ease), background .2s ease, border-color .2s ease;
+}
 .VPButton:hover { transform: translateY(-2px); }
-.vp-doc a { color: var(--sd-sodium); text-decoration: underline; text-decoration-color: color-mix(in oklab, var(--sd-sodium) 40%, transparent); text-underline-offset: 3px; transition: text-decoration-color .2s; }
+.VPButton:active { transform: translateY(0) scale(.97); }
+.vp-doc a { color: var(--sd-sodium); text-decoration: underline; text-decoration-color: color-mix(in oklab, var(--sd-sodium) 40%, transparent); text-underline-offset: 3px; transition: text-decoration-color .2s ease, color .2s ease; }
 .vp-doc a:hover { text-decoration-color: var(--sd-sodium); }
 
 /* Esconde o que é de documentação técnica, não de livro */
 .edit-link, .last-updated, .VPDocFooter .edit-link-button { display: none !important; }
 
 /* Paginador anterior/próximo */
-.VPDocFooter .pager-link { min-height: 72px; border: 1px solid var(--sd-line); border-radius: 16px; background: var(--sd-asphalt); transition: border-color .25s, transform .25s var(--sd-ease); }
+.VPDocFooter .pager-link { min-height: 72px; border: 1px solid var(--sd-line); border-radius: 16px; background: var(--sd-asphalt); transition: border-color .2s ease, transform .22s var(--sd-ease), background .2s ease; }
 .VPDocFooter .pager-link:hover { border-color: var(--sd-sodium); transform: translateY(-2px); }
+.VPDocFooter .pager-link:active { transform: translateY(0) scale(.99); }
 .VPDocFooter .pager-link .desc { font-family: var(--sd-mono); font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; }
 .VPDocFooter .pager-link .title { font-family: var(--sd-display); font-size: 20px; text-transform: uppercase; color: var(--sd-paper); }
 
@@ -48,10 +60,21 @@ body { background: var(--sd-ink); color: var(--sd-paper); }
 .medium-zoom-overlay { z-index: 200; background: color-mix(in oklab, var(--sd-ink) 94%, transparent) !important; }
 .medium-zoom-image--opened { z-index: 201; border-radius: 10px; }
 
-/* Barra de progresso fina no topo (o anel do dock é o principal) */
+/* Barra de progresso fina no topo: compositor-only (scaleX) com Scroll-Driven Animation nativa */
 .reading-progress-bar {
-  position: fixed; top: 0; left: 0; height: 2px; z-index: 9999; pointer-events: none;
-  background: var(--sd-sodium); box-shadow: 0 0 12px var(--sd-sodium); transition: width .1s linear;
+  position: fixed; top: 0; left: 0; width: 100%; height: 2px; z-index: 9999; pointer-events: none;
+  background: var(--sd-sodium); box-shadow: 0 0 12px var(--sd-sodium);
+  transform-origin: 0 50%; transform: scaleX(0); transition: transform .08s linear;
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    @keyframes sd-grow-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .reading-progress-bar {
+      transition: none;
+      animation: sd-grow-progress auto linear;
+      animation-timeline: scroll(root block);
+    }
+  }
 }
 
 /* Páginas de tabela usam a largura útil */
@@ -67,8 +90,6 @@ body { background: var(--sd-ink); color: var(--sd-paper); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    scroll-behavior: auto !important; animation-duration: .01ms !important;
-    animation-iteration-count: 1 !important; transition-duration: .01ms !important;
-  }
+  html { scroll-behavior: auto; }
+  .VPButton:hover, .VPButton:active, .VPDocFooter .pager-link:hover, .VPSidebarItem .link:hover .text { transform: none; }
 }

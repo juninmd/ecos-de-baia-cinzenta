@@ -45,7 +45,13 @@ function show(e) {
   clearTimeout(hideTimer)
   const person = cast.find((c) => c.key === el.dataset.cast)
   const r = el.getBoundingClientRect()
-  card.value = { ...person, x: Math.min(Math.max(r.left + r.width / 2, 130), window.innerWidth - 130), y: r.top }
+  const below = r.top < 210
+  card.value = {
+    ...person,
+    x: Math.min(Math.max(r.left + r.width / 2, 130), window.innerWidth - 130),
+    y: below ? r.bottom : r.top,
+    below,
+  }
 }
 const keep = () => clearTimeout(hideTimer)
 const dismiss = () => { card.value = null }
@@ -73,7 +79,7 @@ onUnmounted(() => {
 <template>
   <Teleport to="body">
     <Transition name="sd-pop">
-      <a v-if="card" class="cast-pop" :href="withBase(`/personagens#${card.anchor}`)" :style="{ left: `${card.x}px`, top: `${card.y}px` }"
+      <a v-if="card" :class="['cast-pop', { below: card.below }]" :href="withBase(`/personagens#${card.anchor}`)" :style="{ left: `${card.x}px`, top: `${card.y}px` }"
         @pointerenter="keep" @pointerleave="card = null">
         <img :src="withBase(card.retrato)" alt="">
         <span><strong>{{ card.nome }}</strong><small>{{ card.papel }}<template v-if="card.rotulo"> · {{ card.rotulo }}</template></small></span>

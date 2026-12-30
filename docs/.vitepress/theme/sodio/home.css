@@ -84,6 +84,16 @@
 @keyframes sd-drift { from { transform: scale(1.08); } to { transform: scale(1.16) translate(-2%, -1%); } }
 @keyframes sd-mask { from { transform: translateY(105%) skewY(6deg); } }
 @keyframes sd-grow { from { transform: scaleY(0); } }
+@keyframes sd-tip { from { opacity: 0; transform: translate(-50%, -102%) scale(.96); } }
+.sd-btn:active, .sd-chip:active { transform: translateY(0) scale(.97); }
+.home-section { content-visibility: auto; contain-intrinsic-size: auto 320px; }
+.river-tip { animation: sd-tip .18s var(--sd-ease) both; }
+.resume-card { transition: border-color .25s ease, transform .25s var(--sd-ease); }
+.resume-card:hover { border-color: var(--sd-sodium); transform: translateY(-2px); }
+@media (prefers-reduced-motion: reduce) {
+  .hh-bg, .hh-eyebrow, .hh-title > span > span, .hh-tag, .hh-ctas, .hh-stats, .river li, .river-tip { animation: none; }
+  .sd-btn:hover, .sd-btn:active, .resume-card:hover, .river li a:hover { transform: none; }
+}
 @media (max-width: 900px) {
   .home-moves { grid-template-columns: 1fr; }
   .resume-card { grid-template-columns: 1fr; padding: 0 0 20px; }

@@ -7,7 +7,7 @@ import { prefixCoverPath } from './cover-path.mjs'
 import { chapterImages } from './chapter-gallery.mjs'
 import { stripDiagramHints } from './preload-hints.mjs'
 import { leanImages } from './lean-images.mjs'
-﻿import { defineConfig } from 'vitepress'
+import { defineConfig } from 'vitepress'
 import { withMermaid } from 'vitepress-plugin-mermaid'
 
 // withMermaid envolve o config para que os blocos ```mermaid de docs/arcos.md

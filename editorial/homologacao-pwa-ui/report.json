@@ -1,0 +1,119 @@
+{
+  "base_url": "http://127.0.0.1:37339/ecos-de-baia-cinzenta",
+  "pages": {
+    "home_desktop": {
+      "domContentLoadedMs": 237,
+      "loadMs": 322,
+      "resourceCount": 18,
+      "transferKB": 772,
+      "lcpMs": 584,
+      "cls": 0.0032,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "chapter1_desktop": {
+      "domContentLoadedMs": 186,
+      "loadMs": 212,
+      "resourceCount": 22,
+      "transferKB": 0,
+      "lcpMs": 256,
+      "cls": 0.033,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "personagens_desktop": {
+      "domContentLoadedMs": 240,
+      "loadMs": 348,
+      "resourceCount": 68,
+      "transferKB": 0,
+      "lcpMs": 576,
+      "cls": 0.0113,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "offline_desktop": {
+      "domContentLoadedMs": 24,
+      "loadMs": 26,
+      "resourceCount": 1,
+      "transferKB": 0,
+      "lcpMs": null,
+      "cls": 0,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "home_tablet": {
+      "domContentLoadedMs": 224,
+      "loadMs": 292,
+      "resourceCount": 18,
+      "transferKB": 772,
+      "lcpMs": 212,
+      "cls": 0.0148,
+      "overflow": false,
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    "chapter1_tablet": {
+      "domContentLoadedMs": 225,
+      "loadMs": 238,
+      "resourceCount": 19,
+      "transferKB": 0,
+      "lcpMs": 224,
+      "cls": 0.1045,
+      "overflow": false,
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    "home_mobile": {
+      "domContentLoadedMs": 135,
+      "loadMs": 178,
+      "resourceCount": 15,
+      "transferKB": 772,
+      "lcpMs": 236,
+      "cls": 0.003,
+      "overflow": false,
+      "scrollWidth": 375,
+      "clientWidth": 375
+    },
+    "chapter1_mobile": {
+      "domContentLoadedMs": 115,
+      "loadMs": 138,
+      "resourceCount": 15,
+      "transferKB": 0,
+      "lcpMs": 168,
+      "cls": 0.0034,
+      "overflow": false,
+      "scrollWidth": 375,
+      "clientWidth": 375
+    }
+  },
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "page_errors": [],
+  "pwa": {
+    "manifest_ok": true,
+    "manifest_id": "./",
+    "display_override": [
+      "standalone",
+      "minimal-ui"
+    ],
+    "shortcuts_count": 3,
+    "icons_count": 8,
+    "sw": {
+      "supported": true,
+      "count": 1,
+      "scopes": [
+        "http://127.0.0.1:37339/ecos-de-baia-cinzenta/"
+      ]
+    }
+  },
+  "reduced_motion": {
+    "h1Anim": "none",
+    "coverAnim": "none",
+    "barAnim": "none"
+  }
+}

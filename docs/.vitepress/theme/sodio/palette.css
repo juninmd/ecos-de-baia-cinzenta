@@ -43,4 +43,9 @@
 .lz-enter-from, .lz-leave-to { opacity: 0; }
 .lz-enter-from .lz { transform: translateY(-12px) scale(.98); }
 @keyframes lz-glitch { 50% { transform: translateX(3px) skewX(-2deg); filter: hue-rotate(40deg); } }
+.lz-row { transition: background .15s ease, color .15s ease; }
+@media (prefers-reduced-motion: reduce) {
+  .lz.hacked { animation: none; }
+  .lz-enter-from .lz { transform: none; }
+}
 @media (max-width: 560px) { .lz-overlay { padding-top: 8vh; } .lz-foot span:not(.right) { display: none; } }
